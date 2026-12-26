@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-27T00:29:43+08:00",
+ "updated": "2026-12-27T02:21:35+08:00",
  "teams": [
   {
    "slug": "arsenal",
@@ -79,7 +79,7 @@
    "id": "382",
    "name": "曼城",
    "league": "英超",
-   "rank": 2,
+   "rank": 3,
    "points": 31,
    "played": 16,
    "form": "DLDWW",
