@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-28T01:00:20+08:00",
+ "updated": "2026-12-28T02:35:36+08:00",
  "slug": "arsenal",
  "id": "359",
  "name": "阿森纳",
@@ -763,13 +763,13 @@
     "id": "393",
     "name": "诺丁汉森林",
     "name_en": "Nottm Forest",
-    "played": 16,
+    "played": 17,
     "won": 4,
     "drawn": 6,
-    "lost": 6,
+    "lost": 7,
     "gf": 17,
-    "ga": 21,
-    "gd": -4,
+    "ga": 23,
+    "gd": -6,
     "points": 18,
     "me": false
    },
@@ -820,6 +820,21 @@
    },
    {
     "rank": 17,
+    "id": "360",
+    "name": "曼联",
+    "name_en": "Man Utd",
+    "played": 17,
+    "won": 3,
+    "drawn": 5,
+    "lost": 9,
+    "gf": 23,
+    "ga": 35,
+    "gd": -12,
+    "points": 14,
+    "me": false
+   },
+   {
+    "rank": 18,
     "id": "370",
     "name": "富勒姆",
     "name_en": "Fulham",
@@ -834,7 +849,7 @@
     "me": false
    },
    {
-    "rank": 18,
+    "rank": 19,
     "id": "373",
     "name": "伊普斯维奇",
     "name_en": "Ipswich",
@@ -849,7 +864,7 @@
     "me": false
    },
    {
-    "rank": 19,
+    "rank": 20,
     "id": "384",
     "name": "水晶宫",
     "name_en": "C Palace",
@@ -861,21 +876,6 @@
     "ga": 38,
     "gd": -16,
     "points": 12,
-    "me": false
-   },
-   {
-    "rank": 20,
-    "id": "360",
-    "name": "曼联",
-    "name_en": "Man Utd",
-    "played": 16,
-    "won": 2,
-    "drawn": 5,
-    "lost": 9,
-    "gf": 21,
-    "ga": 35,
-    "gd": -14,
-    "points": 11,
     "me": false
    }
   ],
@@ -1348,6 +1348,16 @@
  ],
  "news": [
   {
+   "title": "水晶宫 vs 阿森纳 LIVE：英超联赛更新、比分和评论",
+   "title_en": "Crystal Palace vs. Arsenal LIVE: Premier League updates, score and commentary",
+   "summary": "阿森纳前往水晶宫寻求一场胜利，以在英超积分榜上领先六分。关注 ESPN 直播。",
+   "link": "https://www.espn.com/soccer/story/_/id/50892203/crystal-palace-arsenal-live-premier-league-updates-score",
+   "image": "https://a.espncdn.com/photo/2026/1227/r1764635_594x334_16-9.jpg",
+   "published": "2026-12-27T18:19:46Z",
+   "source": "ESPN",
+   "english": false
+  },
+  {
    "title": "阿森纳的米克尔·阿尔特塔对“非常危险”的水晶宫冲突保持警惕",
    "title_en": "Arsenal's Mikel Arteta wary of 'very dangerous' Crystal Palace clash",
    "summary": "米克尔·阿尔特塔在阿森纳与水晶宫的“非常危险”的冲突之前敲响了警钟，他要求他的英超冠军在追求背靠背冠军的过程中保持警惕。",
@@ -1384,16 +1394,6 @@
    "link": "https://www.espn.com/soccer/story/_/id/50877559/transfer-rumors-news-arsenal-eye-vinicius-real-madrid",
    "image": "https://a.espncdn.com/photo/2026/1210/r1758110_1296x729_16-9.jpg",
    "published": "2026-12-25T20:20:52Z",
-   "source": "ESPN",
-   "english": false
-  },
-  {
-   "title": "转会传闻、新闻：阿森纳关注布伦特福德的凯文·谢德",
-   "title_en": "Transfer rumors, news: Arsenal eye move for Brentford's Kevin Schade",
-   "summary": "据报道，阿森纳是希望签下布伦特福德边锋凯文·谢德的俱乐部之一。 Transfer Talk 有最新的。",
-   "link": "https://www.espn.com/soccer/story/_/id/50871858/transfer-rumors-news-manchester-united-nunez-pochettino",
-   "image": "https://a.espncdn.com/photo/2026/1224/r1764003_1296x729_16-9.jpg",
-   "published": "2026-12-24T21:25:47Z",
    "source": "ESPN",
    "english": false
   }

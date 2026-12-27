@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-28T01:00:20+08:00",
+ "updated": "2026-12-28T02:35:36+08:00",
  "slug": "mancity",
  "id": "382",
  "name": "曼城",
@@ -763,13 +763,13 @@
     "id": "393",
     "name": "诺丁汉森林",
     "name_en": "Nottm Forest",
-    "played": 16,
+    "played": 17,
     "won": 4,
     "drawn": 6,
-    "lost": 6,
+    "lost": 7,
     "gf": 17,
-    "ga": 21,
-    "gd": -4,
+    "ga": 23,
+    "gd": -6,
     "points": 18,
     "me": false
    },
@@ -820,6 +820,21 @@
    },
    {
     "rank": 17,
+    "id": "360",
+    "name": "曼联",
+    "name_en": "Man Utd",
+    "played": 17,
+    "won": 3,
+    "drawn": 5,
+    "lost": 9,
+    "gf": 23,
+    "ga": 35,
+    "gd": -12,
+    "points": 14,
+    "me": false
+   },
+   {
+    "rank": 18,
     "id": "370",
     "name": "富勒姆",
     "name_en": "Fulham",
@@ -834,7 +849,7 @@
     "me": false
    },
    {
-    "rank": 18,
+    "rank": 19,
     "id": "373",
     "name": "伊普斯维奇",
     "name_en": "Ipswich",
@@ -849,7 +864,7 @@
     "me": false
    },
    {
-    "rank": 19,
+    "rank": 20,
     "id": "384",
     "name": "水晶宫",
     "name_en": "C Palace",
@@ -861,21 +876,6 @@
     "ga": 38,
     "gd": -16,
     "points": 12,
-    "me": false
-   },
-   {
-    "rank": 20,
-    "id": "360",
-    "name": "曼联",
-    "name_en": "Man Utd",
-    "played": 16,
-    "won": 2,
-    "drawn": 5,
-    "lost": 9,
-    "gf": 21,
-    "ga": 35,
-    "gd": -14,
-    "points": 11,
     "me": false
    }
   ],
@@ -1283,14 +1283,14 @@
  ],
  "news": [
   {
-   "title": "Maresca: Donnarumma may need resting after his mistakes",
+   "title": "马雷斯卡：多纳鲁马在犯错后可能需要休息",
    "title_en": "Maresca: Donnarumma may need resting after his mistakes",
-   "summary": "Manchester City manager Enzo Maresca believes Gianluigi Donnarumma may need 'resting' after his mistake against Newcastle in the Premier League.",
+   "summary": "曼城主帅恩佐·马雷斯卡认为吉安路易吉·多纳鲁马在英超对阵纽卡斯尔的比赛中犯下错误后可能需要“休息”。",
    "link": "https://www.espn.com/video/clip/_/id/50891753/donnarumma-need-resting-mistakes",
    "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1227/dm_261227_COM_SOC_Analysis_Maresca3A_Donnarumma_may_need_resting_after_his_mistakes_GLOBAL_2026-12-27/dm_261227_COM_SOC_Analysis_Maresca3A_Donnarumma_may_need_resting_after_his_mistakes_GLOBAL_2026-12-27.jpg",
    "published": "2026-12-27T15:56:24Z",
    "source": "ESPN",
-   "english": true
+   "english": false
   },
   {
    "title": "曼城财务违规时间表：俱乐部何时被指控、指控、有罪？",
