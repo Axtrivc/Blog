@@ -1,7 +1,7 @@
 {
  "v": 1,
  "slug": "mancity",
- "updated": "2026-12-27T02:21:35+08:00",
+ "updated": "2026-12-27T09:42:08+08:00",
  "current": "2026-27",
  "seasons": {
   "2026-27": {
@@ -458,6 +458,24 @@
      "ga": 1,
      "result": "W",
      "link": "https://www.espn.com/soccer/match/_/gameId/401879199/hull-city-manchester-city"
+    },
+    {
+     "id": "401878732",
+     "date": "2026-12-26T20:00Z",
+     "comp": "eng.1",
+     "comp_zh": "英超",
+     "round": "",
+     "home": false,
+     "opp": {
+      "id": "361",
+      "name": "纽卡斯尔",
+      "name_en": "Newcastle",
+      "abbr": "NEW"
+     },
+     "gf": 2,
+     "ga": 1,
+     "result": "W",
+     "link": "https://www.espn.com/soccer/match/_/gameId/401878732/manchester-city-newcastle-united"
     }
    ]
   }

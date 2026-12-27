@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-27T02:21:35+08:00",
+ "updated": "2026-12-27T09:42:08+08:00",
  "teams": [
   {
    "slug": "arsenal",
@@ -79,15 +79,15 @@
    "id": "382",
    "name": "曼城",
    "league": "英超",
-   "rank": 3,
-   "points": 31,
-   "played": 16,
-   "form": "DLDWW",
+   "rank": 2,
+   "points": 34,
+   "played": 17,
+   "form": "LDWWW",
    "next": {
-    "opponent": "纽卡斯尔",
-    "opponent_id": "361",
+    "opponent": "埃弗顿",
+    "opponent_id": "368",
     "home": false,
-    "kickoff": "2026-12-27T04:00:00+08:00",
+    "kickoff": "2026-12-30T04:15:00+08:00",
     "competition": "英超",
     "live": false
    }

@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-27T02:21:35+08:00",
+ "updated": "2026-12-27T09:42:08+08:00",
  "slug": "mancity",
  "id": "382",
  "name": "曼城",
@@ -12,54 +12,37 @@
   "title": "2026-27 English Premier League"
  },
  "summary": {
-  "rank": 3,
-  "points": 31,
-  "played": 16,
-  "won": 9,
+  "rank": 2,
+  "points": 34,
+  "played": 17,
+  "won": 10,
   "drawn": 4,
   "lost": 3,
-  "gf": 32,
-  "ga": 21,
-  "gd": 11,
+  "gf": 34,
+  "ga": 22,
+  "gd": 12,
   "of": 20
  },
- "form": "DLDWW",
+ "form": "LDWWW",
  "live": null,
  "next": {
-  "id": "401878732",
-  "date": "2026-12-26T20:00Z",
+  "id": "401879192",
+  "date": "2026-12-29T20:15Z",
   "comp": "eng.1",
   "comp_zh": "英超",
   "round": "",
   "state": "pre",
   "home": false,
   "opp": {
-   "id": "361",
-   "name": "纽卡斯尔",
-   "name_en": "Newcastle",
-   "abbr": "NEW"
+   "id": "368",
+   "name": "埃弗顿",
+   "name_en": "Everton",
+   "abbr": "EVE"
   },
-  "venue": "St. James' Park",
-  "link": "https://www.espn.com/soccer/match/_/gameId/401878732/manchester-city-newcastle-united"
+  "venue": "Hill Dickinson Stadium",
+  "link": "https://www.espn.com/soccer/match/_/gameId/401879192/manchester-city-everton"
  },
  "upcoming": [
-  {
-   "id": "401878732",
-   "date": "2026-12-26T20:00Z",
-   "comp": "eng.1",
-   "comp_zh": "英超",
-   "round": "",
-   "state": "pre",
-   "home": false,
-   "opp": {
-    "id": "361",
-    "name": "纽卡斯尔",
-    "name_en": "Newcastle",
-    "abbr": "NEW"
-   },
-   "venue": "St. James' Park",
-   "link": "https://www.espn.com/soccer/match/_/gameId/401878732/manchester-city-newcastle-united"
-  },
   {
    "id": "401879192",
    "date": "2026-12-29T20:15Z",
@@ -127,26 +110,26 @@
    },
    "venue": "St James Park",
    "link": "https://www.espn.com/soccer/match/_/gameId/401938981/manchester-city-exeter-city"
-  }
- ],
- "calendar": [
+  },
   {
-   "id": "401878732",
-   "date": "2026-12-26T20:00Z",
-   "comp": "eng.1",
-   "comp_zh": "英超",
-   "round": "",
+   "id": "401945365",
+   "date": "2027-01-12T20:00Z",
+   "comp": "eng.league_cup",
+   "comp_zh": "联赛杯",
+   "round": "半决赛",
    "state": "pre",
    "home": false,
    "opp": {
-    "id": "361",
-    "name": "纽卡斯尔",
-    "name_en": "Newcastle",
-    "abbr": "NEW"
+    "id": "368",
+    "name": "埃弗顿",
+    "name_en": "Everton",
+    "abbr": "EVE"
    },
-   "venue": "St. James' Park",
-   "link": "https://www.espn.com/soccer/match/_/gameId/401878732/manchester-city-newcastle-united"
-  },
+   "venue": "Hill Dickinson Stadium",
+   "link": "https://www.espn.com/soccer/match/_/gameId/401945365/manchester-city-everton"
+  }
+ ],
+ "calendar": [
   {
    "id": "401879192",
    "date": "2026-12-29T20:15Z",
@@ -469,9 +452,46 @@
    },
    "venue": "Vitality Stadium",
    "link": "https://www.espn.com/soccer/match/_/gameId/401879106/manchester-city-afc-bournemouth"
+  },
+  {
+   "id": "401879095",
+   "date": "2027-04-17T14:00Z",
+   "comp": "eng.1",
+   "comp_zh": "英超",
+   "round": "",
+   "state": "pre",
+   "home": true,
+   "opp": {
+    "id": "384",
+    "name": "水晶宫",
+    "name_en": "C Palace",
+    "abbr": "CRY"
+   },
+   "venue": "Etihad Stadium",
+   "link": "https://www.espn.com/soccer/match/_/gameId/401879095/crystal-palace-manchester-city"
   }
  ],
  "recent": [
+  {
+   "id": "401878732",
+   "date": "2026-12-26T20:00Z",
+   "comp": "eng.1",
+   "comp_zh": "英超",
+   "round": "",
+   "state": "post",
+   "home": false,
+   "opp": {
+    "id": "361",
+    "name": "纽卡斯尔",
+    "name_en": "Newcastle",
+    "abbr": "NEW"
+   },
+   "venue": "St. James' Park",
+   "link": "https://www.espn.com/soccer/match/_/gameId/401878732/manchester-city-newcastle-united",
+   "gf": 2,
+   "ga": 1,
+   "result": "W"
+  },
   {
    "id": "401879199",
    "date": "2026-12-19T15:00Z",
@@ -551,26 +571,6 @@
    "gf": 1,
    "ga": 2,
    "result": "L"
-  },
-  {
-   "id": "401879214",
-   "date": "2026-12-05T20:00Z",
-   "comp": "eng.1",
-   "comp_zh": "英超",
-   "round": "",
-   "state": "post",
-   "home": false,
-   "opp": {
-    "id": "337",
-    "name": "布伦特福德",
-    "name_en": "Brentford",
-    "abbr": "BRE"
-   },
-   "venue": "Gtech Community Stadium",
-   "link": "https://www.espn.com/soccer/match/_/gameId/401879214/manchester-city-brentford",
-   "gf": 1,
-   "ga": 1,
-   "result": "D"
   }
  ],
  "table": {
@@ -595,6 +595,21 @@
    },
    {
     "rank": 2,
+    "id": "382",
+    "name": "曼城",
+    "name_en": "Man City",
+    "played": 17,
+    "won": 10,
+    "drawn": 4,
+    "lost": 3,
+    "gf": 34,
+    "ga": 22,
+    "gd": 12,
+    "points": 34,
+    "me": true
+   },
+   {
+    "rank": 3,
     "id": "331",
     "name": "布莱顿",
     "name_en": "Brighton",
@@ -609,33 +624,18 @@
     "me": false
    },
    {
-    "rank": 3,
-    "id": "382",
-    "name": "曼城",
-    "name_en": "Man City",
-    "played": 16,
-    "won": 9,
-    "drawn": 4,
-    "lost": 3,
-    "gf": 32,
-    "ga": 21,
-    "gd": 11,
-    "points": 31,
-    "me": true
-   },
-   {
     "rank": 4,
     "id": "364",
     "name": "利物浦",
     "name_en": "Liverpool",
-    "played": 16,
+    "played": 17,
     "won": 8,
-    "drawn": 5,
+    "drawn": 6,
     "lost": 3,
-    "gf": 23,
-    "ga": 16,
+    "gf": 24,
+    "ga": 17,
     "gd": 7,
-    "points": 29,
+    "points": 30,
     "me": false
    },
    {
@@ -685,32 +685,32 @@
    },
    {
     "rank": 8,
-    "id": "361",
-    "name": "纽卡斯尔",
-    "name_en": "Newcastle",
-    "played": 16,
-    "won": 7,
-    "drawn": 4,
-    "lost": 5,
-    "gf": 25,
-    "ga": 21,
-    "gd": 4,
+    "id": "306",
+    "name": "赫尔城",
+    "name_en": "Hull",
+    "played": 17,
+    "won": 6,
+    "drawn": 7,
+    "lost": 4,
+    "gf": 23,
+    "ga": 17,
+    "gd": 6,
     "points": 25,
     "me": false
    },
    {
     "rank": 9,
-    "id": "306",
-    "name": "赫尔城",
-    "name_en": "Hull",
-    "played": 16,
-    "won": 6,
-    "drawn": 6,
-    "lost": 4,
-    "gf": 22,
-    "ga": 16,
-    "gd": 6,
-    "points": 24,
+    "id": "361",
+    "name": "纽卡斯尔",
+    "name_en": "Newcastle",
+    "played": 17,
+    "won": 7,
+    "drawn": 4,
+    "lost": 6,
+    "gf": 26,
+    "ga": 23,
+    "gd": 3,
+    "points": 25,
     "me": false
    },
    {
@@ -1283,6 +1283,36 @@
  ],
  "news": [
   {
+   "title": "Fjørtoft: Donnarumma is making unbelievable mistakes for Man City",
+   "title_en": "Fjørtoft: Donnarumma is making unbelievable mistakes for Man City",
+   "summary": "Jan Åge Fjørtoft expresses his concerns over Gianluigi Donnarumma's major error against Newcastle in the Premier League.",
+   "link": "https://www.espn.com/video/clip/_/id/50887438/donnarumma-making-unbelievable-mistakes-man-city",
+   "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1226/dm_261226_Fjortoft_Donnarumma_is_making_unbelievable_mistakes_for_Man_City/dm_261226_Fjortoft_Donnarumma_is_making_unbelievable_mistakes_for_Man_City.jpg",
+   "published": "2026-12-26T23:59:46Z",
+   "source": "ESPN",
+   "english": true
+  },
+  {
+   "title": "Enzo Maresca says he will consider dropping Gianluigi Donnarumma after Newcastle error",
+   "title_en": "Enzo Maresca says he will consider dropping Gianluigi Donnarumma after Newcastle error",
+   "summary": "Enzo Maresca has said he will consider dropping Gianluigi Donnarumma after the Manchester City goalkeeper made another error to gift Newcastle United an equaliser during City's 2-1 win on Tyneside.",
+   "link": "https://www.espn.com/soccer/story/_/id/50886794/gianluigi-donnarumma-man-city",
+   "image": "https://a.espncdn.com/photo/2026/1226/r1764443_1296x729_16-9.jpg",
+   "published": "2026-12-26T23:40:42Z",
+   "source": "ESPN",
+   "english": true
+  },
+  {
+   "title": "Newcastle 1-2 Man City: Maresca's side go second courtesy of Doku stunner - as it happened",
+   "title_en": "Newcastle 1-2 Man City: Maresca's side go second courtesy of Doku stunner - as it happened",
+   "summary": "Jérémy Doku's stunning strike proved the difference as Manchester City edged past Newcastle 2-1 to climb back into second in the Premier League.",
+   "link": "https://www.espn.com/soccer/story/_/id/50885478/newcastle-vs-man-city-live-premier-league-updates-score",
+   "image": "https://a.espncdn.com/photo/2026/1226/r1764429_1296x729_16-9.jpg",
+   "published": "2026-12-26T22:40:40Z",
+   "source": "ESPN",
+   "english": true
+  },
+  {
    "title": "哪些英超球员在节礼日被禁赛？",
    "title_en": "Which Premier League players are banned for Boxing Day?",
    "summary": "今年圣诞节，一些英超球员将获得额外的休息时间——尽管他们可能更喜欢在球场上。",
@@ -1299,36 +1329,6 @@
    "link": "https://www.espn.com/soccer/story/_/id/50713707/man-city-premier-league-line",
    "image": "https://a.espncdn.com/photo/2026/0930/r1723813_1296x729_16-9.jpg",
    "published": "2026-12-26T12:11:17Z",
-   "source": "ESPN",
-   "english": false
-  },
-  {
-   "title": "恩佐·马雷斯卡：曼城需要恢复赛季初的状态才能挑战奖杯",
-   "title_en": "Enzo Maresca: Man City need to recover early-season form to challenge for trophies",
-   "summary": "曼城主帅恩佐·马雷斯卡承认，如果他们想要挑战荣誉，他的球队需要重新找回赛季初的稳定性。",
-   "link": "https://www.espn.com/soccer/story/_/id/50875022/enzo-maresca-man-city-recover-form-challenge-arsenal",
-   "image": "https://a.espncdn.com/photo/2026/1208/r1757498_1296x729_16-9.jpg",
-   "published": "2026-12-24T21:30:26Z",
-   "source": "ESPN",
-   "english": false
-  },
-  {
-   "title": "2026 年底足球最热门球队：谁能阻止皇家马德里或巴塞罗那？",
-   "title_en": "Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?",
-   "summary": "现在世界足坛还有比皇马更热门的球队吗？比尔·康纳利通过数据分析告诉我们圣诞节期间状态最好的欧洲球队。",
-   "link": "https://www.espn.com/soccer/story/_/id/50872830/europe-top-soccer-teams-real-madrid-barcelona",
-   "image": "https://a.espncdn.com/photo/2026/1224/r1763928_1296x729_16-9.jpg",
-   "published": "2026-12-24T18:06:09Z",
-   "source": "ESPN",
-   "english": false
-  },
-  {
-   "title": "奥格登：没有可靠的球员会加盟曼城",
-   "title_en": "Ogden: No credible player will join Man City",
-   "summary": "马克·奥格登认为，由于英超联赛的指控悬而未决，曼城将在一月份难以吸引顶级球员。",
-   "link": "https://www.espn.com/video/clip/_/id/50872472/no-credible-player-join-man-city",
-   "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1224/dm_261224_COM_SOC_ANALYSIS_Ogden_No_credible_player_will_join_Man_City_2026_12_24/dm_261224_COM_SOC_ANALYSIS_Ogden_No_credible_player_will_join_Man_City_2026_12_24.jpg",
-   "published": "2026-12-24T11:52:59Z",
    "source": "ESPN",
    "english": false
   }
