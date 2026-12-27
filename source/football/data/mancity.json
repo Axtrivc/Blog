@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-27T09:54:40+08:00",
+ "updated": "2026-12-27T19:26:17+08:00",
  "slug": "mancity",
  "id": "382",
  "name": "曼城",
@@ -890,7 +890,7 @@
    "short": "G. Donnarumma",
    "jersey": "1",
    "pos": "G",
-   "apps": 16,
+   "apps": 17,
    "goals": 0,
    "assists": 0,
    "yellow": 2,
@@ -942,9 +942,9 @@
    "short": "J. Gvardiol",
    "jersey": "24",
    "pos": "D",
-   "apps": 16,
+   "apps": 17,
    "goals": 1,
-   "assists": 5,
+   "assists": 6,
    "yellow": 3,
    "red": 0,
    "injured": false
@@ -955,7 +955,7 @@
    "short": "M. Guéhi",
    "jersey": "6",
    "pos": "D",
-   "apps": 15,
+   "apps": 16,
    "goals": 1,
    "assists": 1,
    "yellow": 2,
@@ -968,7 +968,7 @@
    "short": "R. Dias",
    "jersey": "3",
    "pos": "D",
-   "apps": 14,
+   "apps": 15,
    "goals": 0,
    "assists": 0,
    "yellow": 2,
@@ -981,7 +981,7 @@
    "short": "N. O'Reilly",
    "jersey": "33",
    "pos": "D",
-   "apps": 13,
+   "apps": 14,
    "goals": 0,
    "assists": 0,
    "yellow": 1,
@@ -994,7 +994,7 @@
    "short": "A. Khusanov",
    "jersey": "45",
    "pos": "D",
-   "apps": 12,
+   "apps": 13,
    "goals": 0,
    "assists": 0,
    "yellow": 1,
@@ -1059,7 +1059,7 @@
    "short": "E. Anderson",
    "jersey": "5",
    "pos": "M",
-   "apps": 16,
+   "apps": 17,
    "goals": 1,
    "assists": 2,
    "yellow": 3,
@@ -1072,7 +1072,7 @@
    "short": "E. Fernández",
    "jersey": "17",
    "pos": "M",
-   "apps": 14,
+   "apps": 15,
    "goals": 3,
    "assists": 1,
    "yellow": 2,
@@ -1085,10 +1085,23 @@
    "short": "R. Cherki",
    "jersey": "10",
    "pos": "M",
-   "apps": 13,
+   "apps": 14,
    "goals": 5,
    "assists": 2,
-   "yellow": 2,
+   "yellow": 3,
+   "red": 0,
+   "injured": false
+  },
+  {
+   "id": "373927",
+   "name": "Ayyoub Bouaddi",
+   "short": "A. Bouaddi",
+   "jersey": "32",
+   "pos": "M",
+   "apps": 12,
+   "goals": 0,
+   "assists": 1,
+   "yellow": 1,
    "red": 0,
    "injured": false
   },
@@ -1103,19 +1116,6 @@
    "assists": 2,
    "yellow": 1,
    "red": 1,
-   "injured": false
-  },
-  {
-   "id": "373927",
-   "name": "Ayyoub Bouaddi",
-   "short": "A. Bouaddi",
-   "jersey": "32",
-   "pos": "M",
-   "apps": 11,
-   "goals": 0,
-   "assists": 1,
-   "yellow": 1,
-   "red": 0,
    "injured": false
   },
   {
@@ -1176,9 +1176,9 @@
    "short": "E. Haaland",
    "jersey": "9",
    "pos": "F",
-   "apps": 16,
-   "goals": 15,
-   "assists": 0,
+   "apps": 17,
+   "goals": 16,
+   "assists": 1,
    "yellow": 0,
    "red": 0,
    "injured": false
@@ -1189,7 +1189,7 @@
    "short": "I. Ndiaye",
    "jersey": "7",
    "pos": "F",
-   "apps": 14,
+   "apps": 15,
    "goals": 1,
    "assists": 3,
    "yellow": 1,
@@ -1202,8 +1202,8 @@
    "short": "J. Doku",
    "jersey": "11",
    "pos": "F",
-   "apps": 12,
-   "goals": 1,
+   "apps": 13,
+   "goals": 2,
    "assists": 3,
    "yellow": 0,
    "red": 0,
@@ -1215,7 +1215,7 @@
    "short": "A. Semenyo",
    "jersey": "42",
    "pos": "F",
-   "apps": 11,
+   "apps": 12,
    "goals": 2,
    "assists": 3,
    "yellow": 0,
@@ -1252,73 +1252,43 @@
  "scorers": [
   {
    "name": "Erling Haaland",
-   "goals": 15,
-   "assists": 0,
-   "apps": 16
+   "goals": 16,
+   "assists": 1,
+   "apps": 17
   },
   {
    "name": "Rayan Cherki",
    "goals": 5,
    "assists": 2,
-   "apps": 13
+   "apps": 14
   },
   {
    "name": "Enzo Fernández",
    "goals": 3,
    "assists": 1,
-   "apps": 14
+   "apps": 15
   },
   {
    "name": "Antoine Semenyo",
    "goals": 2,
    "assists": 3,
-   "apps": 11
+   "apps": 12
   },
   {
-   "name": "Josko Gvardiol",
-   "goals": 1,
-   "assists": 5,
-   "apps": 16
+   "name": "Jérémy Doku",
+   "goals": 2,
+   "assists": 3,
+   "apps": 13
   }
  ],
  "news": [
   {
-   "title": "Fjørtoft: Donnarumma is making unbelievable mistakes for Man City",
-   "title_en": "Fjørtoft: Donnarumma is making unbelievable mistakes for Man City",
-   "summary": "Jan Åge Fjørtoft expresses his concerns over Gianluigi Donnarumma's major error against Newcastle in the Premier League.",
-   "link": "https://www.espn.com/video/clip/_/id/50887438/donnarumma-making-unbelievable-mistakes-man-city",
-   "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1226/dm_261226_Fjortoft_Donnarumma_is_making_unbelievable_mistakes_for_Man_City/dm_261226_Fjortoft_Donnarumma_is_making_unbelievable_mistakes_for_Man_City.jpg",
-   "published": "2026-12-26T23:59:46Z",
-   "source": "ESPN",
-   "english": true
-  },
-  {
-   "title": "Enzo Maresca says he will consider dropping Gianluigi Donnarumma after Newcastle error",
-   "title_en": "Enzo Maresca says he will consider dropping Gianluigi Donnarumma after Newcastle error",
-   "summary": "Enzo Maresca has said he will consider dropping Gianluigi Donnarumma after the Manchester City goalkeeper made another error to gift Newcastle United an equaliser during City's 2-1 win on Tyneside.",
-   "link": "https://www.espn.com/soccer/story/_/id/50886794/gianluigi-donnarumma-man-city",
-   "image": "https://a.espncdn.com/photo/2026/1226/r1764443_1296x729_16-9.jpg",
-   "published": "2026-12-26T23:40:42Z",
-   "source": "ESPN",
-   "english": true
-  },
-  {
-   "title": "Newcastle 1-2 Man City: Maresca's side go second courtesy of Doku stunner - as it happened",
-   "title_en": "Newcastle 1-2 Man City: Maresca's side go second courtesy of Doku stunner - as it happened",
-   "summary": "Jérémy Doku's stunning strike proved the difference as Manchester City edged past Newcastle 2-1 to climb back into second in the Premier League.",
-   "link": "https://www.espn.com/soccer/story/_/id/50885478/newcastle-vs-man-city-live-premier-league-updates-score",
-   "image": "https://a.espncdn.com/photo/2026/1226/r1764429_1296x729_16-9.jpg",
-   "published": "2026-12-26T22:40:40Z",
-   "source": "ESPN",
-   "english": true
-  },
-  {
-   "title": "哪些英超球员在节礼日被禁赛？",
-   "title_en": "Which Premier League players are banned for Boxing Day?",
-   "summary": "今年圣诞节，一些英超球员将获得额外的休息时间——尽管他们可能更喜欢在球场上。",
-   "link": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
-   "image": "https://a.espncdn.com/photo/2025/1227/r1593934_1296x729_16-9.jpg",
-   "published": "2026-12-26T12:12:29Z",
+   "title": "转会传闻、新闻：如果维尼修斯·儒尼奥离开，皇马想要哈兰德和奥利塞",
+   "title_en": "Transfer rumors, news: Real Madrid want Haaland, Olise if Vinícius Júnior leaves",
+   "summary": "如果维尼修斯·儒尼奥尔离开伯纳乌，皇马可能会转向曼城前锋埃尔林·哈兰德或拜仁慕尼黑边锋迈克尔·奥利斯。 Transfer Talk 有最新的。",
+   "link": "https://www.espn.com/soccer/story/_/id/50890201/transfer-rumors-news-real-madrid-haaland-olise-vinicius",
+   "image": "https://a.espncdn.com/photo/2026/1227/r1764541_1296x729_16-9.jpg",
+   "published": "2026-12-27T10:05:54Z",
    "source": "ESPN",
    "english": false
   },
@@ -1328,7 +1298,37 @@
    "summary": "ESPN 详细分析了整个时间线，以及曼城是如何被判有罪的。",
    "link": "https://www.espn.com/soccer/story/_/id/50713707/man-city-premier-league-line",
    "image": "https://a.espncdn.com/photo/2026/0930/r1723813_1296x729_16-9.jpg",
-   "published": "2026-12-26T12:11:17Z",
+   "published": "2026-12-27T09:33:39Z",
+   "source": "ESPN",
+   "english": false
+  },
+  {
+   "title": "菲约托夫特：多纳鲁马为曼城犯下了令人难以置信的错误",
+   "title_en": "Fjørtoft: Donnarumma is making unbelievable mistakes for Man City",
+   "summary": "Jan Åge Fjørtoft 对 Gianluigi Donnarumma 在英超联赛对阵纽卡斯尔的比赛中犯下的重大错误表示担忧。",
+   "link": "https://www.espn.com/video/clip/_/id/50887438/donnarumma-making-unbelievable-mistakes-man-city",
+   "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1226/dm_261226_Fjortoft_Donnarumma_is_making_unbelievable_mistakes_for_Man_City/dm_261226_Fjortoft_Donnarumma_is_making_unbelievable_mistakes_for_Man_City.jpg",
+   "published": "2026-12-26T23:59:46Z",
+   "source": "ESPN",
+   "english": false
+  },
+  {
+   "title": "恩佐·马雷斯卡表示，在纽卡斯尔失误后，他将考虑放弃吉安路易吉·多纳鲁马",
+   "title_en": "Enzo Maresca says he will consider dropping Gianluigi Donnarumma after Newcastle error",
+   "summary": "恩佐·马雷斯卡表示，在曼城2-1战胜泰恩赛德的比赛中，曼城门将吉安路易吉·多纳鲁马再次犯错，为纽卡斯尔联扳平比分，他表示他将考虑放弃吉安路易吉·多纳鲁马。",
+   "link": "https://www.espn.com/soccer/story/_/id/50886794/gianluigi-donnarumma-man-city",
+   "image": "https://a.espncdn.com/photo/2026/1226/r1764443_1296x729_16-9.jpg",
+   "published": "2026-12-26T23:40:42Z",
+   "source": "ESPN",
+   "english": false
+  },
+  {
+   "title": "纽卡斯尔 1-2 曼城：马雷斯卡的球队凭借多库绝技获得第二名 - 事实确实如此",
+   "title_en": "Newcastle 1-2 Man City: Maresca's side go second courtesy of Doku stunner - as it happened",
+   "summary": "杰里米·多库的惊人进球证明了这一点，曼城以 2-1 击败纽卡斯尔，重新回到英超联赛第二位。",
+   "link": "https://www.espn.com/soccer/story/_/id/50885478/newcastle-vs-man-city-live-premier-league-updates-score",
+   "image": "https://a.espncdn.com/photo/2026/1226/r1764429_1296x729_16-9.jpg",
+   "published": "2026-12-26T22:40:40Z",
    "source": "ESPN",
    "english": false
   }
