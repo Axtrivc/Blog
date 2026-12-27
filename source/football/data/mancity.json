@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-27T19:26:17+08:00",
+ "updated": "2026-12-28T01:00:20+08:00",
  "slug": "mancity",
  "id": "382",
  "name": "曼城",
@@ -685,6 +685,21 @@
    },
    {
     "rank": 8,
+    "id": "363",
+    "name": "切尔西",
+    "name_en": "Chelsea",
+    "played": 17,
+    "won": 8,
+    "drawn": 2,
+    "lost": 7,
+    "gf": 33,
+    "ga": 30,
+    "gd": 3,
+    "points": 26,
+    "me": false
+   },
+   {
+    "rank": 9,
     "id": "306",
     "name": "赫尔城",
     "name_en": "Hull",
@@ -699,7 +714,7 @@
     "me": false
    },
    {
-    "rank": 9,
+    "rank": 10,
     "id": "361",
     "name": "纽卡斯尔",
     "name_en": "Newcastle",
@@ -711,21 +726,6 @@
     "ga": 23,
     "gd": 3,
     "points": 25,
-    "me": false
-   },
-   {
-    "rank": 10,
-    "id": "363",
-    "name": "切尔西",
-    "name_en": "Chelsea",
-    "played": 16,
-    "won": 7,
-    "drawn": 2,
-    "lost": 7,
-    "gf": 30,
-    "ga": 29,
-    "gd": 1,
-    "points": 23,
     "me": false
    },
    {
@@ -808,13 +808,13 @@
     "id": "388",
     "name": "考文垂",
     "name_en": "Coventry",
-    "played": 16,
+    "played": 17,
     "won": 5,
     "drawn": 1,
-    "lost": 10,
-    "gf": 17,
-    "ga": 34,
-    "gd": -17,
+    "lost": 11,
+    "gf": 18,
+    "ga": 37,
+    "gd": -19,
     "points": 16,
     "me": false
    },
@@ -1283,14 +1283,14 @@
  ],
  "news": [
   {
-   "title": "转会传闻、新闻：如果维尼修斯·儒尼奥离开，皇马想要哈兰德和奥利塞",
-   "title_en": "Transfer rumors, news: Real Madrid want Haaland, Olise if Vinícius Júnior leaves",
-   "summary": "如果维尼修斯·儒尼奥尔离开伯纳乌，皇马可能会转向曼城前锋埃尔林·哈兰德或拜仁慕尼黑边锋迈克尔·奥利斯。 Transfer Talk 有最新的。",
-   "link": "https://www.espn.com/soccer/story/_/id/50890201/transfer-rumors-news-real-madrid-haaland-olise-vinicius",
-   "image": "https://a.espncdn.com/photo/2026/1227/r1764541_1296x729_16-9.jpg",
-   "published": "2026-12-27T10:05:54Z",
+   "title": "Maresca: Donnarumma may need resting after his mistakes",
+   "title_en": "Maresca: Donnarumma may need resting after his mistakes",
+   "summary": "Manchester City manager Enzo Maresca believes Gianluigi Donnarumma may need 'resting' after his mistake against Newcastle in the Premier League.",
+   "link": "https://www.espn.com/video/clip/_/id/50891753/donnarumma-need-resting-mistakes",
+   "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1227/dm_261227_COM_SOC_Analysis_Maresca3A_Donnarumma_may_need_resting_after_his_mistakes_GLOBAL_2026-12-27/dm_261227_COM_SOC_Analysis_Maresca3A_Donnarumma_may_need_resting_after_his_mistakes_GLOBAL_2026-12-27.jpg",
+   "published": "2026-12-27T15:56:24Z",
    "source": "ESPN",
-   "english": false
+   "english": true
   },
   {
    "title": "曼城财务违规时间表：俱乐部何时被指控、指控、有罪？",
