@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-28T02:35:36+08:00",
+ "updated": "2026-12-28T10:15:08+08:00",
  "slug": "manutd",
  "id": "360",
  "name": "曼联",
@@ -583,14 +583,14 @@
     "id": "359",
     "name": "阿森纳",
     "name_en": "Arsenal",
-    "played": 16,
+    "played": 17,
     "won": 11,
-    "drawn": 4,
+    "drawn": 5,
     "lost": 1,
-    "gf": 28,
-    "ga": 14,
+    "gf": 29,
+    "ga": 15,
     "gd": 14,
-    "points": 37,
+    "points": 38,
     "me": false
    },
    {
@@ -850,6 +850,21 @@
    },
    {
     "rank": 19,
+    "id": "384",
+    "name": "水晶宫",
+    "name_en": "C Palace",
+    "played": 17,
+    "won": 3,
+    "drawn": 4,
+    "lost": 10,
+    "gf": 23,
+    "ga": 39,
+    "gd": -16,
+    "points": 13,
+    "me": false
+   },
+   {
+    "rank": 20,
     "id": "373",
     "name": "伊普斯维奇",
     "name_en": "Ipswich",
@@ -861,21 +876,6 @@
     "ga": 35,
     "gd": -17,
     "points": 13,
-    "me": false
-   },
-   {
-    "rank": 20,
-    "id": "384",
-    "name": "水晶宫",
-    "name_en": "C Palace",
-    "played": 16,
-    "won": 3,
-    "drawn": 3,
-    "lost": 10,
-    "gf": 22,
-    "ga": 38,
-    "gd": -16,
-    "points": 12,
     "me": false
    }
   ],
@@ -1374,54 +1374,54 @@
  ],
  "news": [
   {
-   "title": "英超联赛实时更新：曼联对阵森林队夺取控制权",
-   "title_en": "Premier League live updates: Man United seize control vs. Forest",
-   "summary": "尤里·蒂莱曼斯为曼联率先进球，曼联凭借战胜诺丁汉森林的比赛而脱离降级区。加入 ESPN 了解最新动态。",
-   "link": "https://www.espn.com/soccer/story/_/id/50851408/premier-league-live-updates-man-united-chelsea-arsenal",
-   "image": "https://a.espncdn.com/photo/2026/1227/r1764618_1296x729_16-9.jpg",
-   "published": "2026-12-27T17:51:15Z",
+   "title": "Man United move out of relegation zone with win over Forest",
+   "title_en": "Man United move out of relegation zone with win over Forest",
+   "summary": "Marcus Rashford's first goal for Manchester United in two years lifts the Red Devils to a much-needed 2-0 win over Nottingham Forest.",
+   "link": "https://www.espn.com/video/clip/_/id/50895524/man-united-move-relegation-zone-win-forest",
+   "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1227/dm_261227_EPL_Highlight_Man_United_move_out_of_relegation_zone_with_win_over_Forest__20262812_AUS_ONLY/dm_261227_EPL_Highlight_Man_United_move_out_of_relegation_zone_with_win_over_Forest__20262812_AUS_ONLY.jpg",
+   "published": "2026-12-27T23:27:09Z",
    "source": "ESPN",
-   "english": false
+   "english": true
   },
   {
-   "title": "马库斯·拉什福德两年多来首次为曼联进球",
-   "title_en": "Marcus Rashford scores for Man United for the first time in more than two years",
-   "summary": "马库斯·拉什福德两年多来首次为曼联进球。",
-   "link": "https://www.espn.com/soccer/story/_/id/50892415/man-united-marcus-rashford-goal-nottingham-forest",
-   "image": "https://a.espncdn.com/photo/2026/1227/r1764629_1296x729_16-9.jpg",
-   "published": "2026-12-27T18:07:38Z",
+   "title": "Hutchison: Pochettino should not amend his current starting XI before Sunderland",
+   "title_en": "Hutchison: Pochettino should not amend his current starting XI before Sunderland",
+   "summary": "Don Hutchison believes that Pochettino should not make changes to Manchester United's current starting XI, following their 2-0 victory against Nottingham Forest in the Premier League.",
+   "link": "https://www.espn.com/video/clip/_/id/50895056/pochettino-not-amend-current-starting-xi-sunderland",
+   "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1227/dm_261227_Hutchison_Pochettino_should_not_amend_his_current_starting_XI_before_Sunderland/dm_261227_Hutchison_Pochettino_should_not_amend_his_current_starting_XI_before_Sunderland.jpg",
+   "published": "2026-12-27T23:36:23Z",
    "source": "ESPN",
-   "english": false
+   "english": true
   },
   {
-   "title": "曼联 vs 诺丁汉森林直播：英超联赛比分、更新和评论",
-   "title_en": "Man United vs. Nottingham Forest LIVE: Premier League score, updates and commentary",
-   "summary": "曼联有机会摆脱英超联赛垫底的困境。关注 ESPN 的直播。",
-   "link": "https://www.espn.com/soccer/story/_/id/50891415/man-united-nottingham-forest-live-premier-league-updates",
-   "image": "https://a.espncdn.com/photo/2026/1227/r1764620_1296x729_16-9.jpg",
-   "published": "2026-12-27T17:52:51Z",
+   "title": "Roy Keane backs Marcus Rashford to be a hero for Man United",
+   "title_en": "Roy Keane backs Marcus Rashford to be a hero for Man United",
+   "summary": "Roy Keane has said he believes Marcus Rashford can still be a hero for Manchester United after Gary Neville suggested the forward's relationship with the club had become a \"marriage of convenience.\"",
+   "link": "https://www.espn.com/soccer/story/_/id/50894145/man-united-marcus-rashford-roy-keane-gary-neville",
+   "image": "https://a.espncdn.com/photo/2026/1227/r1764730_1296x729_16-9.jpg",
+   "published": "2026-12-27T21:34:55Z",
    "source": "ESPN",
-   "english": false
+   "english": true
   },
   {
-   "title": "曼联球迷将老特拉福德球场变成绿色和金色，以抗议所有权",
-   "title_en": "Man United fans turn Old Trafford green and gold in latest protest against ownership",
-   "summary": "周日，数千名曼联球迷将老特拉福德球场的内部变成了绿色和金色，这是他们对俱乐部所有权的最新抗议。",
-   "link": "https://www.espn.com/soccer/story/_/id/50892088/man-united-protests-glazers-ownership-green-gold",
-   "image": "https://a.espncdn.com/photo/2026/1227/r1764604_1296x729_16-9.jpg",
-   "published": "2026-12-27T17:10:47Z",
+   "title": "Relegation fears remain, but Man United's big win bodes well for survival",
+   "title_en": "Relegation fears remain, but Man United's big win bodes well for survival",
+   "summary": "Manchester United have spent the last few weeks demonstrating why they could get relegated. Against Nottingham Forest, they showed the talent and character they still possess.",
+   "link": "https://www.espn.com/soccer/story/_/id/50891838/man-united-premier-league-survival-relegation",
+   "image": "https://a.espncdn.com/photo/2026/1227/r1764711_1296x729_16-9.jpg",
+   "published": "2026-12-27T21:30:35Z",
    "source": "ESPN",
-   "english": false
+   "english": true
   },
   {
-   "title": "转会传闻、新闻：曼联的马库斯·拉什福德将加盟拜仁哈里·凯恩？",
-   "title_en": "Transfer rumors, news: Man United's Marcus Rashford to join Harry Kane at Bayern?",
-   "summary": "拜仁正在追踪曼联前锋马库斯·拉什福德一月份的转会事宜。 Transfer Talk 有最新的。",
-   "link": "https://www.espn.com/soccer/story/_/id/50890201/transfer-rumors-news-real-madrid-haaland-olise-vinicius",
-   "image": "https://a.espncdn.com/photo/2026/1220/r1762353_1296x729_16-9.jpg",
-   "published": "2026-12-27T15:56:01Z",
+   "title": "Pochettino: I want Rashford to stay at Manchester United",
+   "title_en": "Pochettino: I want Rashford to stay at Manchester United",
+   "summary": "Manchester United manager Mauricio Pochettino has revealed that he wants Marcus Rashford to stay at the club.",
+   "link": "https://www.espn.com/video/clip/_/id/50894003/want-rashford-stay-manchester-united",
+   "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1227/dm_261227_COM_SOC_Analysis_Pochettino3A_I_want_Rashford_to_stay_at_Manchester_United_GLOBAL_2026-12-27/dm_261227_COM_SOC_Analysis_Pochettino3A_I_want_Rashford_to_stay_at_Manchester_United_GLOBAL_2026-12-27.jpg",
+   "published": "2026-12-27T20:51:44Z",
    "source": "ESPN",
-   "english": false
+   "english": true
   }
  ],
  "sources": {

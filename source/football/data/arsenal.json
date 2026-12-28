@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-28T02:35:36+08:00",
+ "updated": "2026-12-28T10:15:08+08:00",
  "slug": "arsenal",
  "id": "359",
  "name": "阿森纳",
@@ -13,53 +13,36 @@
  },
  "summary": {
   "rank": 1,
-  "points": 37,
-  "played": 16,
+  "points": 38,
+  "played": 17,
   "won": 11,
-  "drawn": 4,
+  "drawn": 5,
   "lost": 1,
-  "gf": 28,
-  "ga": 14,
+  "gf": 29,
+  "ga": 15,
   "gd": 14,
   "of": 20
  },
- "form": "DDLWW",
+ "form": "DLWWD",
  "live": null,
  "next": {
-  "id": "401878735",
-  "date": "2026-12-27T19:00Z",
+  "id": "401879191",
+  "date": "2026-12-30T19:30Z",
   "comp": "eng.1",
   "comp_zh": "英超",
   "round": "",
   "state": "pre",
   "home": false,
   "opp": {
-   "id": "384",
-   "name": "水晶宫",
-   "name_en": "C Palace",
-   "abbr": "CRY"
+   "id": "370",
+   "name": "富勒姆",
+   "name_en": "Fulham",
+   "abbr": "FUL"
   },
-  "venue": "Selhurst Park",
-  "link": "https://www.espn.com/soccer/match/_/gameId/401878735/arsenal-crystal-palace"
+  "venue": "Craven Cottage",
+  "link": "https://www.espn.com/soccer/match/_/gameId/401879191/arsenal-fulham"
  },
  "upcoming": [
-  {
-   "id": "401878735",
-   "date": "2026-12-27T19:00Z",
-   "comp": "eng.1",
-   "comp_zh": "英超",
-   "round": "",
-   "state": "pre",
-   "home": false,
-   "opp": {
-    "id": "384",
-    "name": "水晶宫",
-    "name_en": "C Palace",
-    "abbr": "CRY"
-   },
-   "venue": "Selhurst Park",
-   "link": "https://www.espn.com/soccer/match/_/gameId/401878735/arsenal-crystal-palace"
-  },
   {
    "id": "401879191",
    "date": "2026-12-30T19:30Z",
@@ -127,26 +110,26 @@
    },
    "venue": "Valley Parade",
    "link": "https://www.espn.com/soccer/match/_/gameId/401939126/arsenal-bradford-city"
-  }
- ],
- "calendar": [
+  },
   {
-   "id": "401878735",
-   "date": "2026-12-27T19:00Z",
+   "id": "401878723",
+   "date": "2027-01-16T15:00Z",
    "comp": "eng.1",
    "comp_zh": "英超",
    "round": "",
    "state": "pre",
    "home": false,
    "opp": {
-    "id": "384",
-    "name": "水晶宫",
-    "name_en": "C Palace",
-    "abbr": "CRY"
+    "id": "306",
+    "name": "赫尔城",
+    "name_en": "Hull",
+    "abbr": "HUL"
    },
-   "venue": "Selhurst Park",
-   "link": "https://www.espn.com/soccer/match/_/gameId/401878735/arsenal-crystal-palace"
-  },
+   "venue": "The MKM Stadium",
+   "link": "https://www.espn.com/soccer/match/_/gameId/401878723/arsenal-hull-city"
+  }
+ ],
+ "calendar": [
   {
    "id": "401879191",
    "date": "2026-12-30T19:30Z",
@@ -469,9 +452,46 @@
    },
    "venue": "Vitality Stadium",
    "link": "https://www.espn.com/soccer/match/_/gameId/401878680/arsenal-afc-bournemouth"
+  },
+  {
+   "id": "401878676",
+   "date": "2027-05-01T14:00Z",
+   "comp": "eng.1",
+   "comp_zh": "英超",
+   "round": "",
+   "state": "pre",
+   "home": true,
+   "opp": {
+    "id": "367",
+    "name": "热刺",
+    "name_en": "Spurs",
+    "abbr": "TOT"
+   },
+   "venue": "Emirates Stadium",
+   "link": "https://www.espn.com/soccer/match/_/gameId/401878676/tottenham-hotspur-arsenal"
   }
  ],
  "recent": [
+  {
+   "id": "401878735",
+   "date": "2026-12-27T19:00Z",
+   "comp": "eng.1",
+   "comp_zh": "英超",
+   "round": "",
+   "state": "post",
+   "home": false,
+   "opp": {
+    "id": "384",
+    "name": "水晶宫",
+    "name_en": "C Palace",
+    "abbr": "CRY"
+   },
+   "venue": "Selhurst Park",
+   "link": "https://www.espn.com/soccer/match/_/gameId/401878735/arsenal-crystal-palace",
+   "gf": 1,
+   "ga": 1,
+   "result": "D"
+  },
   {
    "id": "401879204",
    "date": "2026-12-20T16:30Z",
@@ -551,26 +571,6 @@
    "gf": 1,
    "ga": 1,
    "result": "D"
-  },
-  {
-   "id": "401878750",
-   "date": "2026-12-02T20:15Z",
-   "comp": "eng.1",
-   "comp_zh": "英超",
-   "round": "",
-   "state": "post",
-   "home": false,
-   "opp": {
-    "id": "337",
-    "name": "布伦特福德",
-    "name_en": "Brentford",
-    "abbr": "BRE"
-   },
-   "venue": "Gtech Community Stadium",
-   "link": "https://www.espn.com/soccer/match/_/gameId/401878750/arsenal-brentford",
-   "gf": 1,
-   "ga": 1,
-   "result": "D"
   }
  ],
  "table": {
@@ -583,14 +583,14 @@
     "id": "359",
     "name": "阿森纳",
     "name_en": "Arsenal",
-    "played": 16,
+    "played": 17,
     "won": 11,
-    "drawn": 4,
+    "drawn": 5,
     "lost": 1,
-    "gf": 28,
-    "ga": 14,
+    "gf": 29,
+    "ga": 15,
     "gd": 14,
-    "points": 37,
+    "points": 38,
     "me": true
    },
    {
@@ -850,6 +850,21 @@
    },
    {
     "rank": 19,
+    "id": "384",
+    "name": "水晶宫",
+    "name_en": "C Palace",
+    "played": 17,
+    "won": 3,
+    "drawn": 4,
+    "lost": 10,
+    "gf": 23,
+    "ga": 39,
+    "gd": -16,
+    "points": 13,
+    "me": false
+   },
+   {
+    "rank": 20,
     "id": "373",
     "name": "伊普斯维奇",
     "name_en": "Ipswich",
@@ -861,21 +876,6 @@
     "ga": 35,
     "gd": -17,
     "points": 13,
-    "me": false
-   },
-   {
-    "rank": 20,
-    "id": "384",
-    "name": "水晶宫",
-    "name_en": "C Palace",
-    "played": 16,
-    "won": 3,
-    "drawn": 3,
-    "lost": 10,
-    "gf": 22,
-    "ga": 38,
-    "gd": -16,
-    "points": 12,
     "me": false
    }
   ],
@@ -1348,54 +1348,54 @@
  ],
  "news": [
   {
-   "title": "水晶宫 vs 阿森纳 LIVE：英超联赛更新、比分和评论",
-   "title_en": "Crystal Palace vs. Arsenal LIVE: Premier League updates, score and commentary",
-   "summary": "阿森纳前往水晶宫寻求一场胜利，以在英超积分榜上领先六分。关注 ESPN 直播。",
+   "title": "Arsenal's draw with Palace another sign that their defense is starting to falter",
+   "title_en": "Arsenal's draw with Palace another sign that their defense is starting to falter",
+   "summary": "Arsenal's Premier League title was built on an almost impregnable defense. This season, however, there are signs that the champions can be got at.",
+   "link": "https://www.espn.com/soccer/story/_/id/50895000/arsenal-crystal-palace-premier-league-defence-fallible",
+   "image": "https://a.espncdn.com/photo/2026/1227/r1764777_1296x729_16-9.jpg",
+   "published": "2026-12-28T00:19:32Z",
+   "source": "ESPN",
+   "english": true
+  },
+  {
+   "title": "Hislop: Arsenal are currently playing predictable football",
+   "title_en": "Hislop: Arsenal are currently playing predictable football",
+   "summary": "Shaka Hislop reacts to Arsenal's 1-1 draw against Crystal Palace, questioning whether the squad are playing 'like the best team in English football' should.",
+   "link": "https://www.espn.com/video/clip/_/id/50895361/arsenal-currently-playing-predictable-football",
+   "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1227/dm_261227_Hislop_Arsenal_are_currently_playing_predictable_football/dm_261227_Hislop_Arsenal_are_currently_playing_predictable_football.jpg",
+   "published": "2026-12-27T23:36:13Z",
+   "source": "ESPN",
+   "english": true
+  },
+  {
+   "title": "Frank miffed after VAR allows Arsenal goal: 'No doubt' Havertz got advantage",
+   "title_en": "Frank miffed after VAR allows Arsenal goal: 'No doubt' Havertz got advantage",
+   "summary": "Crystal Palace boss Thomas Frank said the Premier League needs to have more cameras for VAR use after Arsenal striker Kai Havertz's controversial goal was allowed to stand in Sunday's 1-1 draw at Selhurst Park.",
+   "link": "https://www.espn.com/soccer/story/_/id/50895035/frank-miffed-var-arsenal-goal-havertz-advantage",
+   "image": "https://a.espncdn.com/photo/2026/1227/r1764772_1296x729_16-9.jpg",
+   "published": "2026-12-27T23:02:18Z",
+   "source": "ESPN",
+   "english": true
+  },
+  {
+   "title": "Arsenal must 'look in the mirror' after Crystal Palace draw - Mikel Arteta",
+   "title_en": "Arsenal must 'look in the mirror' after Crystal Palace draw - Mikel Arteta",
+   "summary": "Mikel Arteta said Arsenal \"need to look in the mirror\" after they failed to restore their six-point lead at the Premier League summit following a 1-1 draw with Crystal Palace at Selhurst Park on Sunday.",
+   "link": "https://www.espn.com/soccer/story/_/id/50895294/arsenal-frustrated-crystal-palace-draw-arteta",
+   "image": "https://a.espncdn.com/photo/2026/1227/r1764778_594x334_16-9.jpg",
+   "published": "2026-12-28T00:17:23Z",
+   "source": "ESPN",
+   "english": true
+  },
+  {
+   "title": "Crystal Palace 1-1 Arsenal: Gunners drop points at Selhurst Park - as it happened",
+   "title_en": "Crystal Palace 1-1 Arsenal: Gunners drop points at Selhurst Park - as it happened",
+   "summary": "Arsenal failed to move six points clear at the top of the Premier League as Axel Disasi cancelled out Kai Havertz's opener at Selhurst Park on Sunday.",
    "link": "https://www.espn.com/soccer/story/_/id/50892203/crystal-palace-arsenal-live-premier-league-updates-score",
-   "image": "https://a.espncdn.com/photo/2026/1227/r1764635_594x334_16-9.jpg",
-   "published": "2026-12-27T18:19:46Z",
+   "image": "https://a.espncdn.com/photo/2026/1227/r1764715_1296x729_16-9.jpg",
+   "published": "2026-12-27T21:34:02Z",
    "source": "ESPN",
-   "english": false
-  },
-  {
-   "title": "阿森纳的米克尔·阿尔特塔对“非常危险”的水晶宫冲突保持警惕",
-   "title_en": "Arsenal's Mikel Arteta wary of 'very dangerous' Crystal Palace clash",
-   "summary": "米克尔·阿尔特塔在阿森纳与水晶宫的“非常危险”的冲突之前敲响了警钟，他要求他的英超冠军在追求背靠背冠军的过程中保持警惕。",
-   "link": "https://www.espn.com/soccer/story/_/id/50886962/arsenal-mikel-arteta-crystal-palace",
-   "image": "https://a.espncdn.com/photo/2026/1226/r1764446_1296x729_16-9.jpg",
-   "published": "2026-12-26T22:52:04Z",
-   "source": "ESPN",
-   "english": false
-  },
-  {
-   "title": "米克尔·阿尔特塔暗示一月转会：依赖球员保持健康是“有风险的”",
-   "title_en": "Mikel Arteta hints at January transfers: 'Risky' to rely on players staying fit",
-   "summary": "米克尔·阿尔特塔暗示，阿森纳将在一月份转会市场上积极寻求补强，此前他表示依靠球员在赛季后半段保持健康是“有风险的”。",
-   "link": "https://www.espn.com/soccer/story/_/id/50872589/arsenal-mikel-arteta-transfers",
-   "image": "https://a.espncdn.com/photo/2026/1218/r1761603_1296x729_16-9.jpg",
-   "published": "2026-12-27T09:19:37Z",
-   "source": "ESPN",
-   "english": false
-  },
-  {
-   "title": "哪些英超球员在节礼日被禁赛？",
-   "title_en": "Which Premier League players are banned for Boxing Day?",
-   "summary": "今年圣诞节，一些英超球员将获得额外的休息时间——尽管他们可能更喜欢在球场上。",
-   "link": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
-   "image": "https://a.espncdn.com/photo/2025/1227/r1593934_1296x729_16-9.jpg",
-   "published": "2026-12-26T12:12:29Z",
-   "source": "ESPN",
-   "english": false
-  },
-  {
-   "title": "转会传闻、新闻：阿森纳有意租借皇马球员维尼修斯·儒尼奥尔",
-   "title_en": "Transfer rumors, news: Arsenal eye loan move for Real Madrid's Vinícius Júnior",
-   "summary": "皇马边锋维尼修斯·儒尼奥尔可能在一月份租借离开，这引起了阿森纳的兴趣。 Transfer Talk 有最新的。",
-   "link": "https://www.espn.com/soccer/story/_/id/50877559/transfer-rumors-news-arsenal-eye-vinicius-real-madrid",
-   "image": "https://a.espncdn.com/photo/2026/1210/r1758110_1296x729_16-9.jpg",
-   "published": "2026-12-25T20:20:52Z",
-   "source": "ESPN",
-   "english": false
+   "english": true
   }
  ],
  "sources": {

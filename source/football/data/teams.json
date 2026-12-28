@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-28T02:35:36+08:00",
+ "updated": "2026-12-28T10:15:08+08:00",
  "teams": [
   {
    "slug": "arsenal",
@@ -8,14 +8,14 @@
    "name": "阿森纳",
    "league": "英超",
    "rank": 1,
-   "points": 37,
-   "played": 16,
-   "form": "DDLWW",
+   "points": 38,
+   "played": 17,
+   "form": "DLWWD",
    "next": {
-    "opponent": "水晶宫",
-    "opponent_id": "384",
+    "opponent": "富勒姆",
+    "opponent_id": "370",
     "home": false,
-    "kickoff": "2026-12-28T03:00:00+08:00",
+    "kickoff": "2026-12-31T03:30:00+08:00",
     "competition": "英超",
     "live": false
    }

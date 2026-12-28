@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-28T02:35:36+08:00",
+ "updated": "2026-12-28T10:15:08+08:00",
  "slug": "mancity",
  "id": "382",
  "name": "曼城",
@@ -583,14 +583,14 @@
     "id": "359",
     "name": "阿森纳",
     "name_en": "Arsenal",
-    "played": 16,
+    "played": 17,
     "won": 11,
-    "drawn": 4,
+    "drawn": 5,
     "lost": 1,
-    "gf": 28,
-    "ga": 14,
+    "gf": 29,
+    "ga": 15,
     "gd": 14,
-    "points": 37,
+    "points": 38,
     "me": false
    },
    {
@@ -850,6 +850,21 @@
    },
    {
     "rank": 19,
+    "id": "384",
+    "name": "水晶宫",
+    "name_en": "C Palace",
+    "played": 17,
+    "won": 3,
+    "drawn": 4,
+    "lost": 10,
+    "gf": 23,
+    "ga": 39,
+    "gd": -16,
+    "points": 13,
+    "me": false
+   },
+   {
+    "rank": 20,
     "id": "373",
     "name": "伊普斯维奇",
     "name_en": "Ipswich",
@@ -861,21 +876,6 @@
     "ga": 35,
     "gd": -17,
     "points": 13,
-    "me": false
-   },
-   {
-    "rank": 20,
-    "id": "384",
-    "name": "水晶宫",
-    "name_en": "C Palace",
-    "played": 16,
-    "won": 3,
-    "drawn": 3,
-    "lost": 10,
-    "gf": 22,
-    "ga": 38,
-    "gd": -16,
-    "points": 12,
     "me": false
    }
   ],
