@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-28T10:22:54+08:00",
+ "updated": "2026-12-28T21:40:32+08:00",
  "slug": "mancity",
  "id": "382",
  "name": "曼城",
@@ -1283,6 +1283,26 @@
  ],
  "news": [
   {
+   "title": "转会传闻、新闻：皇马认为巴塞罗那更有可能签下哈兰德",
+   "title_en": "Transfer rumors, news: Real Madrid believe Barcelona more likely to sign Haaland",
+   "summary": "皇家马德里相信竞争对手巴塞罗那更适合曼城前锋埃尔林·哈兰德。 Transfer Talk 有最新的。",
+   "link": "https://www.espn.com/soccer/story/_/id/50898888/transfer-rumors-news-real-madrid-barcelona-erling-haaland",
+   "image": "https://a.espncdn.com/photo/2026/1228/r1764898_1296x729_16-9.jpg",
+   "published": "2026-12-28T09:43:22Z",
+   "source": "ESPN",
+   "english": false
+  },
+  {
+   "title": "放弃吉安路易吉·多纳鲁马，韦恩·鲁尼告诉曼城",
+   "title_en": "Drop Gianluigi Donnarumma, Wayne Rooney tells Man City",
+   "summary": "韦恩·鲁尼表示，曼城必须放弃容易犯错的门将吉安路易吉·多纳鲁马。",
+   "link": "https://www.espn.com/soccer/story/_/id/50899008/gianluigi-donnarumma-wayne-rooney-man-city",
+   "image": "https://a.espncdn.com/photo/2026/1228/r1764897_1296x729_16-9.jpg",
+   "published": "2026-12-28T09:20:00Z",
+   "source": "ESPN",
+   "english": false
+  },
+  {
    "title": "马雷斯卡：多纳鲁马在犯错后可能需要休息",
    "title_en": "Maresca: Donnarumma may need resting after his mistakes",
    "summary": "曼城主帅恩佐·马雷斯卡认为吉安路易吉·多纳鲁马在英超对阵纽卡斯尔的比赛中犯下错误后可能需要“休息”。",
@@ -1309,26 +1329,6 @@
    "link": "https://www.espn.com/video/clip/_/id/50887438/donnarumma-making-unbelievable-mistakes-man-city",
    "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1226/dm_261226_Fjortoft_Donnarumma_is_making_unbelievable_mistakes_for_Man_City/dm_261226_Fjortoft_Donnarumma_is_making_unbelievable_mistakes_for_Man_City.jpg",
    "published": "2026-12-26T23:59:46Z",
-   "source": "ESPN",
-   "english": false
-  },
-  {
-   "title": "恩佐·马雷斯卡表示，在纽卡斯尔失误后，他将考虑放弃吉安路易吉·多纳鲁马",
-   "title_en": "Enzo Maresca says he will consider dropping Gianluigi Donnarumma after Newcastle error",
-   "summary": "恩佐·马雷斯卡表示，在曼城2-1战胜泰恩赛德的比赛中，曼城门将吉安路易吉·多纳鲁马再次犯错，为纽卡斯尔联扳平比分，他表示他将考虑放弃吉安路易吉·多纳鲁马。",
-   "link": "https://www.espn.com/soccer/story/_/id/50886794/gianluigi-donnarumma-man-city",
-   "image": "https://a.espncdn.com/photo/2026/1226/r1764443_1296x729_16-9.jpg",
-   "published": "2026-12-26T23:40:42Z",
-   "source": "ESPN",
-   "english": false
-  },
-  {
-   "title": "纽卡斯尔 1-2 曼城：马雷斯卡的球队凭借多库绝技获得第二名 - 事实确实如此",
-   "title_en": "Newcastle 1-2 Man City: Maresca's side go second courtesy of Doku stunner - as it happened",
-   "summary": "杰里米·多库的惊人进球证明了这一点，曼城以 2-1 击败纽卡斯尔，重新回到英超联赛第二位。",
-   "link": "https://www.espn.com/soccer/story/_/id/50885478/newcastle-vs-man-city-live-premier-league-updates-score",
-   "image": "https://a.espncdn.com/photo/2026/1226/r1764429_1296x729_16-9.jpg",
-   "published": "2026-12-26T22:40:40Z",
    "source": "ESPN",
    "english": false
   }

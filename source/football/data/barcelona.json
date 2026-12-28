@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-28T10:22:54+08:00",
+ "updated": "2026-12-28T21:40:32+08:00",
  "slug": "barcelona",
  "id": "83",
  "name": "巴塞罗那",
@@ -1374,6 +1374,16 @@
  ],
  "news": [
   {
+   "title": "转会传闻、新闻：皇马认为巴塞罗那更有可能签下哈兰德",
+   "title_en": "Transfer rumors, news: Real Madrid believe Barcelona more likely to sign Haaland",
+   "summary": "皇家马德里相信竞争对手巴塞罗那更适合曼城前锋埃尔林·哈兰德。 Transfer Talk 有最新的。",
+   "link": "https://www.espn.com/soccer/story/_/id/50898888/transfer-rumors-news-real-madrid-barcelona-erling-haaland",
+   "image": "https://a.espncdn.com/photo/2026/1228/r1764898_1296x729_16-9.jpg",
+   "published": "2026-12-28T09:43:22Z",
+   "source": "ESPN",
+   "english": false
+  },
+  {
    "title": "转会传闻、新闻：利物浦、曼联、巴萨正在监视阿森纳的本·怀特",
    "title_en": "Transfer rumors, news: Liverpool, Man Utd, Barça monitoring Arsenal's Ben White",
    "summary": "英格兰、西班牙和德国最大的俱乐部正在监视阿森纳后卫本·怀特。 Transfer Talk 有最新的。",
@@ -1410,16 +1420,6 @@
    "link": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
    "image": "https://a.espncdn.com/photo/2026/1201/r1753922_1296x729_16-9.jpg",
    "published": "2026-12-24T08:57:04Z",
-   "source": "ESPN",
-   "english": false
-  },
-  {
-   "title": "马克·伯纳尔与巴塞罗那续约至2031年",
-   "title_en": "Marc Bernal extends contract with Barcelona through 2031",
-   "summary": "西班牙冠军球队周三宣布，中场球员马克·伯纳尔已同意与巴塞罗那续约至 2031 年。",
-   "link": "https://www.espn.com/soccer/story/_/id/50866112/marc-bernal-extends-contract-barcelona-2031",
-   "image": "https://a.espncdn.com/photo/2026/0326/r1634097_1296x729_16-9.jpg",
-   "published": "2026-12-23T14:11:47Z",
    "source": "ESPN",
    "english": false
   }
