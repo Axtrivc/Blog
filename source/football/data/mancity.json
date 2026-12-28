@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-29T04:53:01+08:00",
+ "updated": "2026-12-29T07:31:59+08:00",
  "slug": "mancity",
  "id": "382",
  "name": "曼城",
@@ -1283,16 +1283,6 @@
  ],
  "news": [
   {
-   "title": "转会传闻、新闻：皇马认为巴塞罗那更有可能签下哈兰德",
-   "title_en": "Transfer rumors, news: Real Madrid believe Barcelona more likely to sign Haaland",
-   "summary": "皇家马德里相信竞争对手巴塞罗那更适合曼城前锋埃尔林·哈兰德。 Transfer Talk 有最新的。",
-   "link": "https://www.espn.com/soccer/story/_/id/50898888/transfer-rumors-news-real-madrid-barcelona-erling-haaland",
-   "image": "https://a.espncdn.com/photo/2026/1228/r1764898_1296x729_16-9.jpg",
-   "published": "2026-12-28T09:43:22Z",
-   "source": "ESPN",
-   "english": false
-  },
-  {
    "title": "放弃吉安路易吉·多纳鲁马，韦恩·鲁尼告诉曼城",
    "title_en": "Drop Gianluigi Donnarumma, Wayne Rooney tells Man City",
    "summary": "韦恩·鲁尼表示，曼城必须放弃容易犯错的门将吉安路易吉·多纳鲁马。",
@@ -1331,6 +1321,16 @@
    "published": "2026-12-26T23:59:46Z",
    "source": "ESPN",
    "english": false
+  },
+  {
+   "title": "Enzo Maresca says he will consider dropping Gianluigi Donnarumma after Newcastle error",
+   "title_en": "Enzo Maresca says he will consider dropping Gianluigi Donnarumma after Newcastle error",
+   "summary": "Enzo Maresca has said he will consider dropping Gianluigi Donnarumma after the Manchester City goalkeeper made another error to gift Newcastle United an equaliser during City's 2-1 win on Tyneside.",
+   "link": "https://www.espn.com/soccer/story/_/id/50886794/gianluigi-donnarumma-man-city",
+   "image": "https://a.espncdn.com/photo/2026/1226/r1764443_1296x729_16-9.jpg",
+   "published": "2026-12-26T23:40:42Z",
+   "source": "ESPN",
+   "english": true
   }
  ],
  "sources": {

@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-29T04:53:01+08:00",
+ "updated": "2026-12-29T07:31:59+08:00",
  "slug": "barcelona",
  "id": "83",
  "name": "巴塞罗那",
@@ -1384,16 +1384,6 @@
    "english": true
   },
   {
-   "title": "转会传闻、新闻：皇马认为巴塞罗那更有可能签下哈兰德",
-   "title_en": "Transfer rumors, news: Real Madrid believe Barcelona more likely to sign Haaland",
-   "summary": "皇家马德里相信竞争对手巴塞罗那更适合曼城前锋埃尔林·哈兰德。 Transfer Talk 有最新的。",
-   "link": "https://www.espn.com/soccer/story/_/id/50898888/transfer-rumors-news-real-madrid-barcelona-erling-haaland",
-   "image": "https://a.espncdn.com/photo/2026/1228/r1764898_1296x729_16-9.jpg",
-   "published": "2026-12-28T09:43:22Z",
-   "source": "ESPN",
-   "english": false
-  },
-  {
    "title": "转会传闻、新闻：利物浦、曼联、巴萨正在监视阿森纳的本·怀特",
    "title_en": "Transfer rumors, news: Liverpool, Man Utd, Barça monitoring Arsenal's Ben White",
    "summary": "英格兰、西班牙和德国最大的俱乐部正在监视阿森纳后卫本·怀特。 Transfer Talk 有最新的。",
@@ -1420,6 +1410,16 @@
    "link": "https://www.espn.com/video/clip/_/id/50872274/has-hansi-flick-created-perfect-winning-culture-barcelona",
    "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1224/dm_261224_COM_SOC_Analysis_Has_Hansi_Flick_created_the_perfect_winning_culture_at_Barcelona3F__GLOBAL_2026-12/dm_261224_COM_SOC_Analysis_Has_Hansi_Flick_created_the_perfect_winning_culture_at_Barcelona3F__GLOBAL_2026-12.jpg",
    "published": "2026-12-24T10:45:08Z",
+   "source": "ESPN",
+   "english": false
+  },
+  {
+   "title": "评选足球界最丑的圣诞毛衣：阿森纳、利物浦、曼联等",
+   "title_en": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
+   "summary": "这是一年中最美好的时光！我们仔细研究了足球俱乐部为球迷在假期穿着的最时尚、最花哨的毛衣。",
+   "link": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+   "image": "https://a.espncdn.com/photo/2026/1201/r1753922_1296x729_16-9.jpg",
+   "published": "2026-12-24T08:57:04Z",
    "source": "ESPN",
    "english": false
   }
