@@ -543,8 +543,8 @@ dialog::backdrop { background: var(--scrim); }
 .home-hero::after {
   content: ""; position: absolute; inset: 0; z-index: 2; pointer-events: none;
   background:
-    radial-gradient(ellipse 66% 56% at 10% 94%, color-mix(in srgb, var(--deep) 88%, transparent), transparent),
-    linear-gradient(180deg, transparent 45%, color-mix(in srgb, var(--deep) 16%, transparent) 67%, color-mix(in srgb, var(--deep) 80%, transparent));
+    radial-gradient(ellipse 53% 52% at 10% 94%, color-mix(in srgb, var(--deep) 90%, transparent), color-mix(in srgb, var(--deep) 62%, transparent) 44%, transparent),
+    linear-gradient(180deg, transparent 52%, color-mix(in srgb, var(--deep) 6%, transparent) 70%, color-mix(in srgb, var(--deep) 38%, transparent));
 }
 .home-hero .hero-motion {
   position: absolute; z-index: 3; top: 18px; right: 18px; color: var(--on-night);
@@ -556,7 +556,7 @@ dialog::backdrop { background: var(--scrim); }
     radial-gradient(70% 18% at var(--glint-x, 27%) 1%, color-mix(in srgb, var(--glint) 58%, transparent), transparent 72%),
     radial-gradient(70% 14% at 77% 99%, color-mix(in srgb, var(--dusk) 42%, transparent), transparent 65%),
     linear-gradient(137deg, var(--night-rule), transparent 52%, var(--night-rule)),
-    color-mix(in srgb, var(--night) 14%, transparent);
+    color-mix(in srgb, var(--night) 23%, transparent);
   box-shadow: inset 1px 1px 1px color-mix(in srgb, var(--glint) 64%, transparent),
     inset -1px -1px 1px color-mix(in srgb, var(--on-night) 46%, transparent),
     inset 0 -4px 7px var(--night-rule), 0 6px 16px color-mix(in srgb, var(--deep) 24%, transparent);
@@ -566,7 +566,10 @@ dialog::backdrop { background: var(--scrim); }
 .hero-motion svg { width: 16px; height: 16px; stroke-width: 2.6; }
 .hero-motion:not([data-paused]) path + path, .hero-motion[data-paused] path:first-child { display: none; }
 .home-hero .hero-motion:is(:hover, :focus-visible, [data-paused]) { background-color: var(--night-rule); }
-.hero-caption { position: absolute; left: 44px; bottom: 40px; z-index: 3; color: var(--on-night); }
+.hero-caption {
+  position: absolute; left: 44px; bottom: 40px; z-index: 3;
+  color: var(--on-night); text-shadow: 0 2px 8px color-mix(in srgb, var(--deep) 72%, transparent);
+}
 .hero-kicker { margin-bottom: 14px; font-size: var(--fs-xs); letter-spacing: .16em; color: var(--dusk); }
 .hero-caption h1 { font-size: clamp(32px, 3.15vw, 48px); line-height: 1.28; letter-spacing: .025em; }
 .hero-caption h1 > * { display: block; height: 1.28em; white-space: nowrap; }
@@ -1119,8 +1122,6 @@ dialog.img-zoom[open] img { animation: img-zoom-in var(--dur-3) var(--ease-out);
 @media (min-width: 768px) and (max-width: 1080px) {
   .search-pill-text, .search-pill kbd { display: none; }
   .search-pill { width: 38px; padding: 0; justify-content: center; }
-  .hero-caption { left: 28px; bottom: 92px; }
-  .hero-meta { right: 16px; bottom: 16px; padding-block: 9px; }
   .home-stage { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   .home-now { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr) minmax(0, 1fr); }
   .now-cell[data-now="listen"] { padding-right: 8px; }
@@ -1133,6 +1134,36 @@ dialog.img-zoom[open] img { animation: img-zoom-in var(--dur-3) var(--ease-out);
   .recent-list .ds-pill { display: none; }
   .home-columns { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .river-copy p:not(.mono) { display: none; }
+}
+/* 竖窄卡片会把河面亮部压在最后几个字下方。小平板改为横向取景，
+   较窄的双栏桌面将信息条放在题字下方，两者都不改动场景相机。 */
+@media (min-width: 768px) and (max-width: 920px) {
+  .home-stage { grid-template-columns: minmax(0, 1fr); min-height: auto; gap: var(--sp-5); }
+  .home-hero { height: clamp(440px, 68vw, 588px); }
+  .hero-caption { left: 28px; bottom: 28px; }
+  .hero-caption h1 { font-size: 36px; }
+  .hero-meta { right: 22px; bottom: 28px; padding-block: 12px; }
+  .now-bars { display: flex; }
+  .now-cell[data-now="listen"] { padding-right: 52px; }
+  .now-play { width: 32px; height: 32px; top: 50%; right: 14px; }
+  .now-cell small, .home-side .recent-list .ds-row:nth-child(n+5) { display: grid; }
+  .home-side .recent-list .ds-row { padding-block: 10px; }
+  .today-card { padding: 16px 20px; }
+  .river-copy p:not(.mono) { display: flex; }
+}
+@media (min-width: 921px) and (max-width: 1160px) {
+  .hero-caption { left: 28px; bottom: 94px; }
+  .hero-caption h1 { font-size: 30px; }
+  .hero-meta { right: 16px; bottom: 16px; padding-block: 9px; }
+  .home-hero::after {
+    background:
+      radial-gradient(ellipse 69% 48% at 14% 86%, color-mix(in srgb, var(--deep) 92%, transparent), color-mix(in srgb, var(--deep) 65%, transparent) 47%, transparent),
+      linear-gradient(180deg, transparent 56%, color-mix(in srgb, var(--deep) 48%, transparent));
+  }
+}
+@media (min-width: 768px) and (max-width: 1279px) {
+  .home-hero .hero-meta { background-color: color-mix(in srgb, var(--night) 48%, transparent); }
+  .home-hero .hero-meta time { color: var(--sun); }
 }
 @media (max-width: 1199px) {
   .post-grid { grid-template-columns: minmax(0, var(--w-prose)); justify-content: center; gap: var(--sp-4); }
@@ -1205,8 +1236,8 @@ dialog.img-zoom[open] img { animation: img-zoom-in var(--dur-3) var(--ease-out);
   .home-hero .hero-motion { top: 12px; right: 12px; }
   .home-hero::after {
     background:
-      radial-gradient(ellipse 75% 56% at 14% 89%, color-mix(in srgb, var(--deep) 94%, transparent), transparent),
-      linear-gradient(180deg, transparent 45%, color-mix(in srgb, var(--deep) 72%, transparent));
+      radial-gradient(ellipse 69% 54% at 14% 89%, color-mix(in srgb, var(--deep) 94%, transparent), color-mix(in srgb, var(--deep) 69%, transparent) 56%, transparent),
+      linear-gradient(180deg, transparent 56%, color-mix(in srgb, var(--deep) 38%, transparent));
   }
   .hero-caption { left: 22px; bottom: 22px; }
   .hero-caption h1 { font-size: clamp(24px, 7.2vw, 32px); }
@@ -1290,7 +1321,7 @@ dialog.img-zoom[open] img { animation: img-zoom-in var(--dur-3) var(--ease-out);
   .site-drawer::backdrop, .site-search::backdrop { -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
   .site-top, .site-top[data-scrolled], .site-top[data-scrolled] .site-nav [data-glass],
   .site-search, .site-drawer, .mini-player, .today-card { background: var(--bg-raised); }
-  .home-hero .hero-motion, .hero-meta { background: var(--night); }
+  .home-hero .hero-motion, .home-hero .hero-meta { background: var(--night); }
   .today-light { display: none; }
   .ds-track > :is([aria-pressed="true"], [aria-current], [aria-selected="true"]) { outline: 1px solid currentColor; }
 }

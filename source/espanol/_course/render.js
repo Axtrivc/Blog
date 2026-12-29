@@ -180,7 +180,7 @@ function renderHub(levels, lessons) {
       + '<ol class="es-units" data-es-reveal>';
     level.units.forEach((unit, i) => {
       const lesson = byUnit.get(unit.id);
-      html += '<li class="es-unit-row" id="' + unit.id + '"><a href="' + unitHref(unit.id) + '">'
+      html += '<li class="es-unit-row" id="' + unit.id + '"><a href="' + unitHref(unit.id) + '" tabindex="0">'
         + '<span class="es-unit-num">' + pad(i + 1) + '</span>'
         + '<span class="es-unit-text"><span class="es-unit-title">' + esc(unit.title) + '</span>'
         + '<span class="es-unit-summary">' + esc(unit.summary) + (lesson ? '<span class="es-tag">有讲义</span>' : '') + '</span></span>'
@@ -197,7 +197,7 @@ function renderHub(levels, lessons) {
       + '<ol class="es-units es-handout-list">';
     for (const lesson of lessons) {
       const unit = index.find(item => item.id === lesson.unit);
-      html += '<li class="es-unit-row"><a href="' + attr(lesson.href) + '">'
+      html += '<li class="es-unit-row"><a href="' + attr(lesson.href) + '" tabindex="0">'
         + '<span class="es-unit-num">' + esc(unit ? unit.level + '·' + pad(unit.number) : '') + '</span>'
         + '<span class="es-unit-text"><span class="es-unit-title">' + esc(lesson.short) + '</span>'
         + '<span class="es-unit-summary">' + esc(lesson.description || ('对应单元：' + (unit ? unit.title : lesson.unit))) + '</span></span>'

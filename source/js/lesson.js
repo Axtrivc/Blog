@@ -405,6 +405,17 @@
       if (typeof ResizeObserver === 'function') new ResizeObserver(resizeLevel).observe(tabs);
       addEventListener('scroll', queueLevel, { passive: true });
       addEventListener('resize', resizeLevel);
+      // 有些浏览器只要链接局部可见就不会应用 scroll-margin。
+      // 等原生焦点滚动结束后，只补偿被吸顶等级条遮住的键盘焦点。
+      page.addEventListener('focusin', ({ target }) => {
+        if (!target.matches('.es-unit-row > a:focus-visible')) return;
+        requestAnimationFrame(() => {
+          if (document.activeElement !== target) return;
+          if (target.getBoundingClientRect().top < tabs.getBoundingClientRect().bottom + 3) {
+            target.scrollIntoView({ block: 'start', behavior: 'instant' });
+          }
+        });
+      });
       resizeLevel();
     }
     return;
