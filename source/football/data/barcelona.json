@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-29T16:49:03+08:00",
+ "updated": "2026-12-30T02:08:20+08:00",
  "slug": "barcelona",
  "id": "83",
  "name": "巴塞罗那",
@@ -96,7 +96,7 @@
   },
   {
    "id": "401882733",
-   "date": "2027-01-17T20:00Z",
+   "date": "2027-01-17T15:15Z",
    "comp": "esp.1",
    "comp_zh": "西甲",
    "round": "",
@@ -183,7 +183,7 @@
   },
   {
    "id": "401882733",
-   "date": "2027-01-17T20:00Z",
+   "date": "2027-01-17T15:15Z",
    "comp": "esp.1",
    "comp_zh": "西甲",
    "round": "",
@@ -1374,6 +1374,16 @@
  ],
  "news": [
   {
+   "title": "拉明·亚马尔将在巴塞罗那度过整个职业生涯 - 经纪人豪尔赫·门德斯",
+   "title_en": "Lamine Yamal will spend entire career at Barcelona - agent Jorge Mendes",
+   "summary": "拉明·亚马尔的经纪人表示，拉明·亚马尔将在巴塞罗那度过他的整个职业生涯，因为西班牙冠军球队永远不会让他离开。",
+   "link": "https://www.espn.com/soccer/story/_/id/50908728/lamine-yamal-barcelona-jorge-mendes",
+   "image": "https://a.espncdn.com/photo/2026/1229/r1765214_1296x729_16-9.jpg",
+   "published": "2026-12-29T11:32:28Z",
+   "source": "ESPN",
+   "english": false
+  },
+  {
    "title": "皇马球员维尼修斯·儒尼奥尔将加盟巴塞罗那？为什么故事并不像看上去的那样",
    "title_en": "Real Madrid's Vinícius Júnior to join Barcelona? Why story isn't all it seems",
    "summary": "加泰罗尼亚媒体上一篇耸人听闻的转会报道似乎声称维尼修斯·儒尼奥尔已被提供给皇家马德里的死敌巴塞罗那。这肯定是好得令人难以置信吧？",
@@ -1410,16 +1420,6 @@
    "link": "https://www.espn.com/video/clip/_/id/50872274/has-hansi-flick-created-perfect-winning-culture-barcelona",
    "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1224/dm_261224_COM_SOC_Analysis_Has_Hansi_Flick_created_the_perfect_winning_culture_at_Barcelona3F__GLOBAL_2026-12/dm_261224_COM_SOC_Analysis_Has_Hansi_Flick_created_the_perfect_winning_culture_at_Barcelona3F__GLOBAL_2026-12.jpg",
    "published": "2026-12-24T10:45:08Z",
-   "source": "ESPN",
-   "english": false
-  },
-  {
-   "title": "评选足球界最丑的圣诞毛衣：阿森纳、利物浦、曼联等",
-   "title_en": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
-   "summary": "这是一年中最美好的时光！我们仔细研究了足球俱乐部为球迷在假期穿着的最时尚、最花哨的毛衣。",
-   "link": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
-   "image": "https://a.espncdn.com/photo/2026/1201/r1753922_1296x729_16-9.jpg",
-   "published": "2026-12-24T08:57:04Z",
    "source": "ESPN",
    "english": false
   }
