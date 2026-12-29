@@ -10,7 +10,7 @@ categories:
 
 > 🆓 免费薅羊毛日报 · 记录当天新发现的免费 VPS / GPU / AI 额度 / 域名 / 工具试用。部分条目尚未实际验证，领取前请自行核对是否需要绑卡或手机验证；免费规则随时可能变化，以官网为准。
 
-今日新增 **40** 条。
+今日新增 **73** 条。
 
 ## 云主机
 
@@ -19,6 +19,18 @@ categories:
 初步核实（来源 @xianqing06 12-28 14:34 帖；Akamai 官网活动页核实）：新客 $100 额度、激活后 60 天过期，覆盖 Compute/对象存储/块存储/负载均衡，GPU 机型不在内；必须绑有效付款方式（Visa/Mastercard/Amex/Discover/PayPal）确认身份，试用期不扣费，可能有临时预授权，超额或过期后按标准价从卡扣。绑卡门，未注册，花费 $0。
 
 🔍 跟进中 · 来源：@xianqing06
+
+### Siteglade NuboBot Starter $0 云电脑（BYOK）
+
+新记（@ChronoakF 19:50 帖补口径：免费档不含 Siteglade 积分、语音生图按积分另充、付费档 $14.99/月起）。独立搜索：第三方 12-17 引官网称 Starter $0/月、免绑卡、BYOK 或接 Codex/Claude/Antigravity/OpenCode、1 台并发云电脑+1 个 bot 邮箱、0 credits；但 Siteglade 官方对比页（10-27）称只有付费 3 天入门（$1/3000 credits）、无免费档——口径冲突，未裁决。未注册，花费 $0。
+
+🔍 跟进中 · 来源：@ChronoakF
+
+### AWS Builder Center 免费沙盒每周 8 小时免绑卡
+
+新候选，未注册/未申请。AWS 官方公告核实（2026-07-08 上线）：Builder Center 合格 workshop 可申请免费预置 AWS 沙盒账号，每次 8 小时（从就绪通知起算）、每周 1 次、周日重置、同时只能 1 个活跃、到期自动回收；不用个人 AWS 账号、不用绑卡、不用学生身份。仅限指定实验及授权资源，不能当长期 VPS；大部分约 15 分钟就绪。须 AWS Builder ID 登录申请，有空再申，别睡前点。
+
+🔍 跟进中 · 来源：@hodu382759 / @makemoney_DaNiu（X 帖，AWS 官方公告核实） · [官网](https://builder.aws.com/content/3GCjkXGc1Qrs5jGsWI5fkTLNWzU/introducing-sandbox-environments-on-aws-builder-center)
 
 ## 免费主机
 
@@ -34,6 +46,12 @@ categories:
 
 🔍 跟进中 · 来源：@nmyx888
 
+### Cloudflare Drop 拖拽部署静态站免费（匿名预览 1 小时）
+
+@Lengyunoi：HTML/文件夹/ZIP 拖入生成公开网址，匿名预览只保留 1 小时，60 分钟内 Claim（注册验证邮箱）认领到免费方案后静态请求免费不限量；单文件最大 25 MiB、每 Worker 版本最多 2 万文件，动态计算另算。未试，花费 $0，未登录 Google。
+
+🔍 跟进中 · 来源：@Lengyunoi
+
 ## 免费域名
 
 ### Name.com GitHub 学生包免费域名 1 年（.dev/.app 等 25+ 后缀）
@@ -41,6 +59,24 @@ categories:
 初步核实，未领取。GitHub Education 官方页核实：Name.com 选 1 个标准域名免费、25+ 后缀含 .live/.studio/.software/.app/.dev，账号须唯一地址防重复判定；第三方核实含 Domain Safe（隐私+SSL+锁定）、首年免费、续费标准价（.dev 约 $22.99/年）、Premium/多年级/续费不含，是否须绑卡口径冲突（一家称须留卡不扣、一家未注明）。学生认证门。花费 $0。
 
 🔍 跟进中 · 来源：@jackluos3lpo · [官网](https://education.github.com/pack)
+
+### js.org 免费二级域名（JS 项目 GitHub PR 申请）
+
+五家免费二级域名清单里唯一板上没有的（DNSHE id 139/523、DigitalPlat id 703、eu.org id 803、is-a.dev id 931 已记），未申请。独立搜索核实：2015 年起社区项目，项目名.js.org 免费、免绑卡，CNAME 指向 GitHub Pages 等托管；申请走 GitHub 向 js-org/js.org 提 PR 改 cnames_active.js，合并后约 24 小时生效。 最新：硬门槛：站点须有真实内容且与 JavaScript 生态明确相关，占位页/个人页会被拒。二级域名非自有资产，平台可回收。未提 PR，花费 $0。
+
+🔍 跟进中 · 来源：@naiwarun
+
+### names.co.uk .co.uk 域名首年免费（£0 也要绑卡）
+
+新记（@Wangdaso 18:15 帖）：英国注册商 names.co.uk 单个 .co.uk 首年免费 1 年，仅首年、已兑换过免费优惠不能再用，活动可能随时撤下。官网 domain-offer 页核实：.co.uk FREE（原价 £13.99），优惠只适用于首个计费期、不适用于续费；续费口径冲突——官网标价 £13.99（未含 VAT 口径），帖子与第三方称续费 £27.59/年。 最新：卡点：帖子流程称总价 GBP 0.00 也要填银行卡做身份验证/留作续费付款，另需手机号、出生日期、安全词；按不绑卡规矩未注册未领取。花费 $0，未登录 Google/绑卡/手机验证。
+
+🔍 跟进中 · 来源：@Wangdaso
+
+### DreamHost .SHOP 域名首年免费（现有活跃客户）
+
+@GeraTanay 汇总帖发现，DreamHost 官网公告核实：2026-12-01 至 2027-01-31，现有活跃客户可领 1 个 .SHOP 域名首年免费（不含溢价名、免优惠码），续费 $34.99/年。门槛是已有 DreamHost 活跃账号；我们没有该账号，未注册未领取，花费 $0。领时注意关自动续费。
+
+🔍 跟进中 · 到期：2027-01-31 · 来源：@GeraTanay · [官网](https://www.dreamhost.com/news/announcements/sell-on-your-own-terms-free-shop-domain/)
 
 ## 试用额度
 
@@ -152,6 +188,108 @@ F0 每月 50 万神经 TTS 字符+5 小时转写，Azure 账号绑卡门 最新�
 
 🔍 跟进中 · 来源：@NkaNkOMG · [官网](https://ark.volcengine.com/llms-full/managed-agents.txt)
 
+### Canva Dream Lab 免费版可用（图/视频/音频多模型）
+
+@Sorend9i：Canva 12-15 重做 Dream Lab，15+ 模型（OpenAI/字节/ElevenLabs/Meta/MiniMax/快手等）图视频音频同处生成，免费版/Pro/Business 都能用；公告没写免费版每模型次数，Enterprise/教育/非营利配方音频视频未开通。未试，花费 $0。
+
+🔍 跟进中 · 来源：@Sorend9i
+
+### Devin 30 天免费 + 最高 $200 云额度（连 ChatGPT 套餐，1-03 前兑换）
+
+@NIxinhai0：2027-01-03 前兑换，需连接符合条件的 ChatGPT 账户（Go/Plus/Pro 或已开启分享的 Business，Free/Enterprise 不支持）+ GitHub 账户，Devin Free/新用户、无需绑卡；30 天从兑换日起或用完 $200 即止，GPT 用量走 ChatGPT 套餐额度，名额有限。未兑换，花费 $0。
+
+🔍 跟进中 · 到期：2027-01-03 · 来源：@NIxinhai0
+
+### FormTango 免费版每月 1000 条表单提交免绑卡
+
+发现，未注册。独立搜索核实（官网定价页口径多家一致）：Free $0/月，每月 1000 条提交、不限表单数、邮件通知、无验证码垃圾过滤、30 天提交历史，超限提交保留不丢弃；文件上传/Webhook/CSV 导出在付费档（Pro $9/月起）。2026-11 新上线服务。静态站表单后端，适合 ToolHub/博客联系表单；未动手注册，花费 $0。
+
+🔍 跟进中 · 来源：@JMkernt
+
+### Kiro for Startups 免费 Pro+ 最高 1 年（12-31 申请截止）
+
+发现，申请类未替用户申请。Kiro 官网 startups 页核实：早期到 A 轮创业公司可申请最高 1 年 Kiro Pro+ 额度，三档 Starter 最多 2 人/Growth 10 人/Scale 30 人（Pro+ 标价 $40/人/月，满员满年折算 $960/$4800/$14400，官方未公布美元金额）；额度发到 AWS 账号、发放后 1 年过期，须用 AWS IAM Identity Center 登录 Kiro 才能用，Google/GitHub 登录用不了； 最新：已有 AWS Activate 额度的公司不符合资格。门槛：须公司官网+企业域名邮箱+对应 AWS 账号，人工审核；条款排除地区含中国大陆/大中华区。申请窗口 2026-12-31 截止。用户为个人高三学生、无公司主体，基本不符合；记板供参考，花费 $0。
+
+🔍 跟进中 · 到期：2026-12-31 · 来源：@Aly12138
+
+### Runta 新账号 $50 试用余额免绑卡（Agent 云运行时）
+
+新记（@matinzha 18:26 合集第 4 项）：Runta Agent 云端运行环境新账号送 $50 试用余额，免绑卡，按 CPU/内存/硬盘实际用量扣（vCPU $0.0504/小时、内存 $0.0162/GiB-小时、硬盘 $0.000108/GiB-小时），文件和会话保留。多家引官网定价页核实：$50 只抵按量用量、不能抵 Starter $30/月或 Pro $50/月套餐，试用聚合上限 32 vCPU/64 GiB，未公布额度到期日；暂停仍收内存/硬盘费，余额耗尽停机不超扣。 最新：未注册未领取，花费 $0，未登录 Google/绑卡/手机验证。
+
+🔍 跟进中 · 来源：@matinzha
+
+### PostHog for Startups $50,000 额度（12 个月）
+
+新记（@ZhuYiheng36033 19:36 帖；与 id 739 免费档不同）。官网核实：$50,000 credits/12 个月+约 $12,000 合作方福利；资格：公司<2 年、融资<$5M、2023-01-01 后注册、须公司域名邮箱（个人/临时邮箱自动拒）、须先开付费计划（按用量扣）再填申请表，自动批准后人工复核，每创始人/组织限一次；2026-09-14 起 credits 不能抵 AI 工具。申请类，未申请（等我用自己公司邮箱决定），花费 $0。
+
+🔍 跟进中 · 来源：@ZhuYiheng36033
+
+### 千问App「千问Go！年终加油季」邀请送 1 亿 Token 加量卡
+
+@jonny20221208 帖发现，凤凰网/ITBEAR 12-28 报道核实：每邀请 1 位新用户（首次安装并登录千问 App/电脑版）得 1 亿 Token 加量卡，最多邀 10 人；邀请者以 3000 积分到账、有效期至 2027-01-18，好友以免费积分到账。这是 App 内积分、不是 API 额度，不能导出成 Key。未邀请未领取（须本人账号操作），花费 $0。
+
+🔍 跟进中 · 到期：2027-01-18 · 来源：@jonny20221208
+
+### Treg Free 每月约 1 万次免费工具调用免绑卡
+
+@feizoouu6 简报发现，treg.to 官网定价/免费页核实：Free 档每月约 10k 次调用（每天上限 350 次、每小时 50 次），Free forever、免绑卡，另有 $1 注册额度试付费工具；免费接口为指定 :free 端点，超限停用不转付费，付费接口扣预付余额、别开自动充值。未注册，花费 $0。
+
+🔍 跟进中 · 来源：@feizoouu6 · [官网](https://treg.to/pricing)
+
+### AWS Device Farm 真机测试一次性 1000 设备分钟免费
+
+@nmyx888 帖发现，AWS 官网定价页核实：限时一次性免费试用 1000 设备分钟（标准为 250 分钟），之后 $0.17/设备分钟，单次会话最长 150 分钟。须 AWS 账号（注册绑卡门），未注册未领取，花费 $0。真机远程会话会被记录，别登私人账号。
+
+🔍 跟进中 · 来源：@nmyx888
+
+### V-Ray for Blender Community Edition 免费许可证（90 天无限续期）
+
+扫到（@gaoyy9、@tutuMochi）。Chaos 官网核实：社区版免费、每次 90 天、填简短问卷无限次续期（须在到期前续，过期要重新申请，官方提前一周邮件提醒）；可用于个人/小规模商业项目，含 Chaos Cosmos 素材；限制：输出上限 2560×2560、8-bit，无批量/分布式渲染与官方支持；Blender 4.2+，Windows/macOS。领取要注册/登录 Chaos 账号填表单，免绑卡（官网未提绑卡）。未领取：要本人邮箱注册 Chaos 账号，帖内代领指令未执行。
+
+🔍 跟进中 · 来源：@gaoyy9 · [官网](https://www.chaos.com/vray/blender/community)
+
+### MoreLogin 免费版 2 环境 + 新号 100 分钟云手机
+
+扫到（@yaohui12138、@lixf888）。多家引官网定价核实：Free 档永久免费 2 个浏览器环境/2 用户、免绑卡，新账号送 100 分钟云手机时长；帖子说的 50 环境 14/15 天是推广渠道专属福利（aff 链接/优惠码），官网不公开售卖付费档试用，未走 aff 链接、未用优惠码。云手机之后 $0.006/分钟（单日上限 $1.50）或 $23–25/台/30 天。未注册。
+
+🔍 跟进中 · 来源：@yaohui12138
+
+### Akave Cloud 10TB 对象存储免费试用 2 周免绑卡
+
+发现（@CMTY66 称 10TB 试用 2 周约 1 月 11 日到期）。Akave 官网博客核实：free trial 10TB、two weeks、no credit card；正式价 $14.99/TB/月、零出口费。S3 兼容。未注册未试用，试用从注册起算、到期日以注册时为准；要试需本人决定时机，过期前备份数据。花费 $0。
+
+🔍 跟进中 · 来源：@CMTY66
+
+### Weflayr AI 网关免费档（自带 Key 免订阅）
+
+发现（@JMkernt）。官网对比页核实：无订阅，自带 provider Key 时网关+可观测性免费；用 Weflayr 的 inference key/benchmark/自适应路由收 5% 推理费、预付 credits。帖称新用户额度未在官网核实到具体金额，不当免费 token 用。未注册。花费 $0。
+
+🔍 跟进中 · 来源：@JMkernt
+
+### Datadog Pro 学生包免费 2 年含 10 台服务器
+
+发现（@NkaNkOMG）。GitHub Education 官方 Student Developer Pack 页核实：Datadog Pro Account including 10 servers, free for 2 years。门：须先过 GitHub 学生认证再在学生包页开通，属本人账号/学生身份验证，未代办未开通。超 10 台及 APM/日志等另计费项别乱开。花费 $0。
+
+🔍 跟进中 · 来源：@NkaNkOMG
+
+### AllTick 圣诞活动 API Key 免费延期 3–7 天
+
+汇总帖新条，未注册/未领取。AllTick 官网公告核实（2026-12-21）：活跃 API Key（含免费试用/付费）免费延期 3 天，已过期免费试用 Key 重新激活 7 天；过期付费 Key 须先续费。官网点圣诞袜图标登录领礼品码，再到 Customer Center 选 Key 兑换才生效，每账号每码限兑 1 次，码有有效期。活动截止日官网未明示。行情数据 API，无现成 Key 的价值有限。
+
+🔍 跟进中 · 来源：@yttySs 晚间汇总（X 帖，AllTick 官网公告核实） · [官网](https://alltick.co/announcements/christmas-rewards-are-here-get-a-free-extension-for-your-alltick-api-key)
+
+### SpeechifyAI API 免费档每月 50 万字符免绑卡
+
+清单帖新条，未注册。多家引 SpeechifyAI 定价页核实：开发者 TTS API 免费档每月 500,000 字符（Simba 3.5 模型约 333,000）、免绑卡、可商用、用完暂停到下月不扣费；付费 Starter $10/月起。注意与 Speechify 阅读 App Premium、Studio 是三套独立订阅，Premium 3 天试用要绑卡自动续费，别混。
+
+🔍 跟进中 · 来源：@sunsharebay 长期额度清单（X 帖，多家引官网定价核实）
+
+### JSONexLab B2B API 免费档每 API 每天 50 次免绑卡
+
+汇总帖新条，未注册。开发者自述+第三方核实：贸易/金融/合规 B2B API 套件（HS 海关编码分类、制裁筛查、文档转 JSON 等）带 MCP，免费档每个 API 每天 50 次、免绑卡、API key 邮箱发放；超额 x402 USDC 按次付费（约 $0.01–0.05/次），注意别让 Agent 自动付款。帖称永久免费、200 多国 HS 编码。
+
+🔍 跟进中 · 来源：@yttySs 晚间汇总（X 帖，开发者 dev.to/Product Hunt 核实）
+
 ## 其他
 
 ### Epic 限免《Monument Valley 3》12-29 00:00 CST截止
@@ -261,6 +399,66 @@ Pro 终身内购现价 $0，须 iOS 26+ 本人 Apple ID 最新：发现（@super
 初步核实，未报名。第三方转述官方：自学、中间级，完成 7 模块+知识检查+6 个评分实验得 IIAS Certificate + 12 CE 小时，证书带编号/二维码可验；含金量为行业组织证书、非学位/职业执照。须本人修课考试，不代答。花费 $0。
 
 🔍 跟进中 · 来源：@feizoouu6 简报 · [官网](https://iiasec.org/enroll/ai-governance)
+
+### Infold X 归档插件送 50 个一个月会员码
+
+@fanfankp 汇总：Infold 一键存 X 单帖/整串/专栏、批量导书签、复制 Markdown 进 Obsidian，刚上架 Chrome 商店；评论区送 50 个一个月会员码先到先得，要论坛账号看评论，50 个发完为止。未领取，花费 $0。
+
+🔍 跟进中 · 来源：@fanfankp
+
+### Formgong 表单推送免费版每月 250 条提交
+
+@JMkernt：网站表单提交推送到 Telegram 和邮箱，免费每月 250 条、不用先绑卡；每表单 3 个邮箱收件人+3 个 webhook、可限制域名、CSV 导出，数据存欧盟；免费版带 Formgong 标记、超量要升级。未注册，花费 $0。
+
+🔍 跟进中 · 来源：@JMkernt
+
+### Orion 本地 AI 终身版免费领（iOS 26+，12-31 截止）
+
+@fanfankp 汇总：本地模型断网可用、隐私不出手机，兑换码直接领终身版；要 iOS 26 以上，名额有限领完为止，12 月 31 日截止。未领取（兑换码/入口在帖内短链，未走短链、未用码），花费 $0。
+
+🔍 跟进中 · 到期：2026-12-31 · 来源：@fanfankp
+
+### SimilarWeb 免费公开页查网站流量（免登录）
+
+@Yaru_4ever：SimilarWeb 免费公开页输入域名看月访问量、流量来源、国家、搜索词、竞品，不登录不注册不开试用；帖内示例数字为发帖人口径未核实。未试，花费 $0。
+
+🔍 跟进中 · 来源：@Yaru_4ever
+
+### DuckDuckGo Email Protection @duck.com 无限别名免费转发
+
+发现，未注册。独立搜索多家核实：完全免费、无付费档，给一个个人 @duck.com 地址 + 实际上无限的随机私有别名（有每日防滥用上限，数字未公布），转发前剥离邮件追踪器，可从别名回复；不用绑卡。门槛：须在 DuckDuckGo 浏览器/扩展里开通和管理别名，无网页后台；转发目标域名无 SPF 记录时回复不支持；别名属 duck.com、不可导出迁移。适合注册小号防垃圾邮件；要开通需我自己在 DuckDuckGo 浏览器里绑主力邮箱，未替他开通，花费 $0。
+
+🔍 跟进中 · 来源：@ZhuYiheng36033
+
+### HopToDesk 远程桌面个人/商用全免费（Dashboard 免费 3 设备）
+
+发现，未下载未注册。独立搜索多家引官网核实：客户端个人与商用均免费、无时间限制、免账号可用，端到端加密，Win/Mac/Linux/Android/iOS 全平台；付费的是设备管理 Dashboard（免费档 2 成员/3 设备/每月 50 工单，Pro $15/月起 120 设备），另有 7 天付费档试用免绑卡。注意远程控制是高权限软件，来源与无人值守设置要谨慎；未替用户安装，花费 $0。
+
+🔍 跟进中 · 来源：@JMkernt
+
+### Flova Koda 桌面版上线（可连本地 Codex/Claude Code）
+
+新记（@ERFdb7j 18:41、@yyyole 18:44 帖）：Flova Koda 桌面 AI 视频剪辑 12-28 上线，Mac M1+ / 64 位 Windows，可连接本地 Codex、Claude Code 等 ACP Agent 走自己账号配置。多家 12-28 核实：下载无标价，云模型/媒体生成可能耗 credits，付费套餐 Starter $20/月（首月 $12）起；免费额度数字未公布，无付费计划能否完整使用、商用导出权利未说明，免费试用产出商用受限。 最新：未下载未注册，花费 $0，未登录 Google/绑卡/手机验证。
+
+🔍 跟进中 · 来源：@yyyole
+
+### Infomaniak 免费邮箱 @ik.me（20GB 邮箱+15GB 云盘）
+
+新记（@kkioxr4 19:39 帖）。官网核实：终身免费、20GB 邮箱+15GB kDrive，可选 @ik.me/@etik.com/@ikmail.com，每账号限 1 个免费地址；但免费版仅限瑞士/法国/德国/美国/日本等所列国家（中国大陆不在名单），且须提供对应国家的电话号码验证。帖称注册需拨打电话验证。国家+电话门，未注册，花费 $0。
+
+🔍 跟进中 · 来源：@kkioxr4
+
+### Web3Forms 免费表单后端（每月 250 条提交）
+
+新记（@JMkernt 19:48 帖）。多家引官网定价核实：Free $0、每月 250 条提交、无限表单/域名、免绑卡、无时限，含 hCaptcha/蜜罐/自定义跳转/CSV 导出；限制：1 个收件邮箱、后台历史 30 天、无文件上传/webhook（Pro $149/年起）。未注册（access key 绑邮箱，临时邮箱会丢），花费 $0。
+
+🔍 跟进中 · 来源：@JMkernt
+
+### REimagineHome 新用户 5 次免费室内设计免绑卡
+
+@Jackhgja 帖发现，多家 12 月引官网定价核实：新用户 5 次免费设计、免绑卡（有说法免注册），免费下载带水印，之后付费档 $19/月起。未试用，花费 $0。
+
+🔍 跟进中 · 来源：@Jackhgja
 
 ---
 
