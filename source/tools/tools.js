@@ -254,7 +254,12 @@
   let remaining = FOCUS;
   let endsAt = 0;
   let pomoTimer = 0;
-  let count = Number(localStorage.getItem(countKey)) || 0;
+  // 禁用站点存储时仍可在本页计时，不能让后面的换算和格式化工具中断初始化。
+  let count = 0;
+  try {
+    const saved = Number(localStorage.getItem(countKey));
+    if (Number.isSafeInteger(saved) && saved > 0) count = saved;
+  } catch {}
   bar.style.strokeDasharray = String(circumference);
   countOut.textContent = String(count);
 

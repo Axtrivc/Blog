@@ -167,7 +167,18 @@ def sections_check(page, base):
             && box.top >= document.querySelector('.es-levels').getBoundingClientRect().bottom - 1
             && link.contains(document.elementFromPoint(box.left + box.width / 2, box.top + box.height / 2));
         }""")
+    # 一个视口阻止持久化，验证番茄钟不能让后续工具停止初始化。
+    if page.viewport_size["width"] == 320:
+        page.add_init_script("""Object.defineProperty(window, 'localStorage', {
+          get() { throw new DOMException('Storage disabled', 'SecurityError'); }
+        });""")
     visit(page, base, "/tools/")
+    assert page.locator("[data-conv-from] option").count() > 1
+    page.locator('[data-tool-link="pomodoro"]').click()
+    page.locator("[data-pomo-toggle]").click()
+    expect(page.locator("[data-pomo-toggle]")).to_have_text("暂停")
+    page.locator("[data-pomo-reset]").click()
+    page.locator('[data-tool-link="gpa"]').click()
     page.locator("[data-gpa-grade]").first.fill("90")
     page.locator('[data-tool-link="json"]').click()
     expect(page.locator("#json .tool-head")).to_be_in_viewport(ratio=.99)
