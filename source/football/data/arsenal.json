@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-29T07:31:59+08:00",
+ "updated": "2026-12-29T12:15:58+08:00",
  "slug": "arsenal",
  "id": "359",
  "name": "阿森纳",
@@ -1348,14 +1348,14 @@
  ],
  "news": [
   {
-   "title": "Could Arsenal return to sign Vinícius Júnior in January?",
+   "title": "阿森纳能否在一月份回归签下小维尼修斯？",
    "title_en": "Could Arsenal return to sign Vinícius Júnior in January?",
-   "summary": "James Olley assesses Arsenal's hopes in the January transfer window.",
+   "summary": "詹姆斯·奥利评估了阿森纳在一月转会窗口中的希望。",
    "link": "https://www.espn.com/video/clip/_/id/50904180/could-arsenal-return-sign-vinicius-junior-january",
    "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1228/dm_261228_COM_SOC_Analysis_Could_Arsenal_return_to_sign_Vinicius_Junior_in_January_20261228_GLOBAL/dm_261228_COM_SOC_Analysis_Could_Arsenal_return_to_sign_Vinicius_Junior_in_January_20261228_GLOBAL.jpg",
    "published": "2026-12-28T22:50:40Z",
    "source": "ESPN",
-   "english": true
+   "english": false
   },
   {
    "title": "VAR回顾：为什么哈弗茨对阵水晶宫的进球很难被排除",

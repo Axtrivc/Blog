@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-29T07:31:59+08:00",
+ "updated": "2026-12-29T12:15:58+08:00",
  "slug": "manutd",
  "id": "360",
  "name": "曼联",
@@ -1374,6 +1374,16 @@
  ],
  "news": [
   {
+   "title": "奥利：不排除拉什福德一月份离开曼联的可能性",
+   "title_en": "Olley: Don't rule out Rashford leaving Man United in January",
+   "summary": "詹姆斯·奥利在一月份转会窗口开启之前就马库斯·拉什福德在曼联的未来进行了辩论。",
+   "link": "https://www.espn.com/video/clip/_/id/50904294/rule-rashford-leaving-man-united-january",
+   "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1228/dm_261228_COM_SOC_Analysis_Olley_Dont_rule_out_Rashford_leaving_Man_United_in_January_20261228_GLOBAL/dm_261228_COM_SOC_Analysis_Olley_Dont_rule_out_Rashford_leaving_Man_United_in_January_20261228_GLOBAL.jpg",
+   "published": "2026-12-28T23:08:12Z",
+   "source": "ESPN",
+   "english": false
+  },
+  {
    "title": "马库斯·拉什福德在曼联扮演着“重要”角色——尤里·蒂勒曼斯",
    "title_en": "Marcus Rashford has 'massive' Man United role - Youri Tielemans",
    "summary": "尤里·蒂勒曼斯相信马库斯·拉什福德可以在毛里西奥·波切蒂诺希望提升曼联实力时发挥“重要”作用。",
@@ -1410,16 +1420,6 @@
    "link": "https://www.espn.com/video/clip/_/id/50895524/man-united-move-relegation-zone-win-forest",
    "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1227/dm_261227_EPL_Highlight_Man_United_move_out_of_relegation_zone_with_win_over_Forest__20262812_AUS_ONLY/dm_261227_EPL_Highlight_Man_United_move_out_of_relegation_zone_with_win_over_Forest__20262812_AUS_ONLY.jpg",
    "published": "2026-12-27T23:27:09Z",
-   "source": "ESPN",
-   "english": false
-  },
-  {
-   "title": "哈奇森：波切蒂诺不应该在桑德兰之前修改他目前的首发阵容",
-   "title_en": "Hutchison: Pochettino should not amend his current starting XI before Sunderland",
-   "summary": "唐·哈奇森认为，在英超联赛2-0战胜诺丁汉森林队后，波切蒂诺不应该对曼联目前的首发阵容进行调整。",
-   "link": "https://www.espn.com/video/clip/_/id/50895056/pochettino-not-amend-current-starting-xi-sunderland",
-   "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1227/dm_261227_Hutchison_Pochettino_should_not_amend_his_current_starting_XI_before_Sunderland/dm_261227_Hutchison_Pochettino_should_not_amend_his_current_starting_XI_before_Sunderland.jpg",
-   "published": "2026-12-27T23:36:23Z",
    "source": "ESPN",
    "english": false
   }

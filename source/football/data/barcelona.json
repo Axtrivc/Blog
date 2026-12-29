@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-29T07:31:59+08:00",
+ "updated": "2026-12-29T12:15:58+08:00",
  "slug": "barcelona",
  "id": "83",
  "name": "巴塞罗那",
@@ -1374,14 +1374,14 @@
  ],
  "news": [
   {
-   "title": "Real Madrid's Vinícius Júnior to join Barcelona? Why story isn't all it seems",
+   "title": "皇马球员维尼修斯·儒尼奥尔将加盟巴塞罗那？为什么故事并不像看上去的那样",
    "title_en": "Real Madrid's Vinícius Júnior to join Barcelona? Why story isn't all it seems",
-   "summary": "One sensational transfer story in the Catalan press appears to claim that Vinícius Júnior has been offered to Real Madrid's bitter rivals, Barcelona. Surely it's too good to be true?",
+   "summary": "加泰罗尼亚媒体上一篇耸人听闻的转会报道似乎声称维尼修斯·儒尼奥尔已被提供给皇家马德里的死敌巴塞罗那。这肯定是好得令人难以置信吧？",
    "link": "https://www.espn.com/soccer/story/_/id/50900895/real-madrid-vinicius-junior-barcelona-prank",
    "image": "https://a.espncdn.com/photo/2026/1228/r1764968_2_1296x729_16-9.jpg",
    "published": "2026-12-28T16:16:50Z",
    "source": "ESPN",
-   "english": true
+   "english": false
   },
   {
    "title": "转会传闻、新闻：利物浦、曼联、巴萨正在监视阿森纳的本·怀特",
