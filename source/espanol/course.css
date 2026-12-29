@@ -105,6 +105,7 @@
 .es-review-cta-action { margin-top: var(--sp-5); }
 .es-units { margin-top: var(--sp-3); padding: 0; list-style: none; }
 .es-unit-row { border-bottom: var(--line-w) solid var(--line); scroll-margin-top: var(--level-bar, 86px); }
+.es-unit-row > a { scroll-margin-top: var(--level-bar, 86px); scroll-margin-bottom: var(--sp-3); }
 .es-unit-row:target { background: var(--accent-soft); }
 .es-unit-row > a { display: grid; grid-template-columns: 44px minmax(0, 1fr) auto; align-items: baseline; gap: var(--sp-4); min-height: var(--tap); padding: var(--sp-3) 0; }
 .es-unit-num { color: var(--accent-fg); font: 400 var(--fs-xs)/1.9 var(--mono); font-variant-numeric: tabular-nums; }

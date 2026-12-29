@@ -89,6 +89,10 @@ def search_check(page, mobile):
 
 def home_check(page, base, mobile):
     visit(page, base, "/?riverStatic")
+    if page.evaluate("""typeof Worker === 'function' && CSS.supports('filter', 'url("#lens")')
+        && !matchMedia('(forced-colors: active), (prefers-reduced-transparency: reduce), (prefers-contrast: more)').matches"""):
+        page.wait_for_function("""() => document.querySelector('.today-light')
+            .style.getPropertyValue('--contours').startsWith('url(')""")
     tabs = page.locator(".today-tabs")
     card = page.locator("[data-today]")
     height = card.bounding_box()["height"]
@@ -153,6 +157,16 @@ def sections_check(page, base):
         top = page.locator("#level-" + name).bounding_box()["y"]
         bar = page.locator(".es-levels").bounding_box()
         assert top >= bar["y"] + bar["height"] - 1, (name, top, bar)
+    page.locator("#level-b1 .es-unit-row > a").nth(3).focus()
+    for _ in range(6):
+        page.keyboard.press("Shift+Tab")
+        page.wait_for_function("""() => {
+          const link = document.activeElement;
+          const box = link.getBoundingClientRect();
+          return link.matches('.es-unit-row > a')
+            && box.top >= document.querySelector('.es-levels').getBoundingClientRect().bottom - 1
+            && link.contains(document.elementFromPoint(box.left + box.width / 2, box.top + box.height / 2));
+        }""")
     visit(page, base, "/tools/")
     page.locator("[data-gpa-grade]").first.fill("90")
     page.locator('[data-tool-link="json"]').click()

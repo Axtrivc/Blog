@@ -38,8 +38,8 @@
     const changes = new MutationObserver(place);
     changes.observe(track, { subtree: true, attributes: true, attributeFilter: ['aria-selected', 'aria-pressed', 'aria-current'] });
     const sizes = new ResizeObserver(place);
-    sizes.observe(track);
-    for (const child of track.children) sizes.observe(child);
+    sizes.observe(track, { box: 'border-box' });
+    for (const child of track.children) sizes.observe(child, { box: 'border-box' });
     place();
   }
   // 课文的语速按钮由后加载的 lesson.js 插入，一并等 defer 脚本就绪后测量。
@@ -55,118 +55,133 @@
     for (const [key, value] of Object.entries(attrs)) node.setAttribute(key, value);
     return node;
   };
-  const optics = window.CSS?.supports('backdrop-filter', 'url("#dusk-optics")');
+  const optics = window.CSS?.supports('filter', 'url("#dusk-optics")') && typeof Worker === 'function';
   const filters = new Map();
-  let defs;
-  // 简报的两片纹理对角对称。直接在位移后的坐标上画等高线，得到可翻转复用的
-  // 透明蒙版。这样浏览器不必对包含多个 SVG 的图层分别做滤镜裁切。
-  function contourMask(image, w, h, power) {
-    const { width, height, data } = image;
-    for (let y = 0, i = 0; y < height; y++) {
-      for (let x = 0; x < width; x++, i += 4) {
-        const u = (x + .5) / width + (data[i] - 128) * power / (255 * w);
-        const v = (y + .5) / height + (data[i + 1] - 128) * power / (255 * h);
-        const distance = ((u - .72) / .34) ** 2 + ((v - .22) / .46) ** 2;
-        data[i + 3] = 0;
-        if (distance >= 1) continue;
-        const r = Math.sqrt(((u - .42) * w / 13) ** 2 + ((v - .68) * h / 10) ** 2);
-        const line = Math.max(0, 1 - 6.5 * Math.abs(r - Math.round(r)));
-        data[i] = data[i + 1] = data[i + 2] = 255;
-        data[i + 3] = 186 * line * Math.min(1, (1 - distance) * 1.5);
-      }
+  const binding = new WeakMap();
+  let defs, worker, releaseTimer;
+  let nextTicket = 0;
+  let disabled = false;
+  function releaseIfIdle() {
+    if (![...filters.values()].some(job => job.busy)) {
+      // 空闲后释放工作线程。已生成的纹理和控件仍可继续使用。
+      clearTimeout(releaseTimer);
+      releaseTimer = setTimeout(() => {
+        worker?.terminate();
+        worker = null;
+      }, 2500);
     }
   }
-  function displacement(id, w, h, radius, rim, power, contours = false) {
-    const old = filters.get(id);
-    if (old?.w === w && old.h === h && old.radius === radius) return old.url;
-    // 让整页弹窗的映射也保持轻量。用实测 CSS 像素标定 feImage，避免缩放时镜心偏移。
-    const scale = Math.min(2, (contours ? 590 : 384) / Math.sqrt(w * h));
-    const map = document.createElement('canvas');
-    const cw = map.width = Math.ceil(w * scale);
-    const ch = map.height = Math.ceil(h * scale);
-    const ctx = map.getContext('2d');
-    if (!ctx) return;
-    const pixels = ctx.createImageData(cw, ch);
-    const rgba = pixels.data;
-    const halfX = w / 2 - radius, halfY = h / 2 - radius;
-    for (let y = 0; y < ch; y++) {
-      const py = (y + .5) * h / ch - h / 2;
-      const dy = Math.max(0, Math.abs(py) - halfY);
-      for (let x = 0; x < cw; x++) {
-        const px = (x + .5) * w / cw - w / 2;
-        const dx = Math.max(0, Math.abs(px) - halfX);
-        const i = (y * cw + x) * 4;
-        rgba[i] = rgba[i + 1] = 128;
-        rgba[i + 3] = 255;
-        if (!rim) {
-          // 球面透镜：中心放大，外圈压缩。
-          const r = Math.min(1, (px * px + py * py) / (radius * radius));
-          const bend = 255 * (-.38 + .58 * r * r * r) / radius;
-          rgba[i] += px * bend;
-          rgba[i + 1] += py * bend;
-        } else if (dx + dy > radius - rim) {
-          // 圆角矩形距外沿的距离。肩部将纹理向内卷起，再平滑返回平面。
-          const len = Math.sqrt(dx * dx + dy * dy);
-          const depth = (radius - len) / rim;
-          if (depth >= 1 || !len) continue;
-          const t = Math.max(0, depth);
-          const bend = (1 - t) ** 2 * (74 + 110 * Math.sin(t * Math.PI)) / len;
-          rgba[i] -= Math.sign(px) * dx * bend;
-          rgba[i + 1] -= Math.sign(py) * dy * bend;
-        }
+  async function installMap({ data: { id, ticket, image } }) {
+    const slot = filters.get(id);
+    if (ticket !== slot?.ticket) return;
+    if (image?.data) {
+      try {
+        const buffer = document.createElement('canvas');
+        buffer.width = image.width;
+        buffer.height = image.height;
+        buffer.getContext('2d').putImageData(new ImageData(image.data, image.width, image.height), 0, 0);
+        image = await new Promise(resolve => buffer.toBlob(resolve));
+      } catch { image = null; }
+      if (ticket !== slot.ticket) return;
+    }
+    slot.busy = false;
+    releaseIfIdle();
+    if (!image || plain.matches) {
+      slot.key = '';
+      return;
+    }
+    const { w, h, power, property } = slot;
+    const source = URL.createObjectURL(image);
+    if (property === '--contours') {
+      slot.value = 'url("' + source + '")';
+    } else {
+      if (!defs) {
+        defs = svg('svg', { width: 0, height: 0, 'aria-hidden': 'true' });
+        defs.style.position = 'absolute';
+        document.body.append(defs);
       }
+      const filter = svg('filter', { id, x: 0, y: 0, width: '100%', height: '100%', 'color-interpolation-filters': 'sRGB' });
+      filter.append(svg('feImage', { width: w, height: h, href: source, preserveAspectRatio: 'none', result: 'map' }),
+        svg('feDisplacementMap', { in: 'SourceGraphic', in2: 'map', xChannelSelector: 'R', yChannelSelector: 'G', scale: power }));
+      if (slot.filter) slot.filter.replaceWith(filter);
+      else defs.append(filter);
+      slot.filter = filter;
+      slot.value = 'url("#' + id + '")';
     }
-    if (contours) contourMask(pixels, w, h, power);
-    ctx.putImageData(pixels, 0, 0);
-    if (contours) {
-      const url = 'url("' + map.toDataURL() + '")';
-      filters.set(id, { w, h, radius, url });
-      return url;
+    if (slot.source) URL.revokeObjectURL(slot.source);
+    slot.source = source;
+    for (const target of slot.waiting) {
+      if (binding.get(target) === id) target.style.setProperty(property, slot.value);
     }
-    if (!defs) {
-      defs = svg('svg', { width: 0, height: 0, 'aria-hidden': 'true' });
-      defs.style.position = 'absolute';
-      document.body.append(defs);
+    slot.waiting.clear();
+  }
+  function disableMaps() {
+    worker?.terminate();
+    worker = null;
+    disabled = true;
+  }
+  function requestMap(target, property, id, w, h, radius, rim, power) {
+    if (!optics || disabled || plain.matches) return;
+    const key = [w, h, radius].join('/');
+    const slot = filters.get(id) || { waiting: new Set() };
+    binding.set(target, id);
+    if (slot.key === key) {
+      if (slot.value) target.style.setProperty(property, slot.value);
+      else slot.waiting.add(target);
+      return;
     }
-    const filter = svg('filter', { id, x: 0, y: 0, width: '100%', height: '100%', 'color-interpolation-filters': 'sRGB' });
-    filter.append(svg('feImage', { width: w, height: h, href: map.toDataURL(), preserveAspectRatio: 'none', result: 'map' }),
-      svg('feDisplacementMap', { in: 'SourceGraphic', in2: 'map', xChannelSelector: 'R', yChannelSelector: 'G', scale: power }));
-    if (old) old.filter.replaceWith(filter);
-    else defs.append(filter);
-    const url = 'url("#' + id + '")';
-    filters.set(id, { filter, w, h, radius, url });
-    return url;
+    const ticket = ++nextTicket;
+    clearTimeout(slot.timer);
+    Object.assign(slot, { key, property, w, h, power, ticket, value: null });
+    slot.waiting.add(target);
+    filters.set(id, slot);
+    // 等搜索结果、字体和移动键盘引起的连续布局变化结束，再处理最后一次尺寸。
+    slot.timer = setTimeout(() => {
+      if (disabled || plain.matches || !target.isConnected) {
+        slot.key = '';
+        slot.busy = false;
+        releaseIfIdle();
+        return;
+      }
+      try {
+        clearTimeout(releaseTimer);
+        if (!worker) {
+          worker = new Worker('/js/glass-maps.js');
+          worker.onmessage = installMap;
+          worker.onerror = disableMaps;
+        }
+        slot.busy = true;
+        worker.postMessage({ id, ticket, w, h, radius, rim, power, contours: property === '--contours' });
+      } catch {
+        // CSP 或浏览器限制下保留 CSS 反射，不在主线程同步补算。
+        disableMaps();
+      }
+    }, target.matches('dialog') ? 100 : property === '--contours' ? 24 : 60);
   }
 
   function makeLens(target) {
     if (plain.matches || !optics) return;
     const d = parseFloat(getComputedStyle(target, '::after').width);
-    if (!d) return;
-    const url = displacement('dusk-optics-' + Math.round(d), d, d, d / 2, 0, d / 2);
-    if (url) target.style.setProperty('--lens-filter', url);
+    if (d) requestMap(target, '--lens-filter', 'dusk-optics-' + Math.round(d), d, d, d / 2, 0, d / 2);
   }
 
-  // 每个控件只有一个可替换的滤镜。隐藏的抽屉和弹窗在真正打开时才分配资源。
   if (optics && typeof ResizeObserver === 'function') {
     const surfaces = [...document.querySelectorAll('[data-glass]')];
+    const compact = matchMedia('(max-width: 767px)');
     const refresh = target => {
-      if (plain.matches) return;
+      if (plain.matches || (compact.matches && target.closest('.site-actions'))) return;
       const w = target.offsetWidth, h = target.offsetHeight;
       if (!w || !h) return;
       const radius = Math.min(parseFloat(getComputedStyle(target).borderTopLeftRadius), w / 2, h / 2);
       if (!radius) return;
       const seam = Math.min(radius, Number(target.dataset.glass) || 10);
-      try {
-        const field = target.querySelector(':scope > .today-light');
-        const url = displacement('dusk-rim-' + surfaces.indexOf(target), w, h, radius, seam, 3.9 * seam, !!field);
-        if (url && field) field.style.setProperty('--contours', url);
-        else if (url) target.style.setProperty('--rim-filter', url);
-      } catch {
-        // 用户禁用 Canvas 导出时仍有 CSS 反射和清晰的可点击表面。
-      }
+      const field = target.querySelector(':scope > .today-light');
+      requestMap(field || target, field ? '--contours' : '--rim-filter',
+        'dusk-rim-' + surfaces.indexOf(target), w, h, radius, seam, 3.9 * seam);
     };
     const observer = new ResizeObserver(entries => entries.forEach(({ target }) => refresh(target)));
-    surfaces.forEach(target => observer.observe(target));
+    // 断点有时只改变内边距。位移图始终按控件外框生成。
+    surfaces.forEach(target => observer.observe(target, { box: 'border-box' }));
     plain.addEventListener('change', () => surfaces.forEach(refresh));
 
     // 桌面原生选择器仍由浏览器处理定位、键盘和选择。选项变化后按本次内容建图。
@@ -174,12 +189,8 @@
       document.querySelectorAll('select.pg-input').forEach((field, i) => {
         const open = () => {
           if (!fine.matches || plain.matches) return;
-          const width = Math.max(180, field.offsetWidth);
-          const height = 14 + Math.min(8, field.options.length) * 36;
-          try {
-            const url = displacement('dusk-picker-' + i, width, height, 18, 11, 34);
-            if (url) field.style.setProperty('--picker-filter', url);
-          } catch {}
+          requestMap(field, '--picker-filter', 'dusk-picker-' + i, Math.max(180, field.offsetWidth),
+            14 + Math.min(8, field.options.length) * 36, 18, 11, 34);
         };
         field.addEventListener('pointerdown', open, { passive: true });
         field.addEventListener('keydown', open);
@@ -325,6 +336,7 @@
         if (resize) resize.observe(plate);
         else refresh(plate);
       });
+      plain.addEventListener('change', () => document.querySelectorAll('.ds-etching').forEach(refresh));
     }).catch(() => { /* 装饰脚本缺失时保留原版式。 */ });
   }
 })();
