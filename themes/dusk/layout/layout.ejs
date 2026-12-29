@@ -14,7 +14,7 @@
    const article = post ? magazine_article(page) : null;
    const icons = {
      search: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg>',
-     theme: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"></circle><path fill="currentColor" stroke="none" d="M12 4a8 8 0 0 1 0 16Z"></path></svg>',
+     theme: '<svg viewBox="0 0 24 24" aria-hidden="true"><g class="mode-auto"><circle cx="12" cy="12" r="8"></circle><path fill="currentColor" stroke="none" d="M12 4a8 8 0 0 1 0 16Z"></path></g><g class="mode-day"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"></path></g><path class="mode-night" d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z"></path></svg>',
      close: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg>',
      menu: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"></path></svg>',
      note: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V6l10-2v12"></path><circle cx="6.5" cy="18" r="2.5"></circle><circle cx="16.5" cy="16" r="2.5"></circle></svg>',
@@ -52,25 +52,35 @@
 <% if (page.team) { %><link rel="stylesheet" href="/football/assets/common.css"><% } %>
 <% if (page.courseHub) { %><link rel="stylesheet" href="/espanol/course.css"><% } %>
 <script src="/js/magazine.js" defer></script>
+<script src="/js/glass.js" defer></script>
 <% if (page.courseHub || (post && /(^|\/)espanol-/.test(page.source || ''))) { %><script src="/js/lesson.js" defer></script><% } %>
 </head>
 <body class="<%= [home && 'is-home', post && 'is-post', section && 'in-' + section].filter(Boolean).join(' ') %>">
 <a class="skip-link" href="#main">跳到正文</a>
 <header class="site-top" data-site-top>
   <div class="site-nav">
-    <a class="wordmark" href="/" aria-label="Axtrivc 首页">Axtrivc<span class="wordmark-dot">.</span></a>
-    <nav class="nav-links" aria-label="主导航">
+    <a class="wordmark" href="/" aria-label="Axtrivc 首页" data-glass="9">
+      <span class="valley-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40">
+          <circle class="valley-sun" cx="23" cy="17" r="7"/>
+          <path class="valley-far" d="M0 23Q7 12 16 21T36 14L40 13V40H0Z"/>
+          <path class="valley-near" d="M0 13C9 15 13 27 21 26S34 16 40 18V40H0Z"/>
+          <path class="valley-water" d="M18 26h7m-9 3h8m-5 3h7m-9 3h5"/>
+        </svg>
+      </span>Axtrivc<span class="wordmark-dot">.</span>
+    </a>
+    <nav class="nav-links ds-track" aria-label="主导航" data-glide data-glass="10">
       <% shell.nav.filter(link => !link.secondary).forEach(link => { %><a href="<%= link.href %>"<% if (section === link.id) { %> aria-current="page"<% } %>><%= link.name %></a><% }); %>
     </nav>
     <div class="site-actions">
-      <button class="search-pill" type="button" aria-label="搜索（Ctrl K）" aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K" data-open-dialog="site-search"><%- icons.search %><span class="search-pill-text">搜索</span><kbd class="mono" data-shortcut>Ctrl K</kbd></button>
-      <button class="icon-button desktop-theme" type="button" data-theme-button aria-label="切换主题"><%- icons.theme %></button>
-      <button class="icon-button menu-button" type="button" aria-label="打开菜单" aria-haspopup="dialog" aria-controls="site-drawer" data-open-dialog="site-drawer"><%- icons.menu %></button>
+      <button class="search-pill" type="button" aria-label="搜索 Ctrl K" aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K" data-open-dialog="site-search" data-glint data-glass="9"><%- icons.search %><span class="search-pill-text">搜索</span><kbd class="mono" data-shortcut>Ctrl K</kbd></button>
+      <button class="icon-button desktop-theme" type="button" data-theme-button data-glass="10" aria-label="切换主题"><%- icons.theme %></button>
+      <button class="icon-button menu-button" type="button" aria-label="打开菜单" aria-haspopup="dialog" aria-controls="site-drawer" data-open-dialog="site-drawer" data-glass="10"><%- icons.menu %></button>
     </div>
   </div>
   <% if (post) { %><div class="reading-progress" aria-hidden="true"><div></div></div><% } %>
 </header>
-<dialog id="site-drawer" class="site-drawer" aria-label="菜单">
+<dialog id="site-drawer" class="site-drawer" aria-label="菜单" data-glass="16">
   <div class="drawer-bar">
     <a class="wordmark" href="/">Axtrivc<span class="wordmark-dot">.</span></a>
     <button class="icon-button" type="button" aria-label="关闭菜单" data-close-dialog><%- icons.close %></button>
@@ -80,7 +90,7 @@
     <% shell.nav.forEach((link, i) => { %><a href="<%= link.href %>"<% if (section === link.id) { %> aria-current="page"<% } %>><span class="drawer-index mono"><%= String(i + 1).padStart(2, '0') %></span><strong><%= link.name %></strong><small><%= link.desc %></small></a><% }); %>
   </nav>
   <div class="drawer-foot">
-    <div class="theme-switch" role="group" aria-label="主题">
+    <div class="theme-switch ds-track" role="group" aria-label="主题" data-glide>
       <button type="button" data-theme-set="system" aria-pressed="false">跟随</button>
       <button type="button" data-theme-set="light" aria-pressed="false">纸面</button>
       <button type="button" data-theme-set="dark" aria-pressed="false">夜色</button>
@@ -88,14 +98,15 @@
     <button class="drawer-music" type="button" aria-controls="mini-player" aria-expanded="false" data-mini-player data-close-dialog><%- icons.note %><span>播放我的歌单</span></button>
   </div>
 </dialog>
-<dialog id="site-search" class="site-search" aria-labelledby="search-heading">
+<dialog id="site-search" class="site-search" aria-labelledby="search-heading" data-glass="15">
   <div class="search-bar">
     <h2 id="search-heading" class="visually-hidden">搜索</h2>
-    <label class="search-field"><%- icons.search %><span class="visually-hidden">关键词</span><input id="search-query" type="search" autocomplete="off" placeholder="搜索文章、课文、球队、日报" aria-controls="search-results" autofocus></label>
-    <button class="search-close mono" type="button" data-close-dialog aria-label="关闭搜索">Esc</button>
+    <label class="search-field"><%- icons.search %><span class="visually-hidden">关键词</span><input id="search-query" type="search" autocomplete="off" placeholder="搜索文章、课文、球队、日报" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results" autofocus></label>
+    <button class="search-clear icon-button" type="button" data-search-clear aria-label="清空搜索" hidden><%- icons.close %></button>
+    <button class="search-close" type="button" data-close-dialog aria-label="取消搜索 Esc"><span class="mono">Esc</span><span>取消</span></button>
   </div>
   <div id="search-summary" class="search-summary" role="status" tabindex="-1"></div>
-  <ol id="search-results" class="search-results" aria-label="搜索结果"></ol>
+  <ol id="search-results" class="search-results" role="listbox" aria-label="搜索结果"></ol>
   <div id="search-pages" class="search-pages" aria-label="搜索分页"></div>
   <nav class="search-empty" data-search-empty aria-label="栏目入口">
     <span class="ds-kicker">栏目</span>
@@ -125,7 +136,7 @@
   </div>
   <div class="footer-base mono"><span>© 2026 Axtrivc</span><span>构建于 <time datetime="<%= shell.builtIso %>"><%= shell.built %></time> 北京时间</span></div>
 </footer>
-<aside id="mini-player" class="mini-player" aria-label="音乐播放条" hidden>
+<aside id="mini-player" class="mini-player" aria-label="音乐播放条" data-glass="14" hidden>
   <div class="mini-player-bar"><span class="ds-kicker">正在播放 · 我的歌单</span><a href="/music/">全部歌单</a><button class="icon-button" type="button" aria-label="收起播放条" data-close-player><%- icons.close %></button></div>
   <div data-spotify-player></div>
 </aside>

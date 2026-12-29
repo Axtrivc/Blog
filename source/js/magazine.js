@@ -91,7 +91,10 @@
   const searchDialog = document.getElementById('site-search');
   if (searchDialog) {
     const mac = /Mac|iPhone|iPad/.test(navigator.platform || navigator.userAgent);
-    if (mac) document.querySelectorAll('[data-shortcut]').forEach(key => { key.textContent = '⌘ K'; });
+    if (mac) document.querySelectorAll('[data-shortcut]').forEach(key => {
+      key.textContent = '⌘ K';
+      key.closest('button')?.setAttribute('aria-label', '搜索 ⌘ K');
+    });
     addEventListener('keydown', event => {
       if (!(event.ctrlKey || event.metaKey) || event.altKey || event.key.toLowerCase() !== 'k') return;
       event.preventDefault();
@@ -105,20 +108,14 @@
     }
   }
 
-  const river = document.querySelector('.river-grid');
-  if (river) {
-    const summary = river.getAttribute('aria-label');
-    const compact = matchMedia('(max-width: 767px)');
-    const syncSummary = () => river.setAttribute('aria-label', compact.matches ? river.dataset.compactLabel : summary);
-    compact.addEventListener('change', syncSummary);
-    syncSummary();
-  }
-
+  // 更新热图的鼠标、触摸和键盘操作在 glass.js 中增强。
   const daily = document.querySelector('[data-today]');
   if (daily) {
     const options = [...daily.querySelectorAll('[role="tab"]')];
     const heading = daily.querySelector('[data-today-label]');
     const select = (tab, focus) => {
+      const previous = options.findIndex(option => option.getAttribute('aria-selected') === 'true');
+      daily.style.setProperty('--turn', options.indexOf(tab) > previous ? '8px' : '-8px');
       for (const option of options) {
         const panel = document.getElementById(option.getAttribute('aria-controls'));
         option.setAttribute('aria-selected', String(option === tab));
@@ -155,7 +152,9 @@
       for (const year of years) {
         const rows = [...year.querySelectorAll('[data-list-post]')];
         rows.forEach(row => { row.hidden = !!value && row.dataset.type !== value; });
-        year.hidden = rows.every(row => row.hidden);
+        const visible = rows.filter(row => !row.hidden).length;
+        year.hidden = visible === 0;
+        year.querySelector('.article-year-label span').textContent = visible + ' 篇';
       }
       if (empty) empty.hidden = !years.every(year => year.hidden);
     };
@@ -287,18 +286,45 @@
   const links = [...document.querySelectorAll('.post-toc a, .toc-compact a')];
   if (progress && article) {
     const headings = [...article.querySelectorAll('h2[id], h3[id]')];
+    const toc = document.querySelector('.post-toc');
+    const targets = links.map(link => decodeURIComponent(link.hash.slice(1)));
     let scheduled = false;
+    let lastHeading;
+    let lastProgress = -1;
+    const alignToc = () => {
+      if (!toc?.offsetWidth) return;
+      const current = toc.querySelector('[aria-current]');
+      if (!current) return;
+      const y = current.offsetTop;
+      const h = current.offsetHeight;
+      toc.style.setProperty('--row-y', y + 'px');
+      toc.style.setProperty('--row-h', h + 'px');
+      toc.setAttribute('data-marked', '');
+      if (y < toc.scrollTop || y + h > toc.scrollTop + toc.clientHeight) {
+        toc.scrollTop = Math.max(0, y - toc.clientHeight / 3);
+      }
+    };
     const update = () => {
       scheduled = false;
       const bounds = article.getBoundingClientRect();
       const start = Math.max(bounds.top + scrollY - 120, 0);
       const end = Math.max(start + 1, bounds.bottom + scrollY - innerHeight + 40);
-      progress.style.width = Math.max(0, Math.min(100, (scrollY - start) / (end - start) * 100)) + '%';
-      const active = headings.findLast(heading => heading.getBoundingClientRect().top <= 134) || headings[0];
-      links.forEach(link => {
-        if (active && decodeURIComponent(link.hash.slice(1)) === active.id) link.setAttribute('aria-current', 'location');
+      const pct = Math.max(0, Math.min(100, (scrollY - start) / (end - start) * 100));
+      if (lastProgress !== pct) {
+        progress.style.width = pct + '%';
+        backTop?.style.setProperty('--read', pct + '%');
+        lastProgress = pct;
+      }
+      if (!links.length) return;
+      const active = pct === 100 ? headings.at(-1)
+        : headings.findLast(heading => heading.getBoundingClientRect().top <= 134) || headings[0];
+      if (lastHeading === active) return;
+      lastHeading = active;
+      links.forEach((link, i) => {
+        if (active && targets[i] === active.id) link.setAttribute('aria-current', 'location');
         else link.removeAttribute('aria-current');
       });
+      alignToc();
     };
     const queueUpdate = () => {
       if (scheduled) return;
@@ -307,6 +333,8 @@
     };
     addEventListener('scroll', queueUpdate, { passive: true });
     addEventListener('resize', queueUpdate);
+    if (toc && typeof ResizeObserver === 'function') new ResizeObserver(alignToc).observe(toc);
+    document.fonts?.ready.then(alignToc);
     update();
   }
 
@@ -332,6 +360,41 @@
     if (canCopy) button.hidden = false;
     button.addEventListener('click', () => copyText(field.value || field.textContent, button));
     field.addEventListener('focus', () => field.select?.());
+  });
+
+  // 赛程订阅保留原生 details，窄屏接近底边时向上打开。
+  document.querySelectorAll('.fb-cal').forEach(calendar => {
+    const summary = calendar.querySelector('summary');
+    const panel = calendar.querySelector('.fb-cal-panel');
+    const fit = () => {
+      if (!calendar.open) return;
+      const rect = summary.getBoundingClientRect();
+      const above = rect.top - (top?.offsetHeight || 0) - 16;
+      const below = window.innerHeight - rect.bottom - 16;
+      const flip = below < panel.scrollHeight + 2 && above > below;
+      calendar.toggleAttribute('data-above', flip);
+      panel.style.maxHeight = Math.max(96, Math.floor(flip ? above : below)) + 'px';
+    };
+    const dismiss = event => {
+      if (!calendar.contains(event.target)) calendar.open = false;
+    };
+    calendar.addEventListener('toggle', () => {
+      if (calendar.open) {
+        fit();
+        window.addEventListener('resize', fit);
+        document.addEventListener('pointerdown', dismiss);
+        document.addEventListener('focusin', dismiss);
+      } else {
+        window.removeEventListener('resize', fit);
+        document.removeEventListener('pointerdown', dismiss);
+        document.removeEventListener('focusin', dismiss);
+      }
+    });
+    calendar.addEventListener('keydown', event => {
+      if (event.key !== 'Escape' || !calendar.open) return;
+      calendar.open = false;
+      summary.focus({ preventScroll: true });
+    });
   });
 
   const prose = document.querySelector('#article-container');

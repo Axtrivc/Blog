@@ -13,12 +13,10 @@
 @media (pointer: coarse) { .es-say { width: var(--tap); height: var(--tap); margin: -12px -6px -12px -4px; } }
 [data-es-speech="off"] :is(.es-say, [data-es-rate]) { display: none !important; }
 
-.es-rate { display: inline-flex; align-items: center; gap: 0; padding: 2px; border: var(--line-w) solid var(--line); border-radius: var(--r-pill); }
-.es-rate-label { padding: 0 var(--sp-2) 0 var(--sp-2); color: var(--fg-3); font-size: var(--fs-xs); }
-.es-rate button { min-width: 34px; height: 28px; padding: 0 var(--sp-2); border: 0; border-radius: var(--r-pill); background: transparent; color: var(--fg-2); font-size: var(--fs-xs); transition: background-color var(--dur-1) var(--ease-out), color var(--dur-1) var(--ease-out); }
-.es-rate button:hover { color: var(--fg); }
-.es-rate button[aria-pressed="true"] { background: var(--bg-inverse); color: var(--fg-inverse); }
-@media (pointer: coarse) { .es-rate button { min-width: 40px; height: 36px; } }
+.es-rate { display: inline-flex; gap: 1px; }
+.es-rate-label { padding-inline: var(--sp-2); color: var(--fg-2); font-size: var(--fs-xs); }
+.es-rate button { min-width: 34px; height: 32px; padding: 0 var(--sp-2); font-size: var(--fs-xs); }
+@media (pointer: coarse) { .es-rate button { min-width: var(--tap); height: var(--tap); } }
 
 /* ───────── 课文页 ───────── */
 [data-speech-rate]:hover { border-color: var(--accent); }

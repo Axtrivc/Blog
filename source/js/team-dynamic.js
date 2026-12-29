@@ -236,9 +236,8 @@
         (m.pens ? '<small>点球 ' + esc(m.pens) + '</small>' : '') + '</b>' +
         '<span class="tf-opp">' + crest(ctx, m.opp.id, 18) + '<span>' + esc(m.opp.name) + '</span></span>' +
         '<small class="tf-meta">' + esc(w.md || '') + ' · ' + venueTag(m) + ' · ' + compLabel(m) + '</small>';
-      const label = text + ' ' + score(m) + ' ' + m.opp.name;
       return '<li class="tf is-' + cls + '">' + (m.link
-        ? '<a href="' + esc(m.link) + '" target="_blank" rel="noopener noreferrer" aria-label="' + esc(label) + '，ESPN 详情">' + body + '</a>'
+        ? '<a href="' + esc(m.link) + '" target="_blank" rel="noopener noreferrer">' + body + '<span class="visually-hidden">ESPN 详情</span></a>'
         : '<div>' + body + '</div>') + '</li>';
     }).join('') + '</ol>';
   }

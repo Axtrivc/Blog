@@ -173,7 +173,8 @@
   }
   function rateControl() {
     const group = document.createElement('div');
-    group.className = 'es-rate';
+    group.className = 'es-rate ds-track';
+    group.setAttribute('data-glide', '');
     group.setAttribute('role', 'group');
     group.setAttribute('aria-label', '朗读语速');
     group.setAttribute('data-es-rate', '');
@@ -378,21 +379,33 @@
         { rootMargin: '-' + Math.round(headerH) + 'px 0px 0px 0px' }).observe(sentinel);
     }
 
-    // 等级导航：滚动到哪一级就标出哪一级。
+    // 根滚动容器已预留站点顶栏。以等级栏的实际下沿为准，小屏跳转和滚动用同一条线。
     const links = [...page.querySelectorAll('[data-es-level]')];
     const levels = links.map(link => document.getElementById('level-' + link.dataset.esLevel)).filter(Boolean);
-    if ('IntersectionObserver' in window && levels.length) {
-      const visible = new Map();
-      const spy = new IntersectionObserver(entries => {
-        entries.forEach(entry => visible.set(entry.target.id, entry.isIntersecting ? entry.intersectionRatio : 0));
-        const current = levels.find(level => visible.get(level.id) > 0) || (scrollY < levels[0].offsetTop ? levels[0] : null);
-        if (!current) return;
+    if (tabs && levels.length) {
+      let selected, queued = false;
+      function syncLevel() {
+        queued = false;
+        const limit = tabs.getBoundingClientRect().bottom + 24;
+        const active = levels.findLast(level => level.getBoundingClientRect().top <= limit) || levels[0];
+        if (active === selected) return;
+        selected = active;
         links.forEach(link => {
-          if (current && 'level-' + link.dataset.esLevel === current.id) link.setAttribute('aria-current', 'true');
+          if ('level-' + link.dataset.esLevel === active.id) link.setAttribute('aria-current', 'true');
           else link.removeAttribute('aria-current');
         });
-      }, { rootMargin: '-30% 0px -55% 0px', threshold: [0, 0.01] });
-      levels.forEach(level => spy.observe(level));
+      }
+      const queueLevel = () => {
+        if (!queued) { queued = true; requestAnimationFrame(syncLevel); }
+      };
+      const resizeLevel = () => {
+        page.style.setProperty('--level-bar', tabs.offsetHeight + 'px');
+        queueLevel();
+      };
+      if (typeof ResizeObserver === 'function') new ResizeObserver(resizeLevel).observe(tabs);
+      addEventListener('scroll', queueLevel, { passive: true });
+      addEventListener('resize', resizeLevel);
+      resizeLevel();
     }
     return;
   }

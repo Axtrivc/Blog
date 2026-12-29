@@ -5,6 +5,7 @@
   const resultList = document.getElementById('search-results');
   const status = document.getElementById('search-summary');
   const pages = document.getElementById('search-pages');
+  const clear = dialog.querySelector('[data-search-clear]');
   const aliases = [['巴萨', '巴塞罗那'], ['曼城', '曼彻斯特城'], ['皇马', '皇家马德里'], ['西语', '西班牙语']];
   const types = { post: '原创', lesson: '课文', team: '球队', daily: '日报' };
   const weight = { team: 3, post: 2, lesson: 2, daily: 0 };
@@ -60,6 +61,7 @@
   function select(index, scroll = true) {
     const items = links();
     active = items.length ? (index + items.length) % items.length : -1;
+    query.setAttribute('aria-expanded', String(items.length > 0));
     items.forEach((link, i) => link.setAttribute('aria-selected', String(i === active)));
     if (active >= 0) {
       query.setAttribute('aria-activedescendant', items[active].id);
@@ -78,14 +80,19 @@
     resultList.replaceChildren();
     results.slice(page * pageSize, (page + 1) * pageSize).forEach((hit, i) => {
       const row = document.createElement('li');
+      row.setAttribute('role', 'presentation');
       const link = document.createElement('a');
       link.id = 'search-hit-' + i;
       link.href = hit.entry.url.href;
       link.setAttribute('role', 'option');
+      link.tabIndex = -1;
       link.append(label('span', types[hit.entry.type] || '页面', 'ds-pill' + (hit.entry.type === 'daily' ? ' is-outline' : ' is-accent')));
-      const heading = highlight('strong', hit.entry.title);
-      if (hit.entry.date) heading.append(' ', label('time', hit.entry.date.slice(5).replace('-', '.'), 'mono search-date'));
-      link.append(heading);
+      link.append(highlight('strong', hit.entry.title));
+      if (hit.entry.date) {
+        const date = label('time', hit.entry.date.slice(5).replace('-', '.'), 'mono search-date');
+        date.dateTime = hit.entry.date;
+        link.append(date);
+      }
       if (hit.entry.body) {
         const start = Math.max(hit.position - 28, 0);
         const excerpt = hit.entry.body.slice(start, start + 120);
@@ -94,7 +101,6 @@
       row.append(link);
       resultList.append(row);
     });
-    resultList.setAttribute('role', 'listbox');
     pages.replaceChildren();
     if (count > 1) {
       for (const [caption, destination] of [['上一页', page - 1], ['下一页', page + 1]]) {
@@ -107,9 +113,12 @@
     }
     select(results.length ? 0 : -1, false);
     if (moveFocus) query.focus();
+    // 空列表的 display 是 none，必须等新内容恢复滚动容器后再回到开头。
+    resultList.scrollTop = 0;
   }
 
   function search() {
+    clear.hidden = !query.value;
     if (!store) return;
     const words = query.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
     if (!words.length) {
@@ -136,6 +145,7 @@
   }
 
   async function start() {
+    clear.hidden = !query.value;
     if (store) { search(); return; }
     if (pending) return;
     pending = true;
@@ -150,14 +160,36 @@
     }
   }
   dialog.addEventListener('dialog-open', start);
-  query.addEventListener('input', search);
+  clear.addEventListener('click', () => {
+    query.value = '';
+    search();
+    query.focus();
+  });
+  query.addEventListener('input', event => {
+    if (!event.isComposing) search();
+  });
+  query.addEventListener('compositionend', search);
   query.addEventListener('keydown', event => {
+    // 中文输入法的候选翻页、回车上屏不能打开搜索结果。
+    if (event.isComposing || event.keyCode === 229) return;
     if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
       event.preventDefault();
       select(active + (event.key === 'ArrowDown' ? 1 : -1));
     } else if (event.key === 'Enter' && active >= 0) {
       event.preventDefault();
       links()[active]?.click();
+    } else if (event.key === 'Escape') {
+      event.preventDefault();
+      dialog.close();
     }
   });
+
+  // 手机软键盘只会缩短可视视口。键盘收起或横竖屏切换时同步可用高度。
+  if (window.visualViewport) {
+    const fit = () => {
+      if (dialog.open) dialog.style.setProperty('--keyboard-space', visualViewport.height + 'px');
+    };
+    dialog.addEventListener('dialog-open', fit);
+    visualViewport.addEventListener('resize', fit);
+  }
 })();

@@ -45,7 +45,7 @@ function sayButton(text, label) {
 }
 
 function rateControl() {
-  return '<div class="es-rate" role="group" aria-label="朗读语速" data-es-rate hidden>'
+  return '<div class="es-rate ds-track" role="group" aria-label="朗读语速" data-es-rate data-glide hidden>'
     + '<span class="es-rate-label">语速</span>'
     + [['0.7', '慢'], ['0.9', '常'], ['1.1', '快']].map(([value, name]) =>
       '<button type="button" data-rate="' + value + '" aria-pressed="' + (value === '0.9') + '">' + name + '</button>').join('')
@@ -142,7 +142,7 @@ function renderHub(levels, lessons) {
   const total = index.length;
   const byUnit = new Map(lessons.map(lesson => [lesson.unit, lesson]));
   let html = '<div class="es-page es-hub" data-es-page="hub" data-es-total="' + total + '">';
-  html += '<header class="es-masthead">'
+  html += '<header class="es-masthead" data-section-art="espanol">'
     + '<p class="es-kicker"><span>西语</span><span>学习中心</span></p>'
     + '<h1>西班牙语</h1>'
     + '<p class="es-lede">从字母发音到 C1 书面语，' + total + ' 个单元按欧洲语言共同参考框架（CEFR）的 A1 到 C1 排列。每个单元有讲解、词汇、对话和测验，学习进度只保存在这台设备上。</p>'
@@ -157,7 +157,7 @@ function renderHub(levels, lessons) {
 
   html += renderDaily(levels);
 
-  html += '<nav class="es-levels" aria-label="课程等级"><ol>';
+  html += '<nav class="es-levels" aria-label="课程等级"><ol class="ds-track" data-glide data-glass="14">';
   for (const id of LEVEL_IDS) {
     const level = levels[id];
     if (!level) continue;
@@ -260,8 +260,8 @@ function renderUnit(level, unit, position, neighbours, lesson) {
 
 function renderPhonetics(items) {
   return '<ul class="es-letters">' + items.map(p => {
-    const label = p.letter + '，读 ' + p.ipa + '，例词 ' + p.es + '，' + p.zh;
-    return '<li><button type="button" class="es-letter" data-say="' + attr(speakable(p.es)) + '" aria-label="' + attr(label) + '">'
+    return '<li><button type="button" class="es-letter" data-say="' + attr(speakable(p.es)) + '">'
+      + '<span class="visually-hidden">朗读例词</span>'
       + '<span class="es-letter-glyph" lang="es">' + esc(p.letter) + '</span>'
       + '<span class="es-letter-name" lang="es">' + esc(p.name) + '</span>'
       + '<span class="es-letter-ipa">' + esc(p.ipa) + '</span>'

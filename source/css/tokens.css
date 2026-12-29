@@ -124,6 +124,43 @@
   /* 阴影：只给浮层 */
   --shadow-pop: 0 12px 40px rgb(16 18 28 / 16%), 0 1px 2px rgb(16 18 28 / 8%);
 
+  /* 河谷的天光、地平线和玻璃切面。颜色跟随纸面与夜色，不从 canvas 取样。 */
+  --sky-tint: #a7badc;
+  --horizon: #efac83;
+  --glint: #fff;
+  --rim: rgb(255 255 255 / 87%);
+  --reflection: rgb(255 255 255 / 50%);
+  --shade: 68 43 27;
+  --glass-line: color-mix(in srgb, var(--fg) 12%, transparent);
+  --glass-wash: color-mix(in srgb, var(--bg-raised) 68%, transparent);
+  --glass-lens: color-mix(in srgb, var(--bg-raised) 84%, transparent);
+  --glass-cut:
+    radial-gradient(90% 25% at 22% 0%, var(--reflection), transparent 70%),
+    radial-gradient(70% 18% at 87% 100%, var(--reflection), transparent 74%),
+    linear-gradient(132deg, var(--reflection), transparent 44%, rgb(var(--shade) / 3%) 73%, var(--reflection));
+  --glass-edge:
+    inset 0 1px 1px var(--rim), inset 1px 0 1px var(--reflection),
+    inset -1px -1px 1px var(--reflection), inset 0 -3px 6px rgb(var(--shade) / 5%);
+  --glass-raised: var(--glass-edge), 0 1px 3px rgb(var(--shade) / 8%), 0 6px 16px -6px rgb(var(--shade) / 16%);
+  --glass-blur: saturate(1.32) blur(20px);
+  --optical-light: rgb(255 255 255 / 90%);
+  --optical-faint: rgb(255 255 255 / 34%);
+  --optical-skin: rgb(255 253 248 / 16%);
+  /* 高透面板会横跨深浅不同的底图，正文与小字各自留出对比度余量。 */
+  --glass-ink: color-mix(in srgb, var(--fg) 72%, var(--fg-2));
+  --glass-label: color-mix(in srgb, var(--fg) 50%, var(--fg-2));
+  --glass-accent: color-mix(in srgb, var(--accent-fg) 60%, var(--fg));
+  --optical-rim:
+    inset 1px 1px 1px var(--optical-light), inset -1px -1px 1px var(--optical-light),
+    inset 0 4px 6px -3px var(--optical-faint), inset 0 -6px 8px -5px rgb(var(--shade) / 25%),
+    inset -3px 0 6px -3px var(--optical-faint),
+    0 0 0 1px var(--glass-line), 0 2px 5px rgb(var(--shade) / 7%), 0 12px 22px -10px rgb(var(--shade) / 19%);
+  --optical-film:
+    radial-gradient(90px 9px at var(--glint-x, 23%) 0%, var(--optical-light), transparent),
+    radial-gradient(92px 6px at 80% 100%, var(--optical-faint), transparent),
+    linear-gradient(135deg, var(--optical-faint), transparent 30% 68%, var(--optical-faint));
+  --r-glass: 22px;
+
   /* 层级 */
   --z-header: 5;
   --z-float: 8;                       /* 音乐按钮、回到顶部 */
@@ -131,6 +168,8 @@
 
   /* 动效：只动 translate / opacity / color / scale */
   --ease-out: cubic-bezier(.2, .7, .2, 1);
+  --ease-glide: cubic-bezier(.32, .72, 0, 1);
+  --dur-press: 90ms;
   --ease-in-out: cubic-bezier(.65, 0, .35, 1);
   --dur-1: 120ms;                     /* 悬停变色、下划线 */
   --dur-2: 200ms;                     /* 按压、展开小部件 */
@@ -166,6 +205,14 @@
   --scrollbar-thumb-hover: color-mix(in srgb, var(--fg) 34%, transparent);
   --theme-color: #0e1326;
   --shadow-pop: 0 12px 40px rgb(0 0 0 / 45%), 0 0 0 1px var(--line);
+  --sky-tint: #667dcc;
+  --horizon: #eb9971;
+  --rim: rgb(213 224 255 / 27%);
+  --reflection: rgb(194 212 255 / 10%);
+  --shade: 0 2 13;
+  --optical-light: rgb(228 237 255 / 55%);
+  --optical-faint: rgb(195 218 255 / 12%);
+  --optical-skin: rgb(63 72 105 / 17%);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -193,6 +240,14 @@
     --scrollbar-thumb-hover: color-mix(in srgb, var(--fg) 34%, transparent);
     --theme-color: #0e1326;
     --shadow-pop: 0 12px 40px rgb(0 0 0 / 45%), 0 0 0 1px var(--line);
+    --sky-tint: #667dcc;
+    --horizon: #eb9971;
+    --rim: rgb(213 224 255 / 27%);
+    --reflection: rgb(194 212 255 / 10%);
+    --shade: 0 2 13;
+    --optical-light: rgb(228 237 255 / 55%);
+    --optical-faint: rgb(195 218 255 / 12%);
+    --optical-skin: rgb(63 72 105 / 17%);
   }
 }
 
@@ -201,7 +256,22 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  :root { --dur-1: 0ms; --dur-2: 0ms; --dur-3: 0ms; --dur-4: 0ms; --rise: 0px; --stagger: 0ms; }
+  :root { --dur-press: 0ms; --dur-1: 0ms; --dur-2: 0ms; --dur-3: 0ms; --dur-4: 0ms; --rise: 0px; --stagger: 0ms; }
+}
+
+@media (prefers-reduced-transparency: reduce), (prefers-contrast: more), (forced-colors: active) {
+  :root {
+    --glass-wash: var(--bg-raised);
+    --glass-lens: var(--bg-raised);
+    --glass-blur: none;
+    --glass-line: var(--fg-3);
+    --glass-cut: linear-gradient(transparent, transparent);
+    --glass-raised: none;
+    --glass-edge: none;
+    --optical-rim: 0 0 0 1px var(--fg-3);
+    --optical-film: linear-gradient(transparent, transparent);
+    --optical-skin: var(--bg-raised);
+  }
 }
 
 /* ---------- 旧名兼容（只读别名，新代码不准再用） ----------

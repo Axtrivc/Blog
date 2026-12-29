@@ -10,7 +10,7 @@
 <section class="page-frame fb" aria-labelledby="fb-title">
   <header class="fb-mast">
     <p class="fb-kicker"><span class="fb-kicker-k">足球</span><span><%= hub ? '早晚两份日报 · 关注 9 队' : '逐月归档 · ' + issue.year + ' 年 ' + Number(issue.month) + ' 月' %></span></p>
-    <div class="fb-title-row">
+    <div class="fb-title-row" data-section-art="football">
       <h1 id="fb-title"><%= hub ? '足球' : '足球日报 · ' + issue.label %></h1>
       <div class="fb-title-tools"><a class="fb-feed" href="/football.xml">订阅日报</a><% if (hub) { %><%- calendar_subscribe('all') %><% } %></div>
     </div>

@@ -26,7 +26,8 @@
     document.querySelectorAll('[data-theme-button]').forEach(button => {
       const next = modes[(modes.indexOf(choice) + 1) % modes.length];
       button.setAttribute('aria-label', '主题：' + labels[choice] + '，切换至' + labels[next]);
-      button.title = '主题：' + labels[choice];
+      button.title = labels[choice] + ' · 切换至' + labels[next];
+      button.dataset.choice = choice;
       button.dataset.mode = mode;
     });
     document.querySelectorAll('[data-theme-set]').forEach(button => {

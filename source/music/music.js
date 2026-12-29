@@ -20,7 +20,10 @@
   tiles.forEach(tile => {
     tile.setAttribute('role', 'button');
     tile.setAttribute('aria-pressed', 'false');
-    tile.setAttribute('aria-label', '播放' + tile.dataset.title);
+    const action = document.createElement('span');
+    action.className = 'pg-sr';
+    action.textContent = '播放';
+    tile.prepend(action);
   });
 
   // 与 magazine.js 的迷你播放条各存一份，互不共享。

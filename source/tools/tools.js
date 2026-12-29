@@ -12,7 +12,8 @@
   const panels = $$('.tool', root);
   const links = $$('[data-tool-link]', root);
   const ids = panels.map(panel => panel.id);
-  const narrow = matchMedia('(max-width: 767px)');
+  // 与 tools-layout 的单列断点一致，平板竖屏也要把面板带进视口。
+  const narrow = matchMedia('(max-width: 900px)');
   root.classList.add('tools-js');
 
   function show(id, { focus = false, scroll = false } = {}) {
@@ -23,7 +24,13 @@
       else link.removeAttribute('aria-current');
     });
     const panel = document.getElementById(id);
-    if (scroll && narrow.matches) panel.scrollIntoView({ behavior: reduced.matches ? 'auto' : 'smooth', block: 'start' });
+    if (scroll) {
+      const bar = document.querySelector('[data-site-top]');
+      const y = panel.getBoundingClientRect().top;
+      if (narrow.matches || y < (bar?.offsetHeight || 0) || y > innerHeight - 96) {
+        panel.scrollIntoView({ behavior: reduced.matches ? 'auto' : 'smooth', block: 'start' });
+      }
+    }
     if (focus) {
       const heading = $('h2', panel);
       heading.tabIndex = -1;
@@ -32,6 +39,7 @@
   }
 
   links.forEach(link => link.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0) return;
     event.preventDefault();
     const id = link.dataset.toolLink;
     history.replaceState(null, '', '#' + id);
@@ -63,20 +71,37 @@
     const source = $(button.dataset.copyFrom, root);
     const text = source ? source.textContent.trim() : '';
     if (!text) return;
+    let copied = false;
     try {
       await navigator.clipboard.writeText(text);
+      copied = true;
     } catch {
       const range = document.createRange();
       range.selectNodeContents(source);
       const selection = getSelection();
       selection.removeAllRanges();
       selection.addRange(range);
-      document.execCommand('copy');
-      selection.removeAllRanges();
+      try { copied = document.execCommand('copy'); } catch {}
+      if (copied) selection.removeAllRanges();
     }
-    button.setAttribute('data-copied', '');
+    if (source.textContent.trim() !== text || button.disabled) return;
+    button.toggleAttribute('data-copied', copied);
+    button.toggleAttribute('data-copy-failed', !copied);
+    let notice = button.parentElement.querySelector('.copy-notice');
+    if (!notice) {
+      notice = document.createElement('span');
+      notice.className = 'copy-notice';
+      notice.setAttribute('role', 'status');
+      button.after(notice);
+    }
+    notice.classList.toggle('pg-sr', copied);
+    notice.textContent = copied ? '已复制' : '请手动复制';
     clearTimeout(button.copyTimer);
-    button.copyTimer = setTimeout(() => button.removeAttribute('data-copied'), 1400);
+    button.copyTimer = setTimeout(() => {
+      button.removeAttribute('data-copied');
+      button.removeAttribute('data-copy-failed');
+      notice.remove();
+    }, copied ? 1400 : 3000);
   });
 
   /* ---------- 01 GPA ---------- */
@@ -359,6 +384,7 @@
   const hexInput = $('[data-color-hex]', root);
   const swatch = $('[data-color-swatch]', root);
   const outs = Object.fromEntries($$('[data-color-out]', root).map(el => [el.dataset.colorOut, el]));
+  const colorCopies = $$('.color-values [data-copy-from]', root);
 
   function normalizeHex(raw) {
     const value = String(raw || '').trim().replace(/^#?/, '#').toLowerCase();
@@ -395,6 +421,8 @@
       h /= 6;
     }
     swatch.style.setProperty('--swatch', hex);
+    hexInput.removeAttribute('aria-invalid');
+    colorCopies.forEach(button => { button.disabled = false; });
     if (from !== 'picker') picker.value = hex;
     if (from !== 'hex') hexInput.value = hex;
     outs.hex.textContent = hex.toUpperCase();
@@ -407,6 +435,11 @@
     const hex = normalizeHex(hexInput.value);
     hexInput.setAttribute('aria-invalid', String(!hex && hexInput.value.trim() !== ''));
     if (hex) setColor(hex, 'hex');
+    else {
+      swatch.style.removeProperty('--swatch');
+      for (const out of Object.values(outs)) out.textContent = '—';
+      colorCopies.forEach(button => { button.disabled = true; });
+    }
   });
   setColor(normalizeHex(siteAccent()) || '#808080');
 
@@ -416,21 +449,29 @@
   const jsonError = $('[data-json-error]', root);
   const jsonCopy = $('[data-copy-from="[data-json-out]"]', root);
 
-  function formatJson(pretty) {
-    const input = jsonIn.value.trim();
+  function resetJson() {
     jsonError.hidden = true;
-    if (!input) {
+    jsonIn.removeAttribute('aria-invalid');
+    jsonCopy.removeAttribute('data-copied');
+    if (!jsonOut.hasAttribute('data-empty') || jsonOut.textContent !== '结果会显示在这里') {
       jsonOut.textContent = '结果会显示在这里';
       jsonOut.setAttribute('data-empty', '');
-      jsonCopy.disabled = true;
-      return;
     }
+    jsonCopy.disabled = true;
+  }
+  jsonIn.addEventListener('input', resetJson);
+
+  function formatJson(pretty) {
+    const input = jsonIn.value.trim();
+    if (!input) return resetJson();
+    jsonError.hidden = true;
     try {
       const data = JSON.parse(input);
       jsonOut.textContent = pretty ? JSON.stringify(data, null, 2) : JSON.stringify(data);
       jsonOut.removeAttribute('data-empty');
       jsonCopy.disabled = false;
     } catch (error) {
+      jsonIn.setAttribute('aria-invalid', 'true');
       jsonError.textContent = 'JSON 格式有误：' + error.message;
       jsonError.hidden = false;
       jsonOut.textContent = '无法解析';

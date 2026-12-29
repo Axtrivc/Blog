@@ -141,7 +141,10 @@
 /* ---------- 近况：胜 = 反白实心，平 = 线框，负 = 强调色线框 ---------- */
 .tf-strip { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--sp-3); }
 .tf > :is(a, div) { display: flex; flex-direction: column; gap: 6px; height: 100%; padding: var(--sp-3) var(--sp-3) 10px; border-top: 3px solid var(--line); transition: background-color var(--dur-1) var(--ease-out); }
-.tf > a:hover { background: var(--bg-hover); }
+/* 将读屏说明的绝对定位限制在比赛卡内，避免撑宽移动端文档。 */
+.tf > a { position: relative; }
+.tf > a > .visually-hidden { inset: 0 auto auto 0; }
+.tf > a:hover { background: var(--glass-cut), var(--glass-wash); box-shadow: var(--glass-edge); }
 .tf-mark { display: grid; place-items: center; width: 26px; height: 26px; border: 1px solid var(--line); border-radius: 50%; font: 400 var(--fs-xs)/1 var(--sans); color: var(--fg-2); }
 .tf.is-w > :is(a, div) { border-top-color: var(--line-strong); }
 .tf.is-w .tf-mark { border-color: var(--bg-inverse); background: var(--bg-inverse); color: var(--fg-inverse); }
