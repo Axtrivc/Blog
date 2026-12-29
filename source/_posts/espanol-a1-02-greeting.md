@@ -77,7 +77,7 @@ categories:
 
 <details class="lesson-answer"><summary>看答案</summary>
 
-**Soy de Shanghái.** **Encantado.**（女性说 **Encantada.**）
+**Soy de Shanghái.** <strong>Encantado.</strong>（女性说 <strong>Encantada.</strong>）
 
 </details>
 

@@ -244,14 +244,10 @@ hexo.extend.helper.register('magazine_football', page => {
     const editions = archiveEditions(sameDay);
     const current = editions.find(edition => edition.post === latest) || editions[0];
     const headline = frontHeadline(latest, current);
-    const crests = localCrests();
     const lead = leadOf(latest, readTeams());
     if (lead) {
-      // 队徽：关注队用本地 logos，其余用快照缓存的同源 crests，没有就不放图
-      const crest = id => !id ? '' : followedIds.has(String(id)) ? '/football/assets/logos/' + id + '.png'
-        : crests.has(String(id)) ? '/football/assets/crests/' + id + '.webp' : '';
-      lead.home_crest = crest(lead.home_id);
-      lead.away_crest = crest(lead.away_id);
+      lead.home_crest = localCrest(lead.home_id);
+      lead.away_crest = localCrest(lead.away_id);
     }
     front = {
       date: latest.date.format('MM.DD'), weekday: weekdays[latest.date.day()], edition: current.name,
@@ -299,6 +295,15 @@ function readSnapshot(slug) {
   snapshotCache.set(file, { mtime: stat.mtimeMs, data });
   return data;
 }
+// 首页和足球归档共用同源队徽。快照未收录的对手只显示队名。
+function localCrest(id) {
+  if (!/^\d+$/.test(String(id))) return '';
+  const file = followedIds.has(String(id)) ? 'logos/' + id + '.png' : 'crests/' + id + '.webp';
+  const relative = 'football/assets/' + file;
+  return fs.existsSync(nodePath.join(hexo.source_dir, relative)) ? route(relative) : '';
+}
+hexo.extend.helper.register('football_crest', localCrest);
+
 function localCrests() {
   try {
     return new Set(fs.readdirSync(nodePath.join(hexo.source_dir, 'football', 'assets', 'crests'))

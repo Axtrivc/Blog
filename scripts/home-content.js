@@ -28,6 +28,18 @@ const FOLLOWED = {
   bayern: '拜仁', psg: '巴黎', como: '科莫', miami: '迈阿密国际'
 };
 
+// GitHub 日报的链接文字是提交说明。里面出现的标签和 Markdown 符号
+// 都是原文，例如 2026-10-11 的 <script async>。只处理渲染副本。
+hexo.extend.filter.register('before_post_render', post => {
+  if (kind(post) !== 'github-daily' || typeof post.content !== 'string') return post;
+  const commit = /^(- `\d{2}:\d{2}` \[)(.*)(\]\(https:\/\/github\.com\/[^\s)]+\/commit\/[0-9a-f]+\))/gm;
+  post.content = post.content.replace(commit, (_, start, message, end) => {
+    const literal = message.replace(/[&<>\[\]\\`*_~{}]/g, ch => '&#' + ch.charCodeAt(0) + ';');
+    return start + literal + end;
+  });
+  return post;
+}, 1);
+
 function editorialMarkup(markup) {
   const places = { '🥇': '1', '🥈': '2', '🥉': '3' };
   return markup.split(/(<script\b[^>]*>[\s\S]*?<\/script\s*>)/gi).map((part, index) => {
@@ -287,6 +299,7 @@ function homeReport(post) {
   if (source && source.home && source.away) {
     const date = kickoff(source.kickoff);
     lead = { home: text(source.home), away: text(source.away), score: source.score ? scoreText(source.score) : '',
+      homeId: source.home_id, awayId: source.away_id,
       status: statusLabel[source.status] ? source.status : (source.score ? 'ft' : 'up'),
       competition: text(source.competition), when: kickoffLabel(date), followed: !!source.followed };
   }
@@ -354,7 +367,7 @@ hexo.extend.helper.register('magazine_home', () => {
     // 栏目索引的固定文案写在 index.ejs（字体子集脚本只扫描模板），这里只给实时信息。
     live: {
       espanol: [units.total ? units.total + ' 单元' : '', lessons ? lessons + ' 篇课文' : ''].filter(Boolean).join(' · '),
-      football: [today.matches != null ? '最新一期 ' + today.matches + ' 场' : '',
+      football: [today.matches > 0 ? '最新一期 ' + today.matches + ' 场' : '',
         today.next[0] ? today.next[0].team + ' ' + today.next[0].when + ' 对 ' + today.next[0].opponent : ''].filter(Boolean).join(' · '),
       tools: '',
       music: playlists ? playlists + ' 个歌单' : ''
@@ -454,7 +467,9 @@ hexo.extend.helper.register('magazine_article', page => {
     .replace(/<h1\b([^>]*)>([\s\S]*?)<\/h1>/gi, (_, attrs, body) => football
       ? '<div class="fm-issue-title">' + title(body) + '</div>' : '<h2' + attrs + '>' + body + '</h2>');
   if (lesson && firstQuote) content = content.replace(firstQuote[0], '');
-  if (!football) content = content.replace(/<table\b[^>]*>[\s\S]*?<\/table>/gi, match => '<div class="table-scroll" tabindex="0" role="region" aria-label="表格，可横向滚动">' + match + '</div>');
+  let tableNumber = 0;
+  if (!football) content = content.replace(/<table\b[^>]*>[\s\S]*?<\/table>/gi, match =>
+    '<div class="table-scroll" tabindex="0" role="region" aria-label="表格 ' + (++tableNumber) + '，可横向滚动">' + match + '</div>');
   const iso = page.date.format('YYYY-MM-DD');
   const plain = text(content.replace(/<(style|script)[\s\S]*?<\/\1>/gi, ''));
   const chars = (plain.match(/[\p{Script=Han}]/gu) || []).length + (plain.match(/[A-Za-zÀ-ÿ0-9]+/g) || []).length;

@@ -68,6 +68,7 @@ def main():
     wrong_h1 = []
     missing_alt = []
     pages_with_icons = []
+    report_scripts = []
     for url in locations:
         target = local_file(root, url)
         if not target or not target.is_file():
@@ -77,6 +78,10 @@ def main():
         page = Page()
         markup = file.read_text(encoding="utf-8")
         page.feed(markup)
+        if "/github-daily-" in relative:
+            body = markup.partition('id="article-container"')[2].partition("</article>")[0]
+            if re.search(r"<script\b", body, re.I):
+                report_scripts.append(relative)
         public_markup = SCRIPTS.sub("", markup)
         public_markup = MUSIC_BUTTON.sub(r"\1\2", public_markup)
         icons = ICONS.findall(html.unescape(public_markup))
@@ -156,8 +161,10 @@ def main():
         print(f"NOINDEX missing {path}")
     for issue in feed_issues:
         print(f"FEED {issue}")
+    for path in report_scripts[:8]:
+        print(f"GitHub report contains a script instead of literal commit text: {path}")
     seo = double_escaped or sitemap_scope or must_noindex or feed_issues
-    return int(bool(broken or (args.strict and (wrong_h1 or missing_alt or pages_with_icons or seo))))
+    return int(bool(broken or (args.strict and (wrong_h1 or missing_alt or pages_with_icons or report_scripts or seo))))
 
 
 if __name__ == "__main__":

@@ -17,7 +17,7 @@ categories:
 
 ## 三类动词
 
-西语动词原形按词尾分三类：**-ar**、**-er**、**-ir**。去掉词尾，按人称加上新词尾，就得到现在时。
+西语动词原形按词尾分三类：<strong>-ar</strong>、<strong>-er</strong>、<strong>-ir</strong>。去掉词尾，按人称加上新词尾，就得到现在时。
 
 ### -ar 动词（hablar 说话）
 
