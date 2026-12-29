@@ -100,13 +100,7 @@ jobs:
           python scripts-py/freebie_daily.py --normalize
           npx hexo clean && npx hexo generate
 
-      - name: Upload Pages artifact
-        if: steps.publish.outputs.changed == 'true' || github.run_attempt > 1
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: public
-
       - name: Deploy to GitHub Pages
         if: steps.publish.outputs.changed == 'true' || github.run_attempt > 1
         id: deploy
-        uses: actions/deploy-pages@v4
+        uses: ./.github/actions/publish-pages

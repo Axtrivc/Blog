@@ -10,6 +10,7 @@ on:
   workflow_dispatch:
 
 permissions:
+  actions: read
   contents: write
   pages: write
   id-token: write
@@ -69,10 +70,6 @@ jobs:
           python scripts-py/subset_fonts.py
           python scripts-py/freebie_daily.py --normalize
           npx hexo clean && npx hexo generate
-      - uses: actions/upload-pages-artifact@v3
-        if: steps.publish.outputs.changed == 'true' || github.run_attempt > 1
-        with:
-          path: public
-      - uses: actions/deploy-pages@v4
+      - uses: ./.github/actions/publish-pages
         if: steps.publish.outputs.changed == 'true' || github.run_attempt > 1
         id: deploy
