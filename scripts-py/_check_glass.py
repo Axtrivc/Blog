@@ -91,8 +91,9 @@ def home_check(page, base, mobile):
     visit(page, base, "/?riverStatic")
     if page.evaluate("""typeof Worker === 'function' && CSS.supports('filter', 'url("#lens")')
         && !matchMedia('(forced-colors: active), (prefers-reduced-transparency: reduce), (prefers-contrast: more)').matches"""):
-        page.wait_for_function("""() => document.querySelector('.today-light')
-            .style.getPropertyValue('--contours').startsWith('url(')""")
+        page.wait_for_function("""() => document.querySelector('.today-card')
+            .style.getPropertyValue('--rim-filter').startsWith('url(')""")
+    expect(page.locator('.today-light, .valley-mark')).to_have_count(0)
     tabs = page.locator(".today-tabs")
     card = page.locator("[data-today]")
     height = card.bounding_box()["height"]

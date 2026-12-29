@@ -57,6 +57,7 @@
   };
   const optics = window.CSS?.supports('filter', 'url("#dusk-optics")') && typeof Worker === 'function';
   const filters = new Map();
+  const workerUrl = '/js/glass-maps.js' + (document.currentScript?.src ? new URL(document.currentScript.src).search : '');
   const binding = new WeakMap();
   let defs, worker, releaseTimer;
   let nextTicket = 0;
@@ -92,22 +93,18 @@
     }
     const { w, h, power, property } = slot;
     const source = URL.createObjectURL(image);
-    if (property === '--contours') {
-      slot.value = 'url("' + source + '")';
-    } else {
-      if (!defs) {
-        defs = svg('svg', { width: 0, height: 0, 'aria-hidden': 'true' });
-        defs.style.position = 'absolute';
-        document.body.append(defs);
-      }
-      const filter = svg('filter', { id, x: 0, y: 0, width: '100%', height: '100%', 'color-interpolation-filters': 'sRGB' });
-      filter.append(svg('feImage', { width: w, height: h, href: source, preserveAspectRatio: 'none', result: 'map' }),
-        svg('feDisplacementMap', { in: 'SourceGraphic', in2: 'map', xChannelSelector: 'R', yChannelSelector: 'G', scale: power }));
-      if (slot.filter) slot.filter.replaceWith(filter);
-      else defs.append(filter);
-      slot.filter = filter;
-      slot.value = 'url("#' + id + '")';
+    if (!defs) {
+      defs = svg('svg', { width: 0, height: 0, 'aria-hidden': 'true' });
+      defs.style.position = 'absolute';
+      document.body.append(defs);
     }
+    const filter = svg('filter', { id, x: 0, y: 0, width: '100%', height: '100%', 'color-interpolation-filters': 'sRGB' });
+    filter.append(svg('feImage', { width: w, height: h, href: source, preserveAspectRatio: 'none', result: 'map' }),
+      svg('feDisplacementMap', { in: 'SourceGraphic', in2: 'map', xChannelSelector: 'R', yChannelSelector: 'G', scale: power }));
+    if (slot.filter) slot.filter.replaceWith(filter);
+    else defs.append(filter);
+    slot.filter = filter;
+    slot.value = 'url("#' + id + '")';
     if (slot.source) URL.revokeObjectURL(slot.source);
     slot.source = source;
     for (const target of slot.waiting) {
@@ -146,17 +143,18 @@
       try {
         clearTimeout(releaseTimer);
         if (!worker) {
-          worker = new Worker('/js/glass-maps.js');
+          worker = new Worker(workerUrl);
           worker.onmessage = installMap;
           worker.onerror = disableMaps;
         }
         slot.busy = true;
-        worker.postMessage({ id, ticket, w, h, radius, rim, power, contours: property === '--contours' });
+        const clear = target.matches('.hero-motion, .hero-meta, .nav-links');
+        worker.postMessage({ id, ticket, w, h, radius, rim, power, clear });
       } catch {
         // CSP 或浏览器限制下保留 CSS 反射，不在主线程同步补算。
         disableMaps();
       }
-    }, target.matches('dialog') ? 100 : property === '--contours' ? 24 : 60);
+    }, target.matches('dialog') ? 100 : 48);
   }
 
   function makeLens(target) {
@@ -175,9 +173,7 @@
       const radius = Math.min(parseFloat(getComputedStyle(target).borderTopLeftRadius), w / 2, h / 2);
       if (!radius) return;
       const seam = Math.min(radius, Number(target.dataset.glass) || 10);
-      const field = target.querySelector(':scope > .today-light');
-      requestMap(field || target, field ? '--contours' : '--rim-filter',
-        'dusk-rim-' + surfaces.indexOf(target), w, h, radius, seam, 3.9 * seam);
+      requestMap(target, '--rim-filter', 'dusk-rim-' + surfaces.indexOf(target), w, h, radius, seam, 3.9 * seam);
     };
     const observer = new ResizeObserver(entries => entries.forEach(({ target }) => refresh(target)));
     // 断点有时只改变内边距。位移图始终按控件外框生成。
@@ -306,8 +302,7 @@
         if (art) art.style.setProperty('--shift', Math.round(42 * (local / rect.width - .5)) + 'px');
         else {
           surface.style.setProperty('--glint-x', Math.round(local) + 'px');
-          if (surface.matches('.today-card, .hero-meta')) surface.style.setProperty('--glint-y', Math.round(y - rect.top) + 'px');
-          if (surface.matches('.today-card')) surface.style.setProperty('--drift', Math.round(22 * (local / rect.width - .5)) + 'px');
+          surface.style.setProperty('--glint-y', Math.round(y - rect.top) + 'px');
         }
       });
     }, { passive: true });
@@ -316,7 +311,6 @@
       frame = 0;
       surface.style.removeProperty('--glint-x');
       surface.style.removeProperty('--glint-y');
-      surface.style.removeProperty('--drift');
       art?.style.removeProperty('--shift');
     });
   }

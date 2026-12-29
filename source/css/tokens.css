@@ -128,6 +128,12 @@
   --sky-tint: #a7badc;
   --horizon: #efac83;
   --glint: #fff;
+  --glass-ice: #9edfff;
+  --glass-fire: #ffca9d;
+  --activity-low: #9fe4cc;
+  --activity-mid: #4ecaac;
+  --activity-high: #14a48a;
+  --activity-peak: #007663;
   --rim: rgb(255 255 255 / 87%);
   --reflection: rgb(255 255 255 / 50%);
   --shade: 68 43 27;
@@ -210,6 +216,10 @@
   --rim: rgb(213 224 255 / 27%);
   --reflection: rgb(194 212 255 / 10%);
   --shade: 0 2 13;
+  --activity-low: #175554;
+  --activity-mid: #168c82;
+  --activity-high: #30c7ac;
+  --activity-peak: #97f1c0;
   --optical-light: rgb(228 237 255 / 55%);
   --optical-faint: rgb(195 218 255 / 12%);
   --optical-skin: rgb(63 72 105 / 17%);
@@ -245,6 +255,10 @@
     --rim: rgb(213 224 255 / 27%);
     --reflection: rgb(194 212 255 / 10%);
     --shade: 0 2 13;
+    --activity-low: #175554;
+    --activity-mid: #168c82;
+    --activity-high: #30c7ac;
+    --activity-peak: #97f1c0;
     --optical-light: rgb(228 237 255 / 55%);
     --optical-faint: rgb(195 218 255 / 12%);
     --optical-skin: rgb(63 72 105 / 17%);

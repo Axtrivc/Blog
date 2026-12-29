@@ -164,17 +164,42 @@
     });
   }
 
-  // 顶栏：滚过 8px 后底部出现一条发丝线。
+  // 只切换真正位于河谷上方的文字。无需读取画布，也不用整条磨砂背景。
   const top = document.querySelector('[data-site-top]');
   if (top) {
+    const valley = document.querySelector('[data-hero-card]');
+    const labels = [...top.querySelectorAll('.wordmark, .nav-links a, .site-actions button')];
+    const overlays = valley ? [...valley.querySelectorAll('.hero-caption, .hero-meta, .hero-motion')] : [];
     let ticking = false;
     const mark = () => {
       ticking = false;
       top.toggleAttribute('data-scrolled', scrollY > 8);
+      if (!valley) return;
+      const rect = valley.getBoundingClientRect();
+      const barHeight = top.offsetHeight;
+      const crossing = rect.top < barHeight && rect.bottom > 0;
+      const swept = crossing && overlays.map(item => item.getBoundingClientRect().top < barHeight + 12);
+      const over = crossing ? labels.map(label => {
+        const box = label.getBoundingClientRect();
+        const x = box.left + box.width / 2;
+        const y = box.top + box.height / 2;
+        if (!box.width || x < rect.left || x > rect.right || y < rect.top || y > rect.bottom) return false;
+        const sceneY = (y - rect.top) / rect.height;
+        const sceneX = (x - rect.left) / rect.width;
+        return document.documentElement.dataset.theme === 'dark' ||
+          sceneY < .27 || sceneY > .52 || sceneX < .29 || sceneX > .84;
+      }) : [];
+      top.toggleAttribute('data-scenic', crossing);
+      labels.forEach((label, i) => label.toggleAttribute('data-over-valley', !!over[i]));
+      overlays.forEach((item, i) => item.toggleAttribute('data-swept', crossing && swept[i]));
     };
     addEventListener('scroll', () => {
       if (!ticking) { ticking = true; requestAnimationFrame(mark); }
     }, { passive: true });
+    if (valley) {
+      addEventListener('resize', mark);
+      addEventListener('themechange', mark);
+    }
     mark();
   }
 
@@ -376,18 +401,17 @@
       panel.style.maxHeight = Math.max(96, Math.floor(flip ? above : below)) + 'px';
     };
     const dismiss = event => {
-      if (!calendar.contains(event.target)) calendar.open = false;
+      if (calendar.open && !calendar.contains(event.target)) calendar.open = false;
     };
+    // 原生 toggle 会异步派发，连续点击或立即切换焦点不能错过关闭事件。
+    document.addEventListener('pointerdown', dismiss);
+    document.addEventListener('focusin', dismiss);
     calendar.addEventListener('toggle', () => {
       if (calendar.open) {
         fit();
         window.addEventListener('resize', fit);
-        document.addEventListener('pointerdown', dismiss);
-        document.addEventListener('focusin', dismiss);
       } else {
         window.removeEventListener('resize', fit);
-        document.removeEventListener('pointerdown', dismiss);
-        document.removeEventListener('focusin', dismiss);
       }
     });
     calendar.addEventListener('keydown', event => {

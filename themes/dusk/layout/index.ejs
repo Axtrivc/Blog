@@ -20,7 +20,7 @@ const tabs = [
       <source media="(max-width: 767px)" srcset="/hero/intro-mobile.webp">
       <img id="heroStill" class="is-shown" src="/hero/intro-desktop.webp" alt="暮色中的山谷与河面倒影" fetchpriority="high" loading="eager">
     </picture>
-    <button class="hero-motion icon-button" type="button" aria-label="暂停动画" data-glass="12" hidden>
+    <button class="hero-motion icon-button" type="button" aria-label="暂停动画" data-glass="14" data-glint hidden>
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/><path d="m7 5 11 7-11 7Z"/></svg>
     </button>
     <div class="hero-caption">
@@ -30,7 +30,7 @@ const tabs = [
       </h1>
       <script defer src="/hero/typewriter.js"></script>
     </div>
-    <div class="hero-meta mono" aria-label="原创与日报数量" data-glass="15" data-glint>
+    <div class="hero-meta mono" aria-label="原创与日报数量" data-glass="17" data-glint>
       <div>EL FÚTBOL ES VIDA.</div>
       <div>原创 <%= home.originals %> · 日报 <%= home.reports %> · <time datetime="<%= home.month.replace('.', '-') %>"><%= home.month %></time></div>
     </div>
@@ -56,9 +56,7 @@ const tabs = [
       <% }); %>
     </section>
 
-    <div class="today-stage">
     <section class="today-card" data-today data-glint data-glass="18" aria-labelledby="today-heading">
-      <span class="today-light" aria-hidden="true"></span>
       <div class="today-head">
         <h2 id="today-heading">今日</h2>
         <div role="tablist" aria-label="日报类型" class="today-tabs ds-track" data-glide data-glass="9">
@@ -125,8 +123,6 @@ const tabs = [
       </div>
       <% }); %>
     </section>
-
-    </div>
 
     <section class="recent-writing" aria-labelledby="recent-title">
       <div class="ds-head"><h2 id="recent-title">最近写的</h2><a href="/articles/">全部文章 →</a></div>

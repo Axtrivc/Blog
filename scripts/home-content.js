@@ -2,6 +2,7 @@
 // 只在构建时运行；运行时的相对时间、学习进度由 magazine.js 在客户端补上。
 const fs = require('node:fs');
 const path = require('node:path');
+const { createHash } = require('node:crypto');
 const { stripHTML, unescapeHTML, url_for } = require('hexo-util');
 
 const reportPath = /(?:^|\/)(football-(?:morning|evening)|github-daily|freebie-daily)-\d{4}-\d{2}-\d{2}(?:\.md|\/|$)/;
@@ -112,6 +113,17 @@ hexo.extend.filter.register('before_generate', async () => {
 const readSource = file => {
   try { return fs.readFileSync(path.join(hexo.source_dir, file), 'utf8'); } catch { return ''; }
 };
+
+// Keep the UI styles, controllers and worker on the same cache revision.
+let interfaceVersion;
+hexo.extend.filter.register('before_generate', () => {
+  const hash = createHash('sha256');
+  for (const file of ['css/tokens.css', 'css/magazine.css', 'js/magazine.js', 'js/glass.js', 'js/glass-maps.js']) {
+    hash.update(readSource(file).replace(/\r\n/g, '\n'));
+  }
+  interfaceVersion = hash.digest('hex').slice(0, 12);
+});
+hexo.extend.helper.register('dusk_version', () => interfaceVersion);
 
 // 学习中心单元数：从课程数据里数单元 id；数据格式变了数不到就不显示数字。
 let unitCache;
