@@ -53,9 +53,12 @@ def subsets(cache):
     all_used |= literal_chars(ROOT / "scripts-py" / "football_daily_v2.py")
     posts = ROOT / "source" / "_posts"
     daily = ("football-", "github-daily-", "freebie-daily-")
-    daily_posts = sorted((f for f in posts.glob("*.md") if f.name.startswith(daily)),
+    # 同一天的几种日报可能并列在第五篇。先按文件名稳定排序，
+    # 避免 Windows 与 Linux 枚举顺序不同，生成两份不一致的字形清单。
+    post_files = sorted(posts.glob("*.md"), key=lambda file: file.name)
+    daily_posts = sorted((f for f in post_files if f.name.startswith(daily)),
                          key=lambda f: (f.stem[-10:], "-evening-" in f.stem), reverse=True)
-    for file in posts.glob("*.md"):
+    for file in post_files:
         if file not in daily_posts:
             all_used |= chars(file)
             front = file.read_text(encoding="utf-8").split("\n---", 1)[0]
