@@ -58,6 +58,21 @@ def wait_live(page):
         timeout=90_000)
 
 
+def water_tap(page, mobile):
+    box = page.locator("[data-hero-card]").bounding_box()
+    x = box["x"] + box["width"] * .62
+    y = box["y"] + box["height"] * .74
+    if mobile:
+        page.touchscreen.tap(x, y)
+    else:
+        page.mouse.click(x, y)
+    return page.evaluate("""() => {
+      const gl = asciiRiver.getContext('webgl');
+      const p = gl.getParameter(gl.CURRENT_PROGRAM);
+      return [...gl.getUniform(p, gl.getUniformLocation(p, 'u_waterTap'))];
+    }""")
+
+
 def check_idle(page, mobile):
     # Exercise the real clock. A timeout or a poster after 90 seconds is a failure,
     # even when the independent typewriter continues to change.
@@ -107,11 +122,16 @@ def check(browser, mobile, idle):
     print(f"{width}×{height}  first WebGL frame {metrics}")
     if idle:
         check_idle(page, mobile)
+    tap = water_tap(page, mobile)
+    assert abs(tap[0] - .62) < .01 and abs(tap[1] - .74) < .01 and tap[2] >= 0, tap
+    page.wait_for_function("t => riverHeroState().elapsed > t + .15", arg=tap[2])
     button = page.locator(".hero-motion")
     button.focus()
     page.keyboard.press("Space")
     assert button.get_attribute("aria-label") == "继续动画"
     frames = stopped(page)
+    assert water_tap(page, mobile) == tap
+    button.focus()
     page.keyboard.press("Enter")
     page.wait_for_function(f"stats.draws > {frames}")
     page.evaluate("""() => {

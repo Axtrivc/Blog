@@ -36,8 +36,6 @@ return;
 
 def capture(browser, source, mobile, target):
     viewport = (390, 844) if mobile else (1536, 864)
-    # 参考卡片为 362×388 和 812×768，以更高分辨率导出，保留相同纵横比。
-    size = (724, 776) if mobile else (1015, 960)
     device = "mobile" if mobile else "desktop"
     page = browser.new_page(
         viewport=dict(zip(("width", "height"), viewport)),
@@ -53,6 +51,11 @@ def capture(browser, source, mobile, target):
     ))
     page.goto("http://127.0.0.1:4000/?riverLive", wait_until="domcontentloaded")
     page.wait_for_function("window.readyToExport && !!readyToExport()", timeout=120_000)
+    # 桌面右栏可随日报高度增长。实测最终布局，避免静帧向实时画面切换时缩放。
+    page.evaluate("document.fonts.ready")
+    box = page.locator("[data-hero-card]").bounding_box()
+    scale = 2 if mobile else 1.25
+    size = tuple(round(box[axis] * scale) for axis in ("width", "height"))
     for theme, name in (("light", "intro"), ("dark", "night")):
         page.emulate_media(color_scheme=theme)
         page.wait_for_function("theme => document.documentElement.dataset.theme === theme", arg=theme)

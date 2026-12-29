@@ -347,6 +347,7 @@
     uniform float u_grain;   // pixel grain amplitude
     uniform float u_flowSpd; // river flow speed multiplier
     uniform float u_foam;    // foam flicker intensity
+    uniform vec3  u_waterTap; // impact centre in scene UV and time on the play clock
     uniform float u_sun;     // sun disk + glow brightness (0 = none)
     uniform float u_twilight; // 1 = twilight mode: sun orbits a small circle on the horizon
     uniform float u_twRadius; // twilight sun-orbit radius (uv units)
@@ -1119,8 +1120,13 @@
       float surfQ = (tHit >= 0.0) ? tHit : minGapT;
       float revealFrontQ = mix(-16.0, 130.0, u_reveal);
       float revealQ = smoothstep(revealFrontQ + 16.0, revealFrontQ - 16.0, surfQ);
+      // A ray already below y=0 intersects terrain regardless of the meander.
+      // Bound the steepest upward AA offset by 2/sceneH and leave two units
+      // for the last march step. The silhouette still takes the full AA path.
+      bool solidFloor = tHit > 0.0 && u_aaSigned < .5 &&
+        ro.y + (dir.y + 2.0 / u_sceneH) * (tHit + AA_WIN - 2.0) < 0.0;
       bool skyVisible = covQ < 0.999 || revealQ < 0.999
-                     || abs(minGap) < 1.25 || fwidth(covQ) > 0.0008;
+                     || (!solidFloor && abs(minGap) < 1.25) || fwidth(covQ) > 0.0008;
 
       // ── Sky ── day/night gradient + sun glow + stars + aurora (from v1).
       float asp2 = u_res.x / max(1.0, u_sceneH);   // v9: 同 asp, 按场景区高度
@@ -1306,7 +1312,7 @@
       // smoothstep(30, 108, surfT) fade below), so a supersampled silhouette
       // is indistinguishable from the 1x analytic feather — skip the 4 extra
       // wall marches on those far-ridge pixels.
-      if (u_aaN >= 3.5 && surfQ < 108.0
+      if (u_aaN >= 3.5 && surfQ < 108.0 && !solidFloor
           && (fwidth(covC) > 0.0008 || (covC > 0.001 && covC < 0.999) || abs(minGap) < 0.85)) {
         vec2 px = 1.0 / vec2(u_res.x, u_sceneH);   // v9: 1 设备 px 的场景-uv 偏移
         // Offset rays graze the wall within a hair of the main ray's distance,
@@ -1426,46 +1432,69 @@
       vec3 rimInk = mix(vec3(1.0,0.635,0.54), vec3(0.43,0.56,0.97), nightAmt);
       col += rimInk * pow(max(0.0, heightT), 14.0) * 0.24 * edgeRimDamp;
       col += rimInk * rim * 0.10;
-      // River bed: the (now wider) low ground between the walls; dots cover it.
-      float bed = smoothstep(1.4, 0.0, p.y) * smoothstep(3.4, 0.5, dfloor);
-      col = mix(col, mix(NAVY, STEEL, 0.35), bed * 0.6);       // dim navy bed so pale dots read
-
-      // ── River as a flowing halftone dot field (v1) ── a STATIC screen dot
-      // grid; each dot's size follows a downstream-flowing water intensity
-      // (channel × flow noise + foam). The grid is fixed and the intensity
-      // flows through it — the v1 page's water look.
-      if (bed > 0.02) {
+      // The bank is fixed to the terrain. Sample the current in camera-relative
+      // depth so the meander's world-coordinate wrap never resets the ripples.
+      float bed = (1.0 - smoothstep(0.0, 1.4, p.y)) * (1.0 - smoothstep(0.5, 3.4, dfloor));
+      if (bed > 0.002) {
         float across = (p.x - vCenter(p.z)) / 2.7;
-        float along  = p.z - camZ;   // camera-relative depth → continuous across the camZ wrap (no jump)
-        float chan   = exp(-across * across * 0.7);
-        float fT     = u_time * u_flowSpd;
-        float flow1  = fbm(vec2(across * 1.7, along * 0.42 + fT * 2.6));   // +fT → bright bands
-        float flow2  = fbm(vec2(across * 3.6, along * 0.95 + fT * 4.2));   //        flow toward the
-        float flow   = flow1 * 0.55 + flow2 * 0.45;                        //        camera (downstream)
-        float strm   = smoothstep(0.20, 0.95, 0.35 + 0.80 * flow);
-        float foam   = smoothstep(0.80, 0.96, flow) * (0.55 + 0.45 * sin(along * 5.0 + fT * 6.0));
-        strm = max(strm, foam * u_foam);
-        float I = (0.30 + 0.70 * clamp(strm, 0.0, 1.0)) * mix(0.45, 1.0, chan) * bed;
-        vec2 P    = uv * vec2(u_res.x, u_sceneH);   // v9: 真实设备 px(尾部连续)
+        float along = max(0.0, p.z - camZ);
+        float channel = exp(-sq(across * 1.12));
+        float nearWater = 1.0 - smoothstep(5.0, 17.0, along);
+        float fT = u_time * u_flowSpd;
+        // Long drifting swells bend the shorter transverse wave fronts.
+        // Four noise lookups replace the two 2-octave fbms and a separate ripple.
+        float swell = vnoise(vec2(1.8 * across + 11.0, .54 * along + fT * 1.45));
+        float phase = along + .24 * (swell - .5) + .17 * across * across;
+        // The wave packet changes the water normals only. A distant circle
+        // projects to a flatter ellipse than one near the observer.
+        float wake = 0.0;
+        float age = u_time - u_waterTap.z;
+        if (age >= 0.0 && age < 1.55) {
+          float depth = clamp((u_waterTap.y - u_viewHorizon) * 2.4, 0.0, 1.0);
+          vec2 delta = (uv - u_waterTap.xy) * vec2(asp2, 1.0 / (.19 + .38 * depth));
+          float front = length(delta) - age * (.095 + .12 * depth);
+          wake = cos(front * 186.0) * exp(-sq(front / .043))
+               * smoothstep(0.0, .075, age) * (1.0 - smoothstep(.12, 1.55, age));
+          phase += .094 * wake;
+        }
+        float wave = vnoise(vec2(3.3 * across + .5 * swell, phase * 1.72 + fT * 4.3));
+        float flick = vnoise(vec2(6.7 * across - wave * .7, phase * 4.7 + fT * 8.8 + wave));
+        float grain = vnoise(vec2(14.0 * across + swell, phase * 8.8 + fT * 12.2));
+        // Sub-pixel crests merge into the haze instead of twinkling at the horizon.
+        float facets = mix(.5, grain, nearWater);
+        float crest = .36 * wave + .44 * flick + .20 * facets;
+        crest = mix(.48, crest, 1.0 - smoothstep(11.0, 24.0, along));
+        float foam = smoothstep(.58, .82, crest) * smoothstep(.32, .76, swell) * u_foam;
+        float sparkle = smoothstep(.46, .78, crest) * (.89 + .18 * facets);
+        float current = .38 * swell + .42 * wave + .20 * flick;
+        float intensity = clamp(.22 + .86 * current + .24 * foam, .0, 1.0) * (.50 + .50 * channel) * bed;
+
+        // Keep the printed dot lattice steady. The changing radii and short
+        // horizontal strokes carry motion without crawling across the pixels.
         float waterCell = max(u_sceneH / max(u_waterDot, 1.0), 2.0);
-        vec2 cell = floor(P / waterCell);
-        vec2 cp   = (P - (cell + 0.5) * waterCell) / waterCell;
-        float jit = (hash(cell) - 0.5) * 0.16;
-        float radius = clamp(I + jit, 0.0, 1.0) * 0.50;
-        float dotc = smoothstep(radius, radius - 0.16, length(cp));
-        vec3 dotCol = mix(vec3(0.58, 0.76, 0.95), vec3(1.0, 0.99, 0.94), smoothstep(0.5, 1.0, I));
-        // Broken reflections follow the channel. Nearer ripples open up and
-        // warm streaks carry through the printed dot field toward the reader.
-        float ripple = vnoise(vec2(across * 6.1, along * 3.6 + fT * 4.2));
-        ripple = mix(ripple, 0.5, smoothstep(13.0, 35.0, along));
-        float beam = (uv.x - sunX) * asp2 + (ripple - 0.5) * 0.105;
-        float glint = exp(-sq(beam / (0.035 + 0.16 * max(0.0, uv.y - u_viewHorizon))));
-        glint *= bed * smoothstep(0.25, 0.86, ripple);
-        vec3 reflection = mix(vec3(1.0,0.735,0.54), vec3(0.60,0.75,1.0), nightAmt);
-        dotCol = mix(vec3(0.32,0.48,0.84), dotCol, 0.46);
-        dotCol = mix(dotCol, reflection, glint);
-        col = mix(col, dotCol, dotc * (0.54 + 0.42 * I));
-        col += reflection * glint * 0.76;
+        vec2 grid = uv * vec2(u_res.x, u_sceneH) / waterCell;
+        vec2 cp = fract(grid) - .5;
+        cp.y *= 1.04 + .42 * sparkle;
+        float radius = clamp(intensity * .50 + (hash(floor(grid)) - .5) * .075, .0, .47);
+        float feather = min(.26, .86 / waterCell);
+        float dotc = 1.0 - smoothstep(radius - feather, radius + .16 * feather, length(cp));
+
+        // Separate the broad sky reflection from the sharp specular streaks.
+        // Ripples break up the light, with a narrower, cooler path at night.
+        float beam = (uv.x - sunX) * asp2 + (swell - .5) * .042 + (wave - .5) * .085 + wake * .032;
+        float width = (.025 + .18 * max(0.0, uv.y - u_viewHorizon)) * (1.0 - .14 * nightAmt);
+        float light = exp(-sq(beam / width));
+        float streak = exp(-sq((beam + .085 * (flick - .5)) / (width * .74)));
+        float glint = (.30 * light + .76 * streak) * sparkle;
+        vec3 reflection = mix(vec3(1.0, .71, .46), vec3(.56, .72, 1.0), nightAmt);
+        vec3 basin = mix(vec3(.055, .09, .21), vec3(.17, .23, .43), current);
+        basin += mix(vec3(.19, .12, .15), vec3(.08, .12, .23), nightAmt) * (1.0 - nearWater);
+        basin += reflection * (light * (.09 + .16 * current) + glint * .62);
+        vec3 ink = mix(vec3(.28, .44, .76), vec3(.76, .85, 1.0), intensity);
+        ink = mix(ink, mix(reflection, vec3(1.0), .45), light);
+        vec3 water = mix(basin, ink, dotc * (.45 + .48 * intensity));
+        water += reflection * (.29 * glint + .09 * foam * channel + .29 * max(wake, 0.0));
+        col = mix(col, water, bed);
       }
 
       // As the river meets the skyline, converge on the same lavender
@@ -1704,6 +1733,7 @@
       grain:   gl.getUniformLocation(p, "u_grain"),
       flowSpd: gl.getUniformLocation(p, "u_flowSpd"),
       foam:    gl.getUniformLocation(p, "u_foam"),
+      waterTap: gl.getUniformLocation(p, "u_waterTap"),
       sun:     gl.getUniformLocation(p, "u_sun"),
       canyonDepth: gl.getUniformLocation(p, "u_canyonDepth"),
       canyonShadow: gl.getUniformLocation(p, "u_canyonShadow"),
@@ -1866,6 +1896,7 @@
     gl.uniform1f(U.grain,   KNOBS.grain);
     gl.uniform1f(U.flowSpd, KNOBS.flowSpd);
     gl.uniform1f(U.foam,    KNOBS.foam);
+    gl.uniform3f(U.waterTap, 0.0, 0.0, -2.0);
     gl.uniform1f(U.canyonDepth, 0.39);                  // default canyon wall depth
     gl.uniform1f(U.canyonShadow, lowSpecMode ? 0.0 : 1.0);
     gl.uniform1f(U.canyonMaxSteps, lowSpecMode ? 80.0 : 112.0);
@@ -2450,7 +2481,7 @@
         if (from === null || to === null) continue;
         const value = gl.getUniform(previousProg, from);
         if (name === "res" || name === "par") gl.uniform2f(to, value[0], value[1]);
-        else if (name === "pageBg") gl.uniform3f(to, value[0], value[1], value[2]);
+        else if (name === "pageBg" || name === "waterTap") gl.uniform3f(to, value[0], value[1], value[2]);
         else if (name === "terrain" || name === "txt" || name === "noise" || name === "cloudTex" || name === "aurTex") gl.uniform1i(to, value);
         else gl.uniform1f(to, value);
       }
@@ -3124,6 +3155,17 @@
     let looping = false, heroCanRenderLive = false;
     // The user may have paused while the shaders were compiling.
     let paused = motionButton?.hasAttribute("data-paused");
+    // Click fires after a tap, but not after a touch-scroll gesture. Keep
+    // the pause control and all selectable text independent of the water.
+    if (cardMode) hero.addEventListener("click", event => {
+      if (paused || motionReduced || heroFrozen || contextLost || !sceneStarted) return;
+      if (event.target.closest("button, .hero-caption, .hero-meta")) return;
+      const rect = hero.getBoundingClientRect();
+      const x = (event.clientX - rect.left) / rect.width;
+      const y = (event.clientY - rect.top) / rect.height;
+      if (y < .59 || y > 1 || x < 0 || x > 1) return;
+      gl.uniform3f(U.waterTap, x, y, cam.clock);
+    });
     let loopRaf = 0;   // 挂起的 rAF id: pagehide 撤销, 防 bfcache 恢复后旧回调与 pageshow 新链双跑
 
     // Crossfade back to the responsive, theme-aware first frame. Do not
