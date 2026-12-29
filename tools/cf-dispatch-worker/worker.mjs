@@ -28,7 +28,7 @@ export default {
     }
     if (!env.GH_TOKEN) throw new Error('GH_TOKEN is missing');
 
-    const endpoint = 'https://api.github.com/repos/Axtrivc/Axtrivc.github.io/actions/workflows/';
+    const endpoint = 'https://api.github.com/repos/Axtrivc/Blog/actions/workflows/';
     const response = await fetch(endpoint + workflow + '/dispatches', {
       method: 'POST',
       headers: {

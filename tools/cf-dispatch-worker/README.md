@@ -15,7 +15,7 @@ Worker 用 Cron 的计划触发时间（`scheduledTime`）推算北京刊期，�
 需要 Node.js 22.19 或更高。wrangler 版本钉在 `package.json`（4.175.0），用 `npm ci` 安装，不要用全局的 wrangler。
 
 1. **建 GitHub 令牌**：GitHub → Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token。
-   - Repository access：Only select repositories → `Axtrivc/Axtrivc.github.io`
+   - Repository access：Only select repositories → `Axtrivc/Blog`
    - Permissions → Repository permissions → **Actions: Read and write**（其余保持 No access）
    - 有效期按需选，到期前回到第 5 步重写 secret 即可。
 2. **确认工作流在 main 上**：`football-daily.yml` 与 `github-daily.yml` 都已推送到 `main`，且都带 `workflow_dispatch` 输入（`edition`、`date`）。
