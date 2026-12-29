@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-29T12:15:58+08:00",
+ "updated": "2026-12-29T16:49:03+08:00",
  "slug": "arsenal",
  "id": "359",
  "name": "阿森纳",
@@ -1348,6 +1348,16 @@
  ],
  "news": [
   {
+   "title": "Arsenal's Mikel Arteta: Premier League 'more difficult now for creative players'",
+   "title_en": "Arsenal's Mikel Arteta: Premier League 'more difficult now for creative players'",
+   "summary": "Arsenal boss Mikel Arteta has said the Premier League is more unforgiving for attacking players than in the past.",
+   "link": "https://www.espn.com/soccer/story/_/id/50899944/arsenal-mikel-arteta-premier-league-latest",
+   "image": "https://a.espncdn.com/photo/2026/0906/r1712330_1296x729_16-9.jpg",
+   "published": "2026-12-29T07:00:43Z",
+   "source": "ESPN",
+   "english": true
+  },
+  {
    "title": "阿森纳能否在一月份回归签下小维尼修斯？",
    "title_en": "Could Arsenal return to sign Vinícius Júnior in January?",
    "summary": "詹姆斯·奥利评估了阿森纳在一月转会窗口中的希望。",
@@ -1384,16 +1394,6 @@
    "link": "https://www.espn.com/video/clip/_/id/50899647/arteta-left-frustrated-arsenal-draw-crystal-palace",
    "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1228/dm_261228_COM_SOC_PRESSER_Arteta_left_frustrated_after_Arsenals_draw_with_Palace_2026_12_28/dm_261228_COM_SOC_PRESSER_Arteta_left_frustrated_after_Arsenals_draw_with_Palace_2026_12_28.jpg",
    "published": "2026-12-28T11:59:13Z",
-   "source": "ESPN",
-   "english": false
-  },
-  {
-   "title": "米克尔·梅里诺：阿森纳需要尽快摆脱水晶宫的失望",
-   "title_en": "Mikel Merino: Arsenal need to move on from Crystal Palace disappointment quickly",
-   "summary": "米克尔·梅里诺警告阿森纳不要沉迷于他们令人失望的1-1战平水晶宫的事情，因为英超领头羊的节日比赛即将到来。",
-   "link": "https://www.espn.com/soccer/story/_/id/50899599/mikel-merino-arsenal-crystal-palace",
-   "image": "https://a.espncdn.com/photo/2026/1228/r1764908_1296x729_16-9.jpg",
-   "published": "2026-12-28T11:25:32Z",
    "source": "ESPN",
    "english": false
   }
