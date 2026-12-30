@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-31T01:43:55+08:00",
+ "updated": "2026-12-31T04:26:35+08:00",
  "slug": "manutd",
  "id": "360",
  "name": "曼联",
@@ -24,14 +24,13 @@
   "of": 20
  },
  "form": "LWLLW",
- "live": null,
- "next": {
+ "live": {
   "id": "401879188",
   "date": "2026-12-30T19:30Z",
   "comp": "eng.1",
   "comp_zh": "英超",
   "round": "",
-  "state": "pre",
+  "state": "in",
   "home": true,
   "opp": {
    "id": "366",
@@ -40,26 +39,29 @@
    "abbr": "SUN"
   },
   "venue": "Old Trafford",
-  "link": "https://www.espn.com/soccer/match/_/gameId/401879188/sunderland-manchester-united"
+  "link": "https://www.espn.com/soccer/match/_/gameId/401879188",
+  "gf": 1,
+  "ga": 0,
+  "clock": "45'+3'"
+ },
+ "next": {
+  "id": "401878728",
+  "date": "2027-01-02T12:30Z",
+  "comp": "eng.1",
+  "comp_zh": "英超",
+  "round": "",
+  "state": "pre",
+  "home": false,
+  "opp": {
+   "id": "331",
+   "name": "布莱顿",
+   "name_en": "Brighton",
+   "abbr": "BHA"
+  },
+  "venue": "American Express Stadium",
+  "link": "https://www.espn.com/soccer/match/_/gameId/401878728/manchester-united-brighton-hove-albion"
  },
  "upcoming": [
-  {
-   "id": "401879188",
-   "date": "2026-12-30T19:30Z",
-   "comp": "eng.1",
-   "comp_zh": "英超",
-   "round": "",
-   "state": "pre",
-   "home": true,
-   "opp": {
-    "id": "366",
-    "name": "桑德兰",
-    "name_en": "Sunderland",
-    "abbr": "SUN"
-   },
-   "venue": "Old Trafford",
-   "link": "https://www.espn.com/soccer/match/_/gameId/401879188/sunderland-manchester-united"
-  },
   {
    "id": "401878728",
    "date": "2027-01-02T12:30Z",
@@ -127,26 +129,26 @@
    },
    "venue": "Villa Park",
    "link": "https://www.espn.com/soccer/match/_/gameId/401878725/manchester-united-aston-villa"
-  }
- ],
- "calendar": [
+  },
   {
-   "id": "401879188",
-   "date": "2026-12-30T19:30Z",
+   "id": "401878718",
+   "date": "2027-01-24T16:30Z",
    "comp": "eng.1",
    "comp_zh": "英超",
    "round": "",
    "state": "pre",
    "home": true,
    "opp": {
-    "id": "366",
-    "name": "桑德兰",
-    "name_en": "Sunderland",
-    "abbr": "SUN"
+    "id": "364",
+    "name": "利物浦",
+    "name_en": "Liverpool",
+    "abbr": "LIV"
    },
    "venue": "Old Trafford",
-   "link": "https://www.espn.com/soccer/match/_/gameId/401879188/sunderland-manchester-united"
-  },
+   "link": "https://www.espn.com/soccer/match/_/gameId/401878718/liverpool-manchester-united"
+  }
+ ],
+ "calendar": [
   {
    "id": "401878728",
    "date": "2027-01-02T12:30Z",
@@ -469,6 +471,23 @@
    },
    "venue": "Old Trafford",
    "link": "https://www.espn.com/soccer/match/_/gameId/401879074/leeds-united-manchester-united"
+  },
+  {
+   "id": "401879065",
+   "date": "2027-05-23T14:00Z",
+   "comp": "eng.1",
+   "comp_zh": "英超",
+   "round": "",
+   "state": "pre",
+   "home": false,
+   "opp": {
+    "id": "367",
+    "name": "热刺",
+    "name_en": "Spurs",
+    "abbr": "TOT"
+   },
+   "venue": "Tottenham Hotspur Stadium",
+   "link": "https://www.espn.com/soccer/match/_/gameId/401879065/manchester-united-tottenham-hotspur"
   }
  ],
  "recent": [
@@ -1374,6 +1393,26 @@
  ],
  "news": [
   {
+   "title": "曼联 vs 桑德兰直播：英超联赛比分、更新和评论",
+   "title_en": "Man United vs. Sunderland LIVE: Premier League score, updates and commentary",
+   "summary": "曼联主场迎战桑德兰，有机会取得背靠背胜利。关注 ESPN 的直播。",
+   "link": "https://www.espn.com/soccer/story/_/id/50920637/man-united-sunderland-live-premier-league-updates",
+   "image": "https://a.espncdn.com/photo/2026/1227/r1764711_1296x729_16-9.jpg",
+   "published": "2026-12-30T20:19:31Z",
+   "source": "ESPN",
+   "english": false
+  },
+  {
+   "title": "英超实时更新：曼联、阿森纳双双领先",
+   "title_en": "Premier League live updates: Manchester United, Arsenal both lead",
+   "summary": "2026 年英超联赛最后一天，曼联主场迎战桑德兰，阿森纳客场挑战富勒姆，利物浦客场挑战阿斯顿维拉。",
+   "link": "https://www.espn.com/soccer/story/_/id/50902353/premier-league-live-updates-manchester-united-arsenal",
+   "image": "https://a.espncdn.com/photo/2026/1230/r1765759_1296x729_16-9.jpg",
+   "published": "2026-12-30T20:18:03Z",
+   "source": "ESPN",
+   "english": false
+  },
+  {
    "title": "转会传闻、新闻：巴黎圣日耳曼加大对曼联边锋阿马德·迪亚洛的兴趣",
    "title_en": "Transfer rumors, news: PSG step up interest in Man United winger Amad Diallo",
    "summary": "曼联边锋阿马德·迪亚洛将被允许在一月份离开，并可能转会到巴黎圣日耳曼。 Transfer Talk 有最新的。",
@@ -1400,26 +1439,6 @@
    "link": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona",
    "image": "https://a.espncdn.com/photo/2026/1130/r1753492_1296x729_16-9.jpg",
    "published": "2026-12-30T10:57:55Z",
-   "source": "ESPN",
-   "english": false
-  },
-  {
-   "title": "韦恩·鲁尼：马库斯·拉什福德不想留在曼联，签下伊万·托尼",
-   "title_en": "Wayne Rooney: Marcus Rashford doesn't want to be at Man United, sign Ivan Toney",
-   "summary": "韦恩·鲁尼表示，他不相信马库斯·拉什福德“想”留在曼联，并认为伊万·托尼是一月份的理想签约人选。",
-   "link": "https://www.espn.com/soccer/story/_/id/50918216/wayne-rooney-marcus-rashford-man-united",
-   "image": "https://a.espncdn.com/photo/2026/1230/r1765541_1296x729_16-9.jpg",
-   "published": "2026-12-30T08:01:12Z",
-   "source": "ESPN",
-   "english": false
-  },
-  {
-   "title": "更新后的曼联保级追踪：他们有多接近？",
-   "title_en": "Updated Man United relegation tracker: How close are they?",
-   "summary": "曼联在圣诞节期间在英超联赛中垫底，这对于过去的球队来说是厄运的预兆。我们每周都在追踪他们的成绩，他们试图摆脱倒数三名的困境。",
-   "link": "https://www.espn.com/soccer/story/_/id/50858414/man-united-relegation-tracker-premier-league",
-   "image": "https://a.espncdn.com/photo/2026/1229/r1765304_1296x729_16-9.jpg",
-   "published": "2026-12-29T23:17:23Z",
    "source": "ESPN",
    "english": false
   }

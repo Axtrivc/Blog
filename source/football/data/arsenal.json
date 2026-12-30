@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-31T01:43:55+08:00",
+ "updated": "2026-12-31T04:26:35+08:00",
  "slug": "arsenal",
  "id": "359",
  "name": "阿森纳",
@@ -24,14 +24,13 @@
   "of": 20
  },
  "form": "DLWWD",
- "live": null,
- "next": {
+ "live": {
   "id": "401879191",
   "date": "2026-12-30T19:30Z",
   "comp": "eng.1",
   "comp_zh": "英超",
   "round": "",
-  "state": "pre",
+  "state": "in",
   "home": false,
   "opp": {
    "id": "370",
@@ -40,26 +39,29 @@
    "abbr": "FUL"
   },
   "venue": "Craven Cottage",
-  "link": "https://www.espn.com/soccer/match/_/gameId/401879191/arsenal-fulham"
+  "link": "https://www.espn.com/soccer/match/_/gameId/401879191",
+  "gf": 2,
+  "ga": 1,
+  "clock": "45'+2'"
+ },
+ "next": {
+  "id": "401879185",
+  "date": "2027-01-02T15:00Z",
+  "comp": "eng.1",
+  "comp_zh": "英超",
+  "round": "",
+  "state": "pre",
+  "home": true,
+  "opp": {
+   "id": "373",
+   "name": "伊普斯维奇",
+   "name_en": "Ipswich",
+   "abbr": "IPS"
+  },
+  "venue": "Emirates Stadium",
+  "link": "https://www.espn.com/soccer/match/_/gameId/401879185/ipswich-town-arsenal"
  },
  "upcoming": [
-  {
-   "id": "401879191",
-   "date": "2026-12-30T19:30Z",
-   "comp": "eng.1",
-   "comp_zh": "英超",
-   "round": "",
-   "state": "pre",
-   "home": false,
-   "opp": {
-    "id": "370",
-    "name": "富勒姆",
-    "name_en": "Fulham",
-    "abbr": "FUL"
-   },
-   "venue": "Craven Cottage",
-   "link": "https://www.espn.com/soccer/match/_/gameId/401879191/arsenal-fulham"
-  },
   {
    "id": "401879185",
    "date": "2027-01-02T15:00Z",
@@ -127,26 +129,26 @@
    },
    "venue": "The MKM Stadium",
    "link": "https://www.espn.com/soccer/match/_/gameId/401878723/arsenal-hull-city"
-  }
- ],
- "calendar": [
+  },
   {
-   "id": "401879191",
-   "date": "2026-12-30T19:30Z",
-   "comp": "eng.1",
-   "comp_zh": "英超",
-   "round": "",
+   "id": "401915275",
+   "date": "2027-01-20T20:00Z",
+   "comp": "uefa.champions",
+   "comp_zh": "欧冠",
+   "round": "联赛阶段",
    "state": "pre",
    "home": false,
    "opp": {
-    "id": "370",
-    "name": "富勒姆",
-    "name_en": "Fulham",
-    "abbr": "FUL"
+    "id": "244",
+    "name": "皇家贝蒂斯",
+    "name_en": "Betis",
+    "abbr": "BET"
    },
-   "venue": "Craven Cottage",
-   "link": "https://www.espn.com/soccer/match/_/gameId/401879191/arsenal-fulham"
-  },
+   "venue": "Estadio La Cartuja",
+   "link": "https://www.espn.com/soccer/match/_/gameId/401915275/arsenal-real-betis"
+  }
+ ],
+ "calendar": [
   {
    "id": "401879185",
    "date": "2027-01-02T15:00Z",
@@ -469,6 +471,23 @@
    },
    "venue": "Emirates Stadium",
    "link": "https://www.espn.com/soccer/match/_/gameId/401878676/tottenham-hotspur-arsenal"
+  },
+  {
+   "id": "401879081",
+   "date": "2027-05-08T14:00Z",
+   "comp": "eng.1",
+   "comp_zh": "英超",
+   "round": "",
+   "state": "pre",
+   "home": false,
+   "opp": {
+    "id": "357",
+    "name": "利兹联",
+    "name_en": "Leeds",
+    "abbr": "LEE"
+   },
+   "venue": "Elland Road",
+   "link": "https://www.espn.com/soccer/match/_/gameId/401879081/arsenal-leeds-united"
   }
  ],
  "recent": [
@@ -1348,6 +1367,16 @@
  ],
  "news": [
   {
+   "title": "英超联赛实时更新：曼联领先桑德兰，富勒姆主场迎战阿森纳",
+   "title_en": "Premier League live updates: Man United lead Sunderland, Fulham host Arsenal",
+   "summary": "2026 年英超联赛最后一天，曼联主场迎战桑德兰，阿森纳客场挑战富勒姆，利物浦客场挑战阿斯顿维拉。",
+   "link": "https://www.espn.com/soccer/story/_/id/50902353/premier-league-live-updates-manchester-united-arsenal",
+   "image": "https://a.espncdn.com/photo/2026/1230/r1765759_1296x729_16-9.jpg",
+   "published": "2026-12-30T19:50:06Z",
+   "source": "ESPN",
+   "english": false
+  },
+  {
    "title": "一月转会窗口预览：欧洲大俱乐部需要什么？",
    "title_en": "January transfer window preview: What do Europe's big clubs need?",
    "summary": "欧洲冬季转会窗口将于一月开启，那么顶级俱乐部有什么计划呢？谁进来？谁会去？",
@@ -1384,16 +1413,6 @@
    "link": "https://www.espn.com/soccer/story/_/id/50908676/declan-rice-real-madrid-marko-arnautovic",
    "image": "https://a.espncdn.com/photo/2025/0416/r1479742_1296x729_16-9.jpg",
    "published": "2026-12-29T20:08:06Z",
-   "source": "ESPN",
-   "english": false
-  },
-  {
-   "title": "阿森纳的米克尔·阿尔特塔：英超联赛“对于有创造力的球员来说现在更加困难”",
-   "title_en": "Arsenal's Mikel Arteta: Premier League 'more difficult now for creative players'",
-   "summary": "阿森纳主教练米克尔·阿尔特塔表示，英超联赛对进攻球员比过去更加不宽容。",
-   "link": "https://www.espn.com/soccer/story/_/id/50899944/arsenal-mikel-arteta-premier-league-latest",
-   "image": "https://a.espncdn.com/photo/2026/0906/r1712330_1296x729_16-9.jpg",
-   "published": "2026-12-29T07:00:43Z",
    "source": "ESPN",
    "english": false
   }
