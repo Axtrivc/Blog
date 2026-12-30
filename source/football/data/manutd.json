@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-30T10:59:28+08:00",
+ "updated": "2026-12-30T20:14:54+08:00",
  "slug": "manutd",
  "id": "360",
  "name": "曼联",
@@ -1374,52 +1374,52 @@
  ],
  "news": [
   {
+   "title": "转会传闻、新闻：巴黎圣日耳曼加大对曼联边锋阿马德·迪亚洛的兴趣",
+   "title_en": "Transfer rumors, news: PSG step up interest in Man United winger Amad Diallo",
+   "summary": "曼联边锋阿马德·迪亚洛将被允许在一月份离开，并可能转会到巴黎圣日耳曼。 Transfer Talk 有最新的。",
+   "link": "https://www.espn.com/soccer/story/_/id/50918388/transfer-rumors-news-psg-manchester-united-amad-diallo",
+   "image": "https://a.espncdn.com/photo/2026/1108/r1743054_1296x729_16-9.jpg",
+   "published": "2026-12-30T11:50:01Z",
+   "source": "ESPN",
+   "english": false
+  },
+  {
+   "title": "道吉·弗里德曼因与曼联工作有关而离开沙特阿拉伯",
+   "title_en": "Dougie Freedman leaves role in Saudi Arabia amid links to Man United job",
+   "summary": "曾与接任曼联足球总监空缺职位有关的道吉·弗里德曼(Dougie Freedman)已辞去沙特阿拉伯一家俱乐部的职务。",
+   "link": "https://www.espn.com/soccer/story/_/id/50919207/dougie-freedman-saudi-arabia-manchester-united-director-football",
+   "image": "https://a.espncdn.com/photo/2026/1230/r1765582_1296x729_16-9.jpg",
+   "published": "2026-12-30T11:29:07Z",
+   "source": "ESPN",
+   "english": false
+  },
+  {
+   "title": "一月转会窗口预览：欧洲大俱乐部需要什么？",
+   "title_en": "January transfer window preview: What do Europe's big clubs need?",
+   "summary": "欧洲冬季转会窗口将于一月开启，那么顶级俱乐部有什么计划呢？谁进来？谁会去？",
+   "link": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona",
+   "image": "https://a.espncdn.com/photo/2026/1130/r1753492_1296x729_16-9.jpg",
+   "published": "2026-12-30T10:57:55Z",
+   "source": "ESPN",
+   "english": false
+  },
+  {
+   "title": "韦恩·鲁尼：马库斯·拉什福德不想留在曼联，签下伊万·托尼",
+   "title_en": "Wayne Rooney: Marcus Rashford doesn't want to be at Man United, sign Ivan Toney",
+   "summary": "韦恩·鲁尼表示，他不相信马库斯·拉什福德“想”留在曼联，并认为伊万·托尼是一月份的理想签约人选。",
+   "link": "https://www.espn.com/soccer/story/_/id/50918216/wayne-rooney-marcus-rashford-man-united",
+   "image": "https://a.espncdn.com/photo/2026/1230/r1765541_1296x729_16-9.jpg",
+   "published": "2026-12-30T08:01:12Z",
+   "source": "ESPN",
+   "english": false
+  },
+  {
    "title": "更新后的曼联保级追踪：他们有多接近？",
    "title_en": "Updated Man United relegation tracker: How close are they?",
    "summary": "曼联在圣诞节期间在英超联赛中垫底，这对于过去的球队来说是厄运的预兆。我们每周都在追踪他们的成绩，他们试图摆脱倒数三名的困境。",
    "link": "https://www.espn.com/soccer/story/_/id/50858414/man-united-relegation-tracker-premier-league",
    "image": "https://a.espncdn.com/photo/2026/1229/r1765304_1296x729_16-9.jpg",
    "published": "2026-12-29T23:17:23Z",
-   "source": "ESPN",
-   "english": false
-  },
-  {
-   "title": "毛里西奥·波切蒂诺誓言在保级斗争中对曼联球员提出“要求”",
-   "title_en": "Mauricio Pochettino vows to be 'demanding' with Man United players amid relegation fight",
-   "summary": "毛里西奥·波切蒂诺表示，他将继续对球员采取“强硬”态度，希望带领曼联脱离降级区。",
-   "link": "https://www.espn.com/soccer/story/_/id/50909060/mauricio-pochettino-manchester-united-training",
-   "image": "https://a.espncdn.com/photo/2026/1228/r1764900_1296x729_16-9.jpg",
-   "published": "2026-12-29T20:05:34Z",
-   "source": "ESPN",
-   "english": false
-  },
-  {
-   "title": "保罗·博格巴要求曼联传奇人物停止批评球员",
-   "title_en": "Paul Pogba asks Man United legends to stop criticising players",
-   "summary": "保罗·博格巴表示，曼联传奇人物的高调批评正在伤害现任球员。",
-   "link": "https://www.espn.com/soccer/story/_/id/50908816/paul-pogba-man-united-legends-patrice-evra",
-   "image": "https://a.espncdn.com/photo/2026/1229/r1765216_1296x729_16-9.jpg",
-   "published": "2026-12-29T11:53:08Z",
-   "source": "ESPN",
-   "english": false
-  },
-  {
-   "title": "曼联一月转会窗口：预算、需求和潜在退出",
-   "title_en": "Man United's January transfer window: Budget, needs and potential exits",
-   "summary": "曼联需要在一月份的转会窗口和有限的资金下解决很多问题。波切蒂诺公司的目标是哪些签约，以及哪些球员将离开？",
-   "link": "https://www.espn.com/soccer/story/_/id/50901619/man-united-january-transfers-signings-exits",
-   "image": "https://a.espncdn.com/photo/2026/1228/r1765051_2_1296x729_16-9.jpg",
-   "published": "2026-12-29T14:28:09Z",
-   "source": "ESPN",
-   "english": false
-  },
-  {
-   "title": "奥利：不排除拉什福德一月份离开曼联的可能性",
-   "title_en": "Olley: Don't rule out Rashford leaving Man United in January",
-   "summary": "詹姆斯·奥利在一月份转会窗口开启之前就马库斯·拉什福德在曼联的未来进行了辩论。",
-   "link": "https://www.espn.com/video/clip/_/id/50904294/rule-rashford-leaving-man-united-january",
-   "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1228/dm_261228_COM_SOC_Analysis_Olley_Dont_rule_out_Rashford_leaving_Man_United_in_January_20261228_GLOBAL/dm_261228_COM_SOC_Analysis_Olley_Dont_rule_out_Rashford_leaving_Man_United_in_January_20261228_GLOBAL.jpg",
-   "published": "2026-12-28T23:08:12Z",
    "source": "ESPN",
    "english": false
   }

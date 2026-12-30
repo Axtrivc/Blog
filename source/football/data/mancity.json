@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-30T10:59:28+08:00",
+ "updated": "2026-12-30T20:14:54+08:00",
  "slug": "mancity",
  "id": "382",
  "name": "曼城",
@@ -903,7 +903,7 @@
    "short": "G. Rulli",
    "jersey": "28",
    "pos": "G",
-   "apps": 0,
+   "apps": 1,
    "goals": 0,
    "assists": 0,
    "yellow": 0,
@@ -955,7 +955,7 @@
    "short": "M. Guéhi",
    "jersey": "6",
    "pos": "D",
-   "apps": 16,
+   "apps": 17,
    "goals": 1,
    "assists": 1,
    "yellow": 2,
@@ -968,7 +968,7 @@
    "short": "R. Dias",
    "jersey": "3",
    "pos": "D",
-   "apps": 15,
+   "apps": 16,
    "goals": 0,
    "assists": 0,
    "yellow": 2,
@@ -981,7 +981,7 @@
    "short": "N. O'Reilly",
    "jersey": "33",
    "pos": "D",
-   "apps": 14,
+   "apps": 15,
    "goals": 0,
    "assists": 0,
    "yellow": 1,
@@ -994,7 +994,7 @@
    "short": "A. Khusanov",
    "jersey": "45",
    "pos": "D",
-   "apps": 13,
+   "apps": 14,
    "goals": 0,
    "assists": 0,
    "yellow": 1,
@@ -1059,7 +1059,7 @@
    "short": "E. Anderson",
    "jersey": "5",
    "pos": "M",
-   "apps": 17,
+   "apps": 18,
    "goals": 1,
    "assists": 2,
    "yellow": 3,
@@ -1072,10 +1072,10 @@
    "short": "E. Fernández",
    "jersey": "17",
    "pos": "M",
-   "apps": 15,
+   "apps": 16,
    "goals": 3,
    "assists": 1,
-   "yellow": 2,
+   "yellow": 3,
    "red": 0,
    "injured": false
   },
@@ -1085,7 +1085,7 @@
    "short": "R. Cherki",
    "jersey": "10",
    "pos": "M",
-   "apps": 14,
+   "apps": 15,
    "goals": 5,
    "assists": 2,
    "yellow": 3,
@@ -1098,10 +1098,23 @@
    "short": "A. Bouaddi",
    "jersey": "32",
    "pos": "M",
-   "apps": 12,
+   "apps": 13,
    "goals": 0,
    "assists": 1,
    "yellow": 1,
+   "red": 0,
+   "injured": false
+  },
+  {
+   "id": "303785",
+   "name": "Matheus Nunes",
+   "short": "M. Nunes",
+   "jersey": "27",
+   "pos": "M",
+   "apps": 12,
+   "goals": 0,
+   "assists": 0,
+   "yellow": 0,
    "red": 0,
    "injured": false
   },
@@ -1116,19 +1129,6 @@
    "assists": 2,
    "yellow": 1,
    "red": 1,
-   "injured": false
-  },
-  {
-   "id": "303785",
-   "name": "Matheus Nunes",
-   "short": "M. Nunes",
-   "jersey": "27",
-   "pos": "M",
-   "apps": 11,
-   "goals": 0,
-   "assists": 0,
-   "yellow": 0,
-   "red": 0,
    "injured": false
   },
   {
@@ -1176,7 +1176,7 @@
    "short": "E. Haaland",
    "jersey": "9",
    "pos": "F",
-   "apps": 17,
+   "apps": 18,
    "goals": 16,
    "assists": 1,
    "yellow": 0,
@@ -1189,7 +1189,7 @@
    "short": "I. Ndiaye",
    "jersey": "7",
    "pos": "F",
-   "apps": 15,
+   "apps": 16,
    "goals": 1,
    "assists": 3,
    "yellow": 1,
@@ -1202,10 +1202,10 @@
    "short": "J. Doku",
    "jersey": "11",
    "pos": "F",
-   "apps": 13,
+   "apps": 14,
    "goals": 2,
    "assists": 3,
-   "yellow": 0,
+   "yellow": 1,
    "red": 0,
    "injured": false
   },
@@ -1215,7 +1215,7 @@
    "short": "A. Semenyo",
    "jersey": "42",
    "pos": "F",
-   "apps": 12,
+   "apps": 13,
    "goals": 2,
    "assists": 3,
    "yellow": 0,
@@ -1254,34 +1254,44 @@
    "name": "Erling Haaland",
    "goals": 16,
    "assists": 1,
-   "apps": 17
+   "apps": 18
   },
   {
    "name": "Rayan Cherki",
    "goals": 5,
    "assists": 2,
-   "apps": 14
+   "apps": 15
   },
   {
    "name": "Enzo Fernández",
    "goals": 3,
    "assists": 1,
-   "apps": 15
+   "apps": 16
   },
   {
    "name": "Antoine Semenyo",
    "goals": 2,
    "assists": 3,
-   "apps": 12
+   "apps": 13
   },
   {
    "name": "Jérémy Doku",
    "goals": 2,
    "assists": 3,
-   "apps": 13
+   "apps": 14
   }
  ],
  "news": [
+  {
+   "title": "一月转会窗口预览：欧洲大俱乐部需要什么？",
+   "title_en": "January transfer window preview: What do Europe's big clubs need?",
+   "summary": "欧洲冬季转会窗口将于一月开启，那么顶级俱乐部有什么计划呢？谁进来？谁会去？",
+   "link": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona",
+   "image": "https://a.espncdn.com/photo/2026/1130/r1753492_1296x729_16-9.jpg",
+   "published": "2026-12-30T10:57:55Z",
+   "source": "ESPN",
+   "english": false
+  },
   {
    "title": "曼城的财务不确定性给恩佐·马雷斯卡带来了交付的压力",
    "title_en": "Man City's financial uncertainty puts pressure on Enzo Maresca to deliver",
@@ -1319,16 +1329,6 @@
    "link": "https://www.espn.com/soccer/story/_/id/50908013/transfer-rumors-news-man-united-mateta-crystal-palace",
    "image": "https://a.espncdn.com/photo/2026/1229/r1765378_1296x729_16-9.jpg",
    "published": "2026-12-29T22:06:06Z",
-   "source": "ESPN",
-   "english": false
-  },
-  {
-   "title": "曼城财务违规时间表：俱乐部何时被指控、指控、有罪？",
-   "title_en": "Man City financial breaches timeline: When were club accused, charged, guilty?",
-   "summary": "ESPN 详细分析了整个时间线，以及曼城是如何被判有罪的。",
-   "link": "https://www.espn.com/soccer/story/_/id/50713707/man-city-premier-league-line",
-   "image": "https://a.espncdn.com/photo/2026/0930/r1723813_1296x729_16-9.jpg",
-   "published": "2026-12-29T07:22:09Z",
    "source": "ESPN",
    "english": false
   }
