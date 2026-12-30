@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-30T02:17:51+08:00",
+ "updated": "2026-12-30T10:48:36+08:00",
  "slug": "mancity",
  "id": "382",
  "name": "曼城",
@@ -13,53 +13,36 @@
  },
  "summary": {
   "rank": 2,
-  "points": 34,
-  "played": 17,
+  "points": 35,
+  "played": 18,
   "won": 10,
-  "drawn": 4,
+  "drawn": 5,
   "lost": 3,
   "gf": 34,
   "ga": 22,
   "gd": 12,
   "of": 20
  },
- "form": "LDWWW",
+ "form": "DWWWD",
  "live": null,
  "next": {
-  "id": "401879192",
-  "date": "2026-12-29T20:15Z",
+  "id": "401879180",
+  "date": "2027-01-03T16:30Z",
   "comp": "eng.1",
   "comp_zh": "英超",
   "round": "",
   "state": "pre",
-  "home": false,
+  "home": true,
   "opp": {
-   "id": "368",
-   "name": "埃弗顿",
-   "name_en": "Everton",
-   "abbr": "EVE"
+   "id": "367",
+   "name": "热刺",
+   "name_en": "Spurs",
+   "abbr": "TOT"
   },
-  "venue": "Hill Dickinson Stadium",
-  "link": "https://www.espn.com/soccer/match/_/gameId/401879192/manchester-city-everton"
+  "venue": "Etihad Stadium",
+  "link": "https://www.espn.com/soccer/match/_/gameId/401879180/tottenham-hotspur-manchester-city"
  },
  "upcoming": [
-  {
-   "id": "401879192",
-   "date": "2026-12-29T20:15Z",
-   "comp": "eng.1",
-   "comp_zh": "英超",
-   "round": "",
-   "state": "pre",
-   "home": false,
-   "opp": {
-    "id": "368",
-    "name": "埃弗顿",
-    "name_en": "Everton",
-    "abbr": "EVE"
-   },
-   "venue": "Hill Dickinson Stadium",
-   "link": "https://www.espn.com/soccer/match/_/gameId/401879192/manchester-city-everton"
-  },
   {
    "id": "401879180",
    "date": "2027-01-03T16:30Z",
@@ -127,26 +110,26 @@
    },
    "venue": "Hill Dickinson Stadium",
    "link": "https://www.espn.com/soccer/match/_/gameId/401945365/manchester-city-everton"
-  }
- ],
- "calendar": [
+  },
   {
-   "id": "401879192",
-   "date": "2026-12-29T20:15Z",
+   "id": "401878722",
+   "date": "2027-01-16T15:00Z",
    "comp": "eng.1",
    "comp_zh": "英超",
    "round": "",
    "state": "pre",
-   "home": false,
+   "home": true,
    "opp": {
-    "id": "368",
-    "name": "埃弗顿",
-    "name_en": "Everton",
-    "abbr": "EVE"
+    "id": "393",
+    "name": "诺丁汉森林",
+    "name_en": "Nottm Forest",
+    "abbr": "NFO"
    },
-   "venue": "Hill Dickinson Stadium",
-   "link": "https://www.espn.com/soccer/match/_/gameId/401879192/manchester-city-everton"
-  },
+   "venue": "Etihad Stadium",
+   "link": "https://www.espn.com/soccer/match/_/gameId/401878722/nottingham-forest-manchester-city"
+  }
+ ],
+ "calendar": [
   {
    "id": "401879180",
    "date": "2027-01-03T16:30Z",
@@ -469,9 +452,46 @@
    },
    "venue": "Etihad Stadium",
    "link": "https://www.espn.com/soccer/match/_/gameId/401879095/crystal-palace-manchester-city"
+  },
+  {
+   "id": "401879094",
+   "date": "2027-04-24T14:00Z",
+   "comp": "eng.1",
+   "comp_zh": "英超",
+   "round": "",
+   "state": "pre",
+   "home": false,
+   "opp": {
+    "id": "363",
+    "name": "切尔西",
+    "name_en": "Chelsea",
+    "abbr": "CHE"
+   },
+   "venue": "Stamford Bridge",
+   "link": "https://www.espn.com/soccer/match/_/gameId/401879094/manchester-city-chelsea"
   }
  ],
  "recent": [
+  {
+   "id": "401879192",
+   "date": "2026-12-29T20:15Z",
+   "comp": "eng.1",
+   "comp_zh": "英超",
+   "round": "",
+   "state": "post",
+   "home": false,
+   "opp": {
+    "id": "368",
+    "name": "埃弗顿",
+    "name_en": "Everton",
+    "abbr": "EVE"
+   },
+   "venue": "Hill Dickinson Stadium",
+   "link": "https://www.espn.com/soccer/match/_/gameId/401879192/manchester-city-everton",
+   "gf": 0,
+   "ga": 0,
+   "result": "D"
+  },
   {
    "id": "401878732",
    "date": "2026-12-26T20:00Z",
@@ -551,26 +571,6 @@
    "gf": 3,
    "ga": 3,
    "result": "D"
-  },
-  {
-   "id": "401915285",
-   "date": "2026-12-08T20:00Z",
-   "comp": "uefa.champions",
-   "comp_zh": "欧冠",
-   "round": "联赛阶段",
-   "state": "post",
-   "home": false,
-   "opp": {
-    "id": "83",
-    "name": "巴塞罗那",
-    "name_en": "Barcelona",
-    "abbr": "BAR"
-   },
-   "venue": "Spotify Camp Nou",
-   "link": "https://www.espn.com/soccer/match/_/gameId/401915285/manchester-city-barcelona",
-   "gf": 1,
-   "ga": 2,
-   "result": "L"
   }
  ],
  "table": {
@@ -598,14 +598,14 @@
     "id": "382",
     "name": "曼城",
     "name_en": "Man City",
-    "played": 17,
+    "played": 18,
     "won": 10,
-    "drawn": 4,
+    "drawn": 5,
     "lost": 3,
     "gf": 34,
     "ga": 22,
     "gd": 12,
-    "points": 34,
+    "points": 35,
     "me": true
    },
    {
@@ -613,18 +613,33 @@
     "id": "331",
     "name": "布莱顿",
     "name_en": "Brighton",
-    "played": 17,
+    "played": 18,
     "won": 10,
-    "drawn": 3,
+    "drawn": 4,
     "lost": 4,
-    "gf": 36,
-    "ga": 11,
+    "gf": 37,
+    "ga": 12,
     "gd": 25,
-    "points": 33,
+    "points": 34,
     "me": false
    },
    {
     "rank": 4,
+    "id": "357",
+    "name": "利兹联",
+    "name_en": "Leeds",
+    "played": 18,
+    "won": 8,
+    "drawn": 6,
+    "lost": 4,
+    "gf": 27,
+    "ga": 14,
+    "gd": 13,
+    "points": 30,
+    "me": false
+   },
+   {
+    "rank": 5,
     "id": "364",
     "name": "利物浦",
     "name_en": "Liverpool",
@@ -639,7 +654,7 @@
     "me": false
    },
    {
-    "rank": 5,
+    "rank": 6,
     "id": "362",
     "name": "阿斯顿维拉",
     "name_en": "Aston Villa",
@@ -651,21 +666,6 @@
     "ga": 23,
     "gd": 8,
     "points": 28,
-    "me": false
-   },
-   {
-    "rank": 6,
-    "id": "357",
-    "name": "利兹联",
-    "name_en": "Leeds",
-    "played": 17,
-    "won": 7,
-    "drawn": 6,
-    "lost": 4,
-    "gf": 22,
-    "ga": 14,
-    "gd": 8,
-    "points": 27,
     "me": false
    },
    {
@@ -700,21 +700,6 @@
    },
    {
     "rank": 9,
-    "id": "306",
-    "name": "赫尔城",
-    "name_en": "Hull",
-    "played": 17,
-    "won": 6,
-    "drawn": 7,
-    "lost": 4,
-    "gf": 23,
-    "ga": 17,
-    "gd": 6,
-    "points": 25,
-    "me": false
-   },
-   {
-    "rank": 10,
     "id": "361",
     "name": "纽卡斯尔",
     "name_en": "Newcastle",
@@ -729,18 +714,33 @@
     "me": false
    },
    {
+    "rank": 10,
+    "id": "306",
+    "name": "赫尔城",
+    "name_en": "Hull",
+    "played": 18,
+    "won": 6,
+    "drawn": 7,
+    "lost": 5,
+    "gf": 23,
+    "ga": 22,
+    "gd": 1,
+    "points": 25,
+    "me": false
+   },
+   {
     "rank": 11,
     "id": "367",
     "name": "热刺",
     "name_en": "Spurs",
-    "played": 17,
+    "played": 18,
     "won": 6,
-    "drawn": 5,
+    "drawn": 6,
     "lost": 6,
-    "gf": 18,
-    "ga": 17,
+    "gf": 19,
+    "ga": 18,
     "gd": 1,
-    "points": 23,
+    "points": 24,
     "me": false
    },
    {
@@ -760,6 +760,21 @@
    },
    {
     "rank": 13,
+    "id": "368",
+    "name": "埃弗顿",
+    "name_en": "Everton",
+    "played": 18,
+    "won": 4,
+    "drawn": 7,
+    "lost": 7,
+    "gf": 18,
+    "ga": 25,
+    "gd": -7,
+    "points": 19,
+    "me": false
+   },
+   {
+    "rank": 14,
     "id": "393",
     "name": "诺丁汉森林",
     "name_en": "Nottm Forest",
@@ -770,21 +785,6 @@
     "gf": 17,
     "ga": 23,
     "gd": -6,
-    "points": 18,
-    "me": false
-   },
-   {
-    "rank": 14,
-    "id": "368",
-    "name": "埃弗顿",
-    "name_en": "Everton",
-    "played": 17,
-    "won": 4,
-    "drawn": 6,
-    "lost": 7,
-    "gf": 18,
-    "ga": 25,
-    "gd": -7,
     "points": 18,
     "me": false
    },
@@ -1283,52 +1283,52 @@
  ],
  "news": [
   {
+   "title": "曼城的财务不确定性给恩佐·马雷斯卡带来了交付的压力",
+   "title_en": "Man City's financial uncertainty puts pressure on Enzo Maresca to deliver",
+   "summary": "由于曼城的未来不确定，恩佐·马雷斯卡可能需要从他的球队中得到更多，才能在没有一月份签约的情况下维持冠军挑战。",
+   "link": "https://www.espn.com/soccer/story/_/id/50913390/manchester-city-enzo-maresca-transfers",
+   "image": "https://a.espncdn.com/photo/2026/1229/r1765420_1296x729_16-9.jpg",
+   "published": "2026-12-30T01:12:12Z",
+   "source": "ESPN",
+   "english": false
+  },
+  {
+   "title": "多纳鲁马替补鲁利在曼城战平埃弗顿的比赛中大放异彩",
+   "title_en": "Donnarumma benched as replacement Rulli shines in Man City draw at Everton",
+   "summary": "曼城主帅恩佐·马雷斯卡表示，杰罗尼莫·鲁利在周二与埃弗顿的平局中代替吉安路易吉·多纳鲁马给人留下了深刻的印象，这让他陷入了选择困境。",
+   "link": "https://www.espn.com/soccer/story/_/id/50911824/gianluigi-donnarumma-dropped-man-city-everton",
+   "image": "https://a.espncdn.com/photo/2026/1229/r1765397_1296x729_16-9.jpg",
+   "published": "2026-12-29T23:17:40Z",
+   "source": "ESPN",
+   "english": false
+  },
+  {
+   "title": "奥诺哈：曼城“错过了对阵埃弗顿的机会”",
+   "title_en": "Onuoha: Man City 'missed an opportunity' against Everton",
+   "summary": "内杜姆·奥诺哈对埃弗顿0-0战平曼城的比赛做出回应，称曼城错失了对阵状态不佳的埃弗顿的机会。",
+   "link": "https://www.espn.com/video/clip/_/id/50913830/man-city-missed-opportunity-everton",
+   "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1229/dm_261229_Onuoha_Man_City_missed_an_opportunity_against_Everton/dm_261229_Onuoha_Man_City_missed_an_opportunity_against_Everton.jpg",
+   "published": "2026-12-29T23:12:39Z",
+   "source": "ESPN",
+   "english": false
+  },
+  {
+   "title": "转会传闻、新闻：拉扬·切尔基能否离开曼城？",
+   "title_en": "Transfer rumors, news: Could Rayan Cherki leave Manchester City?",
+   "summary": "据报道，拉扬·切尔基与离开曼城有关。 Transfer Talk 有最新的。",
+   "link": "https://www.espn.com/soccer/story/_/id/50908013/transfer-rumors-news-man-united-mateta-crystal-palace",
+   "image": "https://a.espncdn.com/photo/2026/1229/r1765378_1296x729_16-9.jpg",
+   "published": "2026-12-29T22:06:06Z",
+   "source": "ESPN",
+   "english": false
+  },
+  {
    "title": "曼城财务违规时间表：俱乐部何时被指控、指控、有罪？",
    "title_en": "Man City financial breaches timeline: When were club accused, charged, guilty?",
    "summary": "ESPN 详细分析了整个时间线，以及曼城是如何被判有罪的。",
    "link": "https://www.espn.com/soccer/story/_/id/50713707/man-city-premier-league-line",
    "image": "https://a.espncdn.com/photo/2026/0930/r1723813_1296x729_16-9.jpg",
    "published": "2026-12-29T07:22:09Z",
-   "source": "ESPN",
-   "english": false
-  },
-  {
-   "title": "放弃吉安路易吉·多纳鲁马，韦恩·鲁尼告诉曼城",
-   "title_en": "Drop Gianluigi Donnarumma, Wayne Rooney tells Man City",
-   "summary": "韦恩·鲁尼表示，曼城必须放弃容易犯错的门将吉安路易吉·多纳鲁马。",
-   "link": "https://www.espn.com/soccer/story/_/id/50899008/gianluigi-donnarumma-wayne-rooney-man-city",
-   "image": "https://a.espncdn.com/photo/2026/1228/r1764897_1296x729_16-9.jpg",
-   "published": "2026-12-28T09:20:00Z",
-   "source": "ESPN",
-   "english": false
-  },
-  {
-   "title": "马雷斯卡：多纳鲁马在犯错后可能需要休息",
-   "title_en": "Maresca: Donnarumma may need resting after his mistakes",
-   "summary": "曼城主帅恩佐·马雷斯卡认为吉安路易吉·多纳鲁马在英超对阵纽卡斯尔的比赛中犯下错误后可能需要“休息”。",
-   "link": "https://www.espn.com/video/clip/_/id/50891753/donnarumma-need-resting-mistakes",
-   "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1227/dm_261227_COM_SOC_Analysis_Maresca3A_Donnarumma_may_need_resting_after_his_mistakes_GLOBAL_2026-12-27/dm_261227_COM_SOC_Analysis_Maresca3A_Donnarumma_may_need_resting_after_his_mistakes_GLOBAL_2026-12-27.jpg",
-   "published": "2026-12-27T15:56:24Z",
-   "source": "ESPN",
-   "english": false
-  },
-  {
-   "title": "菲约托夫特：多纳鲁马为曼城犯下了令人难以置信的错误",
-   "title_en": "Fjørtoft: Donnarumma is making unbelievable mistakes for Man City",
-   "summary": "Jan Åge Fjørtoft 对 Gianluigi Donnarumma 在英超联赛对阵纽卡斯尔的比赛中犯下的重大错误表示担忧。",
-   "link": "https://www.espn.com/video/clip/_/id/50887438/donnarumma-making-unbelievable-mistakes-man-city",
-   "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1226/dm_261226_Fjortoft_Donnarumma_is_making_unbelievable_mistakes_for_Man_City/dm_261226_Fjortoft_Donnarumma_is_making_unbelievable_mistakes_for_Man_City.jpg",
-   "published": "2026-12-26T23:59:46Z",
-   "source": "ESPN",
-   "english": false
-  },
-  {
-   "title": "恩佐·马雷斯卡表示，在纽卡斯尔失误后，他将考虑放弃吉安路易吉·多纳鲁马",
-   "title_en": "Enzo Maresca says he will consider dropping Gianluigi Donnarumma after Newcastle error",
-   "summary": "恩佐·马雷斯卡表示，在曼城2-1战胜泰恩赛德的比赛中，曼城门将吉安路易吉·多纳鲁马再次犯错，为纽卡斯尔联扳平比分，他表示他将考虑放弃吉安路易吉·多纳鲁马。",
-   "link": "https://www.espn.com/soccer/story/_/id/50886794/gianluigi-donnarumma-man-city",
-   "image": "https://a.espncdn.com/photo/2026/1226/r1764443_1296x729_16-9.jpg",
-   "published": "2026-12-26T23:40:42Z",
    "source": "ESPN",
    "english": false
   }
