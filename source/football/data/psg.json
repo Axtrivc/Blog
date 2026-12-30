@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-30T20:14:54+08:00",
+ "updated": "2026-12-31T01:43:55+08:00",
  "slug": "psg",
  "id": "160",
  "name": "巴黎圣日耳曼",
@@ -1266,22 +1266,22 @@
  ],
  "news": [
   {
-   "title": "一月转会窗口预览：欧洲大俱乐部需要什么？",
-   "title_en": "January transfer window preview: What do Europe's big clubs need?",
-   "summary": "欧洲冬季转会窗口将于一月开启，那么顶级俱乐部有什么计划呢？谁进来？谁会去？",
-   "link": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona",
-   "image": "https://a.espncdn.com/photo/2026/1130/r1753492_1296x729_16-9.jpg",
-   "published": "2026-12-30T10:15:18Z",
-   "source": "ESPN",
-   "english": false
-  },
-  {
    "title": "转会传闻、新闻：巴黎圣日耳曼加大对曼联边锋阿马德·迪亚洛的兴趣",
    "title_en": "Transfer rumors, news: PSG step up interest in Man United winger Amad Diallo",
    "summary": "曼联边锋阿马德·迪亚洛将被允许在一月份离开，并可能转会到巴黎圣日耳曼。 Transfer Talk 有最新的。",
    "link": "https://www.espn.com/soccer/story/_/id/50918388/transfer-rumors-news-psg-manchester-united-amad-diallo",
    "image": "https://a.espncdn.com/photo/2026/1108/r1743054_1296x729_16-9.jpg",
-   "published": "2026-12-30T08:43:43Z",
+   "published": "2026-12-30T15:48:10Z",
+   "source": "ESPN",
+   "english": false
+  },
+  {
+   "title": "一月转会窗口预览：欧洲大俱乐部需要什么？",
+   "title_en": "January transfer window preview: What do Europe's big clubs need?",
+   "summary": "欧洲冬季转会窗口将于一月开启，那么顶级俱乐部有什么计划呢？谁进来？谁会去？",
+   "link": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona",
+   "image": "https://a.espncdn.com/photo/2026/1130/r1753492_1296x729_16-9.jpg",
+   "published": "2026-12-30T10:57:55Z",
    "source": "ESPN",
    "english": false
   },
