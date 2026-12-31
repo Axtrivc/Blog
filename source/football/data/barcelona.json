@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-31T20:42:59+08:00",
+ "updated": "2027-01-01T01:57:25+08:00",
  "slug": "barcelona",
  "id": "83",
  "name": "巴塞罗那",
@@ -1374,6 +1374,16 @@
  ],
  "news": [
   {
+   "title": "LaLiga 2026-27: Fixtures, results, kick-off times, how to watch on Disney+",
+   "title_en": "LaLiga 2026-27: Fixtures, results, kick-off times, how to watch on Disney+",
+   "summary": "Your guide to watching LaLiga live on Disney+ in the UK and Ireland, including the latest fixtures, results, standings and key dates.",
+   "link": "https://www.espn.com/soccer/story/_/id/50919093/laliga-2026-27-fixtures-results-watch-disney",
+   "image": "https://a.espncdn.com/photo/2026/0822/r1705428_1296x729_16-9.jpg",
+   "published": "2026-12-31T13:49:37Z",
+   "source": "ESPN",
+   "english": true
+  },
+  {
    "title": "拉明·亚马尔将在巴塞罗那度过整个职业生涯 - 经纪人豪尔赫·门德斯",
    "title_en": "Lamine Yamal will spend entire career at Barcelona - agent Jorge Mendes",
    "summary": "拉明·亚马尔的经纪人表示，拉明·亚马尔将在巴塞罗那度过他的整个职业生涯，因为西班牙冠军球队永远不会让他离开。",
@@ -1410,16 +1420,6 @@
    "link": "https://www.espn.com/soccer/story/_/id/50872830/europe-top-soccer-teams-real-madrid-barcelona",
    "image": "https://a.espncdn.com/photo/2026/1224/r1763928_1296x729_16-9.jpg",
    "published": "2026-12-24T18:06:09Z",
-   "source": "ESPN",
-   "english": false
-  },
-  {
-   "title": "汉斯·弗利克是否在巴塞罗那创造了完美的胜利文化？",
-   "title_en": "Has Hansi Flick created the perfect winning culture at Barcelona?",
-   "summary": "ESPN 的史蒂夫·尼科尔和沙卡·希斯洛普与丹·托马斯一起讨论汉西·弗里克担任巴塞罗那主教练的时间。",
-   "link": "https://www.espn.com/video/clip/_/id/50872274/has-hansi-flick-created-perfect-winning-culture-barcelona",
-   "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1224/dm_261224_COM_SOC_Analysis_Has_Hansi_Flick_created_the_perfect_winning_culture_at_Barcelona3F__GLOBAL_2026-12/dm_261224_COM_SOC_Analysis_Has_Hansi_Flick_created_the_perfect_winning_culture_at_Barcelona3F__GLOBAL_2026-12.jpg",
-   "published": "2026-12-24T10:45:08Z",
    "source": "ESPN",
    "english": false
   }

@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-31T20:42:59+08:00",
+ "updated": "2027-01-01T01:57:25+08:00",
  "slug": "miami",
  "id": "20232",
  "name": "迈阿密国际",
@@ -1269,6 +1269,16 @@
  ],
  "news": [
   {
+   "title": "Erling Haaland: I gave David Beckham a Man City shirt, 'he wasn't too happy'",
+   "title_en": "Erling Haaland: I gave David Beckham a Man City shirt, 'he wasn't too happy'",
+   "summary": "Erling Haaland has revealed that he met David Beckham and presented him with a Manchester City shirt -- but that it wasn't welcomed by the Manchester United legend.",
+   "link": "https://www.espn.com/soccer/story/_/id/50929948/erling-haaland-david-beckham-man-city",
+   "image": "https://a.espncdn.com/photo/2026/1231/r1766022_1296x729_16-9.jpg",
+   "published": "2026-12-31T16:22:17Z",
+   "source": "ESPN",
+   "english": true
+  },
+  {
    "title": "迈阿密国际签下埃利亚斯·贝兹；雅尼克·布莱特转会至亚特兰大联队",
    "title_en": "Inter Miami signs Elías Baez; Yannick Bright moves to Atlanta United",
    "summary": "迈阿密国际队从亚特兰大联队签下了阿根廷后卫埃利亚斯·贝兹，并单独将中场球员雅尼克·布莱特送到亚特兰大队。",
@@ -1307,21 +1317,11 @@
    "published": "2026-12-21T16:54:00Z",
    "source": "ESPN",
    "english": false
-  },
-  {
-   "title": "卡洛斯·特维斯和莱昂内尔·梅西在告别赛中上演帽子戏法",
-   "title_en": "Carlos Tevez & Lionel Messi score hat tricks in farewell match",
-   "summary": "特维斯告别足球之际，卡洛斯·特维斯和莱昂内尔·梅西在糖果盒球场大放异彩。",
-   "link": "https://www.espn.com/video/clip/_/id/50844118/carlos-tevez-lionel-messi-score-hat-tricks-farewell-match",
-   "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_COM_SOC_Highlight_Carlos_Tevez_Lionel_Messi_score_hat_tricks_in_farewell_match__20261220_GLOBA/dm_261220_COM_SOC_Highlight_Carlos_Tevez_Lionel_Messi_score_hat_tricks_in_farewell_match__20261220_GLOBA.jpg",
-   "published": "2026-12-21T01:45:21Z",
-   "source": "ESPN",
-   "english": false
   }
  ],
  "sources": {
   "schedule": [
-   "https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/teams/20232/schedule?season=2026",
+   "https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/teams/20232/schedule?season=2027",
    "https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/teams/20232/schedule?fixture=true",
    "https://site.api.espn.com/apis/site/v2/sports/soccer/concacaf.champions/teams/20232/schedule?season=2026",
    "https://site.api.espn.com/apis/site/v2/sports/soccer/concacaf.champions/teams/20232/schedule?fixture=true",
