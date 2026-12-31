@@ -118,7 +118,7 @@ const readSource = file => {
 let interfaceVersion;
 hexo.extend.filter.register('before_generate', () => {
   const hash = createHash('sha256');
-  for (const file of ['css/tokens.css', 'css/magazine.css', 'js/magazine.js', 'js/glass.js', 'js/glass-maps.js']) {
+  for (const file of ['css/tokens.css', 'css/magazine.css', 'js/magazine.js', 'js/glass.js', 'js/glass-maps.js', 'js/section-art.js']) {
     hash.update(readSource(file).replace(/\r\n/g, '\n'));
   }
   interfaceVersion = hash.digest('hex').slice(0, 12);
@@ -173,6 +173,8 @@ function summary(post) {
   const type = postType(post);
   return {
     title: item ? '西班牙语 ' + item.level + '｜' + lesson : title(post.title),
+    lesson: item && { ...item, title: lesson },
+    description: !kind(post) ? text(post.description) : '',
     category: item ? '西语' : type.label, type: type.id, typeLabel: type.label,
     tags: tags(post), href: route(post.path), auto: !!kind(post),
     iso: date.format('YYYY-MM-DD'), date: date.format('MM.DD'), year: date.format('YYYY')
@@ -216,7 +218,7 @@ function nowStrip(posts) {
 }
 
 // ---------------------------------------------------------------- 首页：更新河道
-// 12 周 × 7 天。原创与课文才上强调色，日报只占一条细线色，读得出「写了什么」。
+// 12 周 × 7 天。原创用暖色，日报按每天的期数分级。
 function updateRiver(posts, weeks = 12, compactWeeks = 6) {
   const today = dayKey(new Date());
   const counts = new Map();
@@ -313,7 +315,8 @@ function homeReport(post) {
     lead = { home: text(source.home), away: text(source.away), score: source.score ? scoreText(source.score) : '',
       homeId: source.home_id, awayId: source.away_id,
       status: statusLabel[source.status] ? source.status : (source.score ? 'ft' : 'up'),
-      competition: text(source.competition), when: kickoffLabel(date), followed: !!source.followed };
+      competition: text(source.competition), when: kickoffLabel(date), iso: date ? date.toISOString() : '',
+      followed: !!source.followed };
   }
   // 旧期没有 digest_lead：不把随便哪一场放大成头版，只列比分。
   if (lead) lead.statusLabel = statusLabel[lead.status];
@@ -324,6 +327,18 @@ function homeReport(post) {
     lead, scores: others, next: nextFixtures(post), href: route(post.path),
     matches: total, news: Number.isInteger(post.digest_news_count) ? post.digest_news_count : null
   };
+}
+
+// GitHub 日报不一定每天都有。保留最近几期的实际日期，缺少次数时只显示当期摘要。
+function recentActivity(posts) {
+  const issues = posts.filter(post => kind(post) === 'github-daily').slice(0, 7).reverse();
+  const counts = issues.map(post => /共\s*(\d+)\s*次提交/.exec(summaryText(post)));
+  if (issues.length < 3 || counts.some(match => !match)) return [];
+  const peak = Math.max(1, ...counts.map(match => +match[1]));
+  return issues.map((post, i) => ({
+    href: route(post.path), date: short(post.date), count: +counts[i][1],
+    height: Math.round(100 * counts[i][1] / peak)
+  }));
 }
 
 // ---------------------------------------------------------------- 生成器
@@ -366,6 +381,7 @@ hexo.extend.helper.register('magazine_home', () => {
   const units = courseUnits();
   const lessons = original.filter(series).length;
   const playlists = playlistCount();
+  const tools = readSource('tools/index.html').match(/\bdata-tool-link=/g)?.length;
   const latest = evening && (!morning || byDate(evening, morning) < 0) ? 'evening' : 'morning';
   const today = homeReport(latest === 'evening' ? evening : morning);
   return {
@@ -374,14 +390,15 @@ hexo.extend.helper.register('magazine_home', () => {
     now: nowStrip(posts), recent: original.slice(0, 6).map(summary), river: updateRiver(posts),
     morning: homeReport(morning), evening: homeReport(evening), latest,
     github: github ? {
-      title: summaryText(github) || title(github.title), ...updated(github), href: route(github.path), archive: ghArchive
-    } : { title: '等待下一期日报', ...updated(), href: ghArchive, archive: ghArchive },
+      title: summaryText(github) || title(github.title), ...updated(github), href: route(github.path),
+      archive: ghArchive, activity: recentActivity(posts)
+    } : { title: '等待下一期日报', ...updated(), href: ghArchive, archive: ghArchive, activity: [] },
     // 栏目索引的固定文案写在 index.ejs（字体子集脚本只扫描模板），这里只给实时信息。
     live: {
       espanol: [units.total ? units.total + ' 单元' : '', lessons ? lessons + ' 篇课文' : ''].filter(Boolean).join(' · '),
       football: [today.matches > 0 ? '最新一期 ' + today.matches + ' 场' : '',
         today.next[0] ? today.next[0].team + ' ' + today.next[0].when + ' 对 ' + today.next[0].opponent : ''].filter(Boolean).join(' · '),
-      tools: '',
+      tools: tools ? tools + ' 个工具' : '',
       music: playlists ? playlists + ' 个歌单' : ''
     },
     toolhub: TOOLHUB.url

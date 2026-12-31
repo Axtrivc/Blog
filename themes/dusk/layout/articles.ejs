@@ -4,7 +4,7 @@
     <span class="ds-kicker"><%= library.eyebrow %></span>
     <h1><%= library.title %></h1>
     <% if (!library.filtered) { %>
-      <p class="page-lede">原创随笔和西语课文。三份日报由脚本每天生成，列在下方「自动栏目」。</p>
+      <p class="page-lede">随笔和西语课文。日报收在<a href="#auto">自动栏目</a>。</p>
     <% } else { %>
       <p class="page-lede mono"><%= library.total %> 篇<% if (library.autoOnly) { %> · 自动日报<% } %><% if (library.pages > 1) { %> · 第 <%= library.current %> / <%= library.pages %> 页<% } %></p>
     <% } %>

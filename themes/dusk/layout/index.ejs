@@ -3,7 +3,7 @@ const { river } = home;
 const columns = [
   { id: '01', key: 'espanol', short: '西语', title: '西班牙语，从零到 C1', href: '/espanol/', text: '发音、语法、对话和习题，进度存在本地。' },
   { id: '02', key: 'football', short: '足球', title: '每天两份足球简报', href: '/football/', text: '早报看赛程，晚报看战报，关注 9 支球队。' },
-  { id: '03', key: 'tools', short: '工具', title: '小工具与 ToolHub', href: '/tools/', text: '几个顺手的小工具，浏览器本地运行，数据不离开设备。', extra: { href: home.toolhub, label: 'ToolHub →' } },
+  { id: '03', key: 'tools', short: '工具', title: '随手用的小工具', href: '/tools/', text: '算绩点、设倒计时，都在浏览器里完成。', extra: { href: home.toolhub, label: 'ToolHub' } },
   { id: '04', key: 'music', short: '音乐', title: '常听的歌单', href: '/music/', text: '几张 Spotify 歌单，点开就能播。' }
 ];
 const tabs = [
@@ -67,43 +67,58 @@ const tabs = [
       <% tabs.forEach(({ id, report }) => { %>
       <div id="today-panel-<%= id %>" class="today-panel" role="tabpanel" aria-labelledby="today-<%= id %>" data-label="<%= report.date %>" data-iso="<%= report.iso %>"<%- id === home.latest ? '' : ' hidden' %>>
         <% if (id === 'github') { %>
-          <div class="today-log" aria-hidden="true">
-            <svg viewBox="0 0 260 42">
-              <path d="M4 30H256M54 30C78 30 68 10 92 10H146C170 10 160 30 184 30"/>
-              <% [20,54,118,184,236].forEach(x => { %><circle cx="<%= x %>" cy="30" r="4"/><% }); %>
-              <% [96,140].forEach(x => { %><circle cx="<%= x %>" cy="10" r="4"/><% }); %>
-            </svg>
+          <% if (report.activity.length) { %>
+          <div class="today-log" role="group" aria-label="最近 <%= report.activity.length %> 期的提交次数">
+            <% report.activity.forEach(day => { %>
+            <a class="mono" href="<%= day.href %>" aria-label="<%= day.date %>，<%= day.count %> 次提交">
+              <span style="--amount: <%= day.height %>%"><%= day.count %></span>
+              <small><%= day.date %></small>
+            </a>
+            <% }); %>
           </div>
+          <% } %>
           <p class="today-title"><a href="<%= report.href %>"><%= report.title %></a></p>
           <div class="today-foot"><a href="<%= report.archive %>">全部 GitHub 日报</a><a class="ds-more" href="<%= report.href %>">看完整日报 →</a></div>
         <% } else { %>
           <% if (report.lead) { const lead = report.lead;
-             const homeCrest = football_crest(lead.homeId), awayCrest = football_crest(lead.awayId); %>
-          <div class="today-lead">
-            <div class="today-lead-meta">
-              <span class="ds-kicker is-accent">头版</span>
-              <% if (lead.competition) { %><span class="today-comp"><%= lead.competition %></span><% } %>
-              <% if (lead.when && lead.status === 'up') { %><span class="mono today-when"><%= lead.when %></span><% } %>
-              <span class="ds-pill <%= lead.status === 'live' ? 'is-live' : lead.status === 'up' ? 'is-outline' : 'is-solid' %>"><%= lead.statusLabel %></span>
+             const scheduled = lead.status === 'up' && lead.when;
+             const [date, time] = lead.when.split(' '); %>
+          <div class="today-match" role="group" aria-label="头版比赛">
+            <% for (const side of ['home', 'away']) {
+              const crest = football_crest(lead[side + 'Id']); %>
+            <span class="today-team is-<%= side %>">
+              <% if (crest) { %>
+                <img width="40" height="40" src="<%= crest %>" alt="">
+              <% } else { %>
+                <svg class="today-kit" viewBox="0 0 48 48" aria-hidden="true">
+                  <path fill="currentColor" d="M17 4q7 4 14 0l10 4 6 11-9 5-3-5 1 24H12l1-24-3 5-9-5L7 8Z"/>
+                  <path fill="var(--deep)" opacity=".19" d="M17 4q7 4 14 0-7 18-14 0M13 15l3 6 1 19 19 1v2H12Zm22 0 4 7-1 2-3-5Z"/>
+                  <path fill="none" stroke="var(--glint)" stroke-width="2.6" opacity=".8" d="M17 4q7 12 14 0M2 17l9 5m26 0 9-5"/>
+                  <path fill="var(--glint)" opacity=".32" d="<%= side === 'home' ? 'M19 13h3v29h-3zm7 0h3v29h-3z' : 'M13 33l22-17v7L13 40Z' %>"/>
+                  <path fill="var(--glint)" d="M28 14h5v4l-2.5 2-2.5-2Z"/>
+                </svg>
+              <% } %>
+              <span><%= lead[side] %></span>
+            </span>
+            <% if (side === 'home') { %>
+            <div class="today-result">
+              <% if (scheduled) { %>
+                <time class="today-score mono" datetime="<%= lead.iso %>"><span class="visually-hidden">北京时间开球 </span><%= time %></time>
+              <% } else if (lead.score) { %>
+                <b class="today-score mono"><%= lead.score.replace('-', ' – ') %></b>
+              <% } else { %>
+                <b class="today-score mono">VS</b>
+              <% } %>
+              <small<%- lead.status === 'live' ? ' class="is-live"' : '' %>><%= [lead.competition, scheduled ? date : lead.statusLabel].filter(Boolean).join(' · ') %></small>
             </div>
-            <div class="today-match">
-              <span class="today-team" title="<%= lead.home %>">
-                <% if (homeCrest) { %><img width="32" height="32" src="<%= homeCrest %>" alt=""><% } %>
-                <span><%= lead.home %></span>
-              </span>
-              <b class="today-score mono" aria-label="比分 <%= lead.score || '未开赛' %>"><% if (lead.score) { const [a, b] = lead.score.split('-'); %><%= a %><i aria-hidden="true">-</i><%= b %><% } else { %>VS<% } %></b>
-              <span class="today-team is-away" title="<%= lead.away %>">
-                <% if (awayCrest) { %><img width="32" height="32" src="<%= awayCrest %>" alt=""><% } %>
-                <span><%= lead.away %></span>
-              </span>
-            </div>
+            <% } } %>
           </div>
           <% } %>
           <p class="today-title"><a href="<%= report.href %>"<% if (report.english) { %> lang="en"<% } %>><%= report.title %></a><% if (report.english) { %> <span class="ds-tag" aria-label="英文原题">英</span><% } %></p>
           <% if (report.next.length) { %>
           <ul class="today-next" aria-label="关注球队的下一场">
-            <% report.next.forEach(item => { %><li>
-              <span class="ds-kicker">关注</span>
+            <% report.next.forEach(item => { const crest = followed_crest(item.slug); %><li>
+              <span class="today-club"><% if (crest) { %><img width="18" height="18" src="<%= crest %>" alt=""><% } %></span>
               <% if (item.href) { %><a href="<%= item.href %>"><%= item.team %></a><% } else { %><span><%= item.team %></span><% } %>
               <span class="mono"><%= item.when %></span>
               <span><%= item.home ? '主' : '客' %> <%= item.opponent %></span>
@@ -126,9 +141,7 @@ const tabs = [
 
     <section class="recent-writing" aria-labelledby="recent-title">
       <div class="ds-head"><h2 id="recent-title">最近写的</h2><a href="/articles/">全部文章 →</a></div>
-      <ul class="ds-rows recent-list">
-        <% home.recent.forEach(post => { %><li class="ds-row"><time datetime="<%= post.iso %>"><%= post.date %></time><a href="<%= post.href %>"><%= post.title %></a><span class="ds-pill is-outline"><%= post.category %></span></li><% }); %>
-      </ul>
+      <%- partial('writing-list', { entries: home.recent, descriptions: false }) %>
     </section>
 
     <section class="home-river" aria-labelledby="river-title">
@@ -151,10 +164,12 @@ const tabs = [
   <% columns.forEach(item => { const live = home.live[item.key]; %>
   <article class="home-column" data-section-art="<%= item.key %>">
     <span class="ds-kicker"><span class="mono"><%= item.id %></span> / <%= item.short %></span>
-    <h3><a href="<%= item.href %>"><%= item.title %></a></h3>
+    <h3><a href="<%= item.href %>"><%= item.title %><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></h3>
     <p><%= item.text %></p>
-    <% if (live) { %><p class="home-column-live mono"><%= live %></p><% } %>
-    <div class="home-column-links"><a class="ds-more" href="<%= item.href %>">进入 →</a><% if (item.extra) { %><a class="ds-more" href="<%= item.extra.href %>"><%= item.extra.label %></a><% } %></div>
+    <div class="home-column-live mono">
+      <span><%= live %></span>
+      <% if (item.extra) { %><a href="<%= item.extra.href %>"><%= item.extra.label %> →</a><% } %>
+    </div>
   </article>
   <% }); %>
 </section>

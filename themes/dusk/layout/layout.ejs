@@ -13,6 +13,7 @@
    const ogImage = config.url + '/hero/hero-static.jpg';
    const article = post ? magazine_article(page) : null;
    const icons = {
+     star: '<svg class="wordmark-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C13.5 8.8 15.2 10.5 24 12 15.2 13.5 13.5 15.2 12 24 10.5 15.2 8.8 13.5 0 12 8.8 10.5 10.5 8.8 12 0Z"/></svg>',
      search: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg>',
      theme: '<svg viewBox="0 0 24 24" aria-hidden="true"><g class="mode-auto"><circle cx="12" cy="12" r="8"></circle><path fill="currentColor" stroke="none" d="M12 4a8 8 0 0 1 0 16Z"></path></g><g class="mode-day"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"></path></g><path class="mode-night" d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z"></path></svg>',
      close: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg>',
@@ -59,11 +60,11 @@
 <a class="skip-link" href="#main">跳到正文</a>
 <header class="site-top" data-site-top>
   <div class="site-nav">
-    <a class="wordmark" href="/" aria-label="Axtrivc 首页">Axtrivc<svg class="wordmark-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C13.5 8.8 15.2 10.5 24 12 15.2 13.5 13.5 15.2 12 24 10.5 15.2 8.8 13.5 0 12 8.8 10.5 10.5 8.8 12 0Z"/></svg></a>
+    <a class="wordmark" href="/" aria-label="Axtrivc 首页">Axtrivc<%- icons.star %></a>
     <nav class="nav-links ds-track" aria-label="主导航" data-glide data-glint data-glass="12">
       <% shell.nav.filter(link => !link.secondary).forEach(link => { %><a href="<%= link.href %>"<% if (section === link.id) { %> aria-current="page"<% } %>><%= link.name %></a><% }); %>
     </nav>
-    <div class="site-actions">
+    <div class="site-actions" data-glass="12">
       <button class="search-pill" type="button" aria-label="搜索 Ctrl K" aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K" data-open-dialog="site-search" data-glint data-glass="9"><%- icons.search %><span class="search-pill-text">搜索</span><kbd class="mono" data-shortcut>Ctrl K</kbd></button>
       <button class="icon-button desktop-theme" type="button" data-theme-button data-glass="10" aria-label="切换主题"><%- icons.theme %></button>
       <button class="icon-button menu-button" type="button" aria-label="打开菜单" aria-haspopup="dialog" aria-controls="site-drawer" data-open-dialog="site-drawer" data-glass="10"><%- icons.menu %></button>
@@ -73,7 +74,7 @@
 </header>
 <dialog id="site-drawer" class="site-drawer" aria-label="菜单" data-glass="16">
   <div class="drawer-bar">
-    <a class="wordmark" href="/">Axtrivc<span class="wordmark-dot">.</span></a>
+    <a class="wordmark" href="/" aria-label="Axtrivc 首页">Axtrivc<%- icons.star %></a>
     <button class="icon-button" type="button" aria-label="关闭菜单" data-close-dialog><%- icons.close %></button>
   </div>
   <button class="drawer-search" type="button" data-open-dialog="site-search"><%- icons.search %><span>搜索文章、课文、球队</span></button>
@@ -109,7 +110,7 @@
 <footer class="site-footer">
   <div class="footer-grid">
     <div class="footer-brand">
-      <a class="wordmark" href="/">Axtrivc<span class="wordmark-dot">.</span></a>
+      <a class="wordmark" href="/" aria-label="Axtrivc 首页">Axtrivc<%- icons.star %></a>
       <p>西语课程、足球日报、小工具和歌单。</p>
     </div>
     <nav aria-labelledby="footer-sections"><h2 id="footer-sections" class="ds-kicker">栏目</h2><ul>
@@ -125,7 +126,7 @@
       <li><a href="https://github.com/Axtrivc/Blog">本站源码</a></li>
     </ul></nav>
   </div>
-  <div class="footer-base mono"><span>© 2026 Axtrivc</span><span>构建于 <time datetime="<%= shell.builtIso %>"><%= shell.built %></time> 北京时间</span></div>
+  <div class="footer-base mono"><span>© <%= shell.built.slice(0, 4) %> Axtrivc</span><span>构建于 <time datetime="<%= shell.builtIso %>"><%= shell.built %></time> 北京时间</span></div>
 </footer>
 <aside id="mini-player" class="mini-player" aria-label="音乐播放条" data-glass="14" hidden>
   <div class="mini-player-bar"><span class="ds-kicker">正在播放 · 我的歌单</span><a href="/music/">全部歌单</a><button class="icon-button" type="button" aria-label="收起播放条" data-close-player><%- icons.close %></button></div>

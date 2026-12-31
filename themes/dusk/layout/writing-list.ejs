@@ -1,0 +1,14 @@
+<ul class="ds-rows recent-list">
+  <% entries.forEach(post => { const lesson = post.lesson; %>
+  <li class="ds-row" data-list-post data-type="<%= post.type %>">
+    <time datetime="<%= post.iso %>"><%= post.date %></time>
+    <a href="<%= post.href %>"<% if (post.auto) { %> class="is-auto"<% } %>>
+      <% if (lesson) { %>
+        <span class="visually-hidden">西班牙语 </span><span class="lesson-mark mono" data-level="<%= lesson.level %>"><%= lesson.level %></span><span class="visually-hidden"> 第 <%= lesson.number %> 单元 </span><%= lesson.title %>
+      <% } else { %><%= post.title %><% } %>
+    </a>
+    <span class="writing-kind"><%= post.category %><% if (lesson) { %> · <span class="mono"><%= lesson.padded %></span><% } %></span>
+    <% if (descriptions && post.description) { %><p class="writing-abstract"><%= post.description %></p><% } %>
+  </li>
+  <% }); %>
+</ul>

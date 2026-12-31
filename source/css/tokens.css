@@ -130,10 +130,19 @@
   --glint: #fff;
   --glass-ice: #9edfff;
   --glass-fire: #ffca9d;
+  /* 栏目插画的颜料只用于图形。 */
+  --art-pearl: #fff9ef;
+  --art-rose: #ed775f;
+  --art-wine: #a53743;
+  --art-jade: #26b6a0;
+  --art-blue: #7896d8;
+  --art-indigo: #374778;
   --activity-low: #9fe4cc;
   --activity-mid: #4ecaac;
   --activity-high: #14a48a;
   --activity-peak: #007663;
+  --level-start: color-mix(in srgb, var(--activity-peak) 75%, var(--fg));
+  --level-middle: color-mix(in srgb, var(--sky-tint) 39%, var(--fg));
   --rim: rgb(255 255 255 / 87%);
   --reflection: rgb(255 255 255 / 50%);
   --shade: 68 43 27;

@@ -1015,6 +1015,37 @@
            * (1.0 - smoothstep(0.68, 1.0, f));
     }
 
+    // Unroll the two banks in camera space. Every trunk has one depth from
+    // root to tip, even as the river bends. Fit whole trees to one camera wrap.
+    float pines(vec3 ro, vec3 ray, float bank, float offset, float count, float size) {
+      float slope = ray.x / ray.z;
+      float side = sign(slope);
+      float depth = bank / max(abs(slope), .14);
+      float fade = 1.0 - smoothstep(9.0, 21.0, depth);
+      if (fade <= .001) return 0.0;
+      float base = canyonMaxH() * smoothstep(2.6, 6.6, bank);
+      float phase = (ro.z + depth) * .09;
+      float rise = .33 * sin(phase * 4.0 + side * offset) + .17 * sin(phase * 9.0 - side * offset);
+      float y = (ro.y + depth * ray.y / ray.z - base) / size - rise;
+      if (y > 1.5) return 0.0;
+      if (y < -.55) return fade;
+
+      float z = (ro.z + depth) * (count / 69.813170) + offset + .28 * sin(phase * 21.0 + side * offset);
+      float id = mod(floor(z), count);
+      float seed = hash(vec2(id, offset + side * 19.0));
+      float grove = vnoise(vec2(z * (256.0 / count), offset + side));
+      float tip = (.30 + .63 * seed + .22 * grove) * (1.0 - smoothstep(5.0, 18.0, depth) * .65);
+      float h = (y + .19 - .2 * grove) / tip;
+      // Tiered branches, filtered using a projected pixel footprint.
+      float branch = fract(h * 6.0 + .34 * seed);
+      float width = (.64 - .61 * h) * (1.0 - .35 * branch);
+      float edge = abs(fract(z) - .5 + (seed - .5) * .16);
+      float aa = clamp(depth * depth * count / (69.813170 * bank * u_sceneH), .035, .40);
+      float needles = 1.0 - smoothstep(width - aa, width + aa, edge);
+      needles *= 1.0 - smoothstep(.95 - aa, 1.0 + aa, h);
+      return mix(1.0, needles, smoothstep(-.34, .14, y)) * fade;
+    }
+
     vec3 renderValley(vec2 uv){
       gCanyonMaxH = canyonMaxHCalc();   // PERF: cache per-frame constants once (read when u_hoist on)
       gLowCanyon  = lowCanyonCalc();
@@ -1025,6 +1056,7 @@
       float fx  = tan(0.60);                           // field of view
       // The AA and central rays share the same composition and parallax.
       vec3 dir = valleyRay(uv, asp, fx);
+      vec3 groveRay = dir;
 
       float camZ = mod(14.0 + u_time * u_scroll * 2.2, 69.813170); // wrap → stays small & seamless
       float camX = vCenter(camZ);                      // follow the river
@@ -1271,9 +1303,10 @@
         vec3 cover = smoothstep(ridges - px, ridges + px, vec3(uv.y));
         vec3 farInk = mix(vec3(0.68,0.42,0.50), vec3(0.19,0.19,0.40), nightAmt);
         vec3 nearInk = mix(vec3(0.26,0.275,0.48), vec3(0.078,0.12,0.28), nightAmt);
-        sky = mix(sky, mix(farInk, skyHaze, 0.46), cover.r);
-        sky = mix(sky, mix(farInk, nearInk, 0.44), cover.g * 0.85);
-        sky = mix(sky, nearInk, cover.b * 0.88);
+        vec3 air = smoothstep(vec3(.0), vec3(.08), uv.y - ridges);
+        sky = mix(sky, mix(farInk, skyHaze, .39 + .21 * air.r), cover.r);
+        sky = mix(sky, mix(farInk, nearInk, .55 - .26 * air.g), cover.g * .90);
+        sky = mix(sky, mix(nearInk, farInk, .38 * air.b), cover.b * .94);
       }
 
       // Refine the closest approach to a CONTINUOUS sub-step value. The march
@@ -1432,6 +1465,17 @@
       vec3 rimInk = mix(vec3(1.0,0.635,0.54), vec3(0.43,0.56,0.97), nightAmt);
       col += rimInk * pow(max(0.0, heightT), 14.0) * 0.24 * edgeRimDamp;
       col += rimInk * rim * 0.10;
+      if (dfloor > 3.1 && surfT < 30.0 && lowWall > .0) {
+        float high = pines(ro, groveRay, 4.73, 6.0, 202.0, .66);
+        float low = pines(ro, groveRay, 3.97, 31.0, 123.0, .99);
+        float forest = lowWall * smoothstep(3.1, 3.7, dfloor) * (1.0 - smoothstep(19.0, 30.0, surfT))
+                     * (1.0 - smoothstep(.75, .98, heightT));
+        vec3 woodland = mix(vec3(.084,.116,.26), vec3(.025,.046,.131), nightAmt);
+        float fog = smoothstep(2.5, 14.0, surfT);
+        col += rimInk * (.045 + fog * .105) * forest;
+        col = mix(col, woodland + fog * rimInk * .17, .54 * high * forest);
+        col = mix(col, .68 * NAVY_LO + fog * woodland * .84, .91 * low * forest);
+      }
       // The bank is fixed to the terrain. Sample the current in camera-relative
       // depth so the meander's world-coordinate wrap never resets the ripples.
       float bed = (1.0 - smoothstep(0.0, 1.4, p.y)) * (1.0 - smoothstep(0.5, 3.4, dfloor));
@@ -1485,15 +1529,20 @@
         float width = (.025 + .18 * max(0.0, uv.y - u_viewHorizon)) * (1.0 - .14 * nightAmt);
         float light = exp(-sq(beam / width));
         float streak = exp(-sq((beam + .085 * (flick - .5)) / (width * .74)));
-        float glint = (.30 * light + .76 * streak) * sparkle;
+        float glint = (.34 * light + .84 * streak) * sparkle;
+        // Catch a second, thinner reflection on the far side of each wave.
+        float sliver = smoothstep(.58, .79, flick) * smoothstep(.49, .76, wave);
+        glint += sliver * nearWater * exp(-sq((beam + .19 * (swell - .5)) / (width * 1.5))) * .36;
+        glint /= 1.0 + .29 * glint * glint;
         vec3 reflection = mix(vec3(1.0, .71, .46), vec3(.56, .72, 1.0), nightAmt);
         vec3 basin = mix(vec3(.055, .09, .21), vec3(.17, .23, .43), current);
+        basin += vec3(.09,.13,.22) * (1.0 - channel) * (.33 + .67 * wave);
         basin += mix(vec3(.19, .12, .15), vec3(.08, .12, .23), nightAmt) * (1.0 - nearWater);
         basin += reflection * (light * (.09 + .16 * current) + glint * .62);
         vec3 ink = mix(vec3(.28, .44, .76), vec3(.76, .85, 1.0), intensity);
         ink = mix(ink, mix(reflection, vec3(1.0), .45), light);
-        vec3 water = mix(basin, ink, dotc * (.45 + .48 * intensity));
-        water += reflection * (.29 * glint + .09 * foam * channel + .29 * max(wake, 0.0));
+        vec3 water = mix(basin, ink, dotc * (.35 + .39 * intensity));
+        water += reflection * (.38 * glint + .14 * foam * channel + .33 * max(wake, 0.0));
         col = mix(col, water, bed);
       }
 

@@ -106,13 +106,31 @@ def home_check(page, base, mobile):
         panel = page.locator(f"#today-panel-{choice}")
         expect(panel).to_be_visible()
         expect(card.locator("[data-today-label]")).to_have_text(panel.get_attribute("data-label"))
+        expect(card.locator("[data-today-label]")).to_have_attribute("datetime", panel.get_attribute("data-iso"))
         check_selection(tabs)
         assert abs(card.bounding_box()["height"] - height) < 1
         assert panel.evaluate("""el => {
           const title = el.querySelector('.today-title');
           return title.clientHeight > 0 && el.scrollWidth <= el.clientWidth + 1;
         }""")
+        if panel.locator(".today-match").count():
+            expect(panel.locator(".today-team")).to_have_count(2)
+            expect(panel.locator(".today-team > :is(img, .today-kit)")).to_have_count(2)
+            expect(panel.locator(".today-result .today-score")).to_be_visible()
+        if panel.locator(".today-log").count():
+            assert panel.locator(".today-log a").evaluate_all("""links =>
+              links.length > 0 && links.length <= 7 && links.every(link =>
+                link.pathname.includes('github-daily-') && link.getAttribute('aria-label')
+                && link.scrollWidth <= link.clientWidth + 1)
+            """)
     expect(page.locator(".home-column .ds-etching")).to_have_count(4)
+    # Each moving lens must reference a real scene, without duplicating SVG ids.
+    assert page.locator(".home-column .ds-lens use").evaluate_all("""lenses =>
+      lenses.length === 4 && lenses.every(lens => {
+        const scene = document.querySelectorAll(lens.getAttribute('href'));
+        return scene.length === 1 && lens.closest('.ds-etching').contains(scene[0]);
+      })
+    """)
     grid = page.locator(".river-grid")
     grid.scroll_into_view_if_needed()
     first = grid.locator("i:visible").first

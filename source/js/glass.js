@@ -57,7 +57,8 @@
   };
   const optics = window.CSS?.supports('filter', 'url("#dusk-optics")') && typeof Worker === 'function';
   const filters = new Map();
-  const workerUrl = '/js/glass-maps.js' + (document.currentScript?.src ? new URL(document.currentScript.src).search : '');
+  const revision = document.currentScript?.src ? new URL(document.currentScript.src).search : '';
+  const workerUrl = '/js/glass-maps.js' + revision;
   const binding = new WeakMap();
   let defs, worker, releaseTimer;
   let nextTicket = 0;
@@ -148,7 +149,7 @@
           worker.onerror = disableMaps;
         }
         slot.busy = true;
-        const clear = target.matches('.hero-motion, .hero-meta, .nav-links');
+        const clear = target.matches('.hero-motion, .hero-meta, .nav-links, .site-actions');
         worker.postMessage({ id, ticket, w, h, radius, rim, power, clear });
       } catch {
         // CSP 或浏览器限制下保留 CSS 反射，不在主线程同步补算。
@@ -167,7 +168,10 @@
     const surfaces = [...document.querySelectorAll('[data-glass]')];
     const compact = matchMedia('(max-width: 767px)');
     const refresh = target => {
-      if (plain.matches || (compact.matches && target.closest('.site-actions'))) return;
+      if (plain.matches) return;
+      // 手机共用一枚镜片，桌面按钮各有自己的弧边。
+      const actions = target.closest('.site-actions');
+      if (actions && compact.matches !== (target === actions)) return;
       const w = target.offsetWidth, h = target.offsetHeight;
       if (!w || !h) return;
       const radius = Math.min(parseFloat(getComputedStyle(target).borderTopLeftRadius), w / 2, h / 2);
@@ -299,8 +303,10 @@
         frame = 0;
         const rect = surface.getBoundingClientRect();
         const local = x - rect.left;
-        if (art) art.style.setProperty('--shift', Math.round(42 * (local / rect.width - .5)) + 'px');
-        else {
+        if (art) {
+          art.style.setProperty('--shift', Math.round(40 * (local / rect.width - .5)) + 'px');
+          art.style.setProperty('--lift', Math.round(18 * ((y - rect.top) / rect.height - .5)) + 'px');
+        } else {
           surface.style.setProperty('--glint-x', Math.round(local) + 'px');
           surface.style.setProperty('--glint-y', Math.round(y - rect.top) + 'px');
         }
@@ -312,12 +318,13 @@
       surface.style.removeProperty('--glint-x');
       surface.style.removeProperty('--glint-y');
       art?.style.removeProperty('--shift');
+      art?.style.removeProperty('--lift');
     });
   }
   document.querySelectorAll('[data-glint]').forEach(surface => reflect(surface));
   const artHosts = document.querySelectorAll('[data-section-art]');
   if (artHosts.length) {
-    import('/js/section-art.js').then(({ illustrate }) => {
+    import('/js/section-art.js' + revision).then(({ illustrate }) => {
       const refresh = plate => {
         if (plate.offsetWidth) {
           try { makeLens(plate); } catch {}

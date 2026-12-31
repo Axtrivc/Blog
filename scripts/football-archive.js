@@ -303,6 +303,7 @@ function localCrest(id) {
   return fs.existsSync(nodePath.join(hexo.source_dir, relative)) ? route(relative) : '';
 }
 hexo.extend.helper.register('football_crest', localCrest);
+hexo.extend.helper.register('followed_crest', slug => localCrest(followed.find(team => team[1] === slug)?.[0]));
 
 function localCrests() {
   try {

@@ -168,6 +168,7 @@
   const top = document.querySelector('[data-site-top]');
   if (top) {
     const valley = document.querySelector('[data-hero-card]');
+    const still = document.getElementById('heroStill');
     const labels = [...top.querySelectorAll('.wordmark, .nav-links a, .site-actions button')];
     const overlays = valley ? [...valley.querySelectorAll('.hero-caption, .hero-meta, .hero-motion')] : [];
     let ticking = false;
@@ -178,19 +179,42 @@
       const rect = valley.getBoundingClientRect();
       const barHeight = top.offsetHeight;
       const crossing = rect.top < barHeight && rect.bottom > 0;
+      // 双栏时导航下方同时有河谷和文字。柔化层从卡片右缘开始，避开河面的细节。
+      const edge = crossing ? Math.round(rect.right) + 'px' : '';
+      if (top.style.getPropertyValue('--reading-edge') !== edge) top.style.setProperty('--reading-edge', edge);
       const swept = crossing && overlays.map(item => item.getBoundingClientRect().top < barHeight + 12);
+      const night = document.documentElement.dataset.theme === 'dark';
+      // 静态封面按 cover 裁切，实时场景按卡片高度投影。用同一坐标系估计亮天空的范围。
+      const frameH = still?.classList.contains('is-shown') && still.naturalWidth
+        ? Math.max(rect.height, rect.width * still.naturalHeight / still.naturalWidth) : rect.height;
+      const frameTop = rect.top - (frameH - rect.height) * (innerWidth < 768 ? .40 : .38);
+      let split, cut;
       const over = crossing ? labels.map(label => {
         const box = label.getBoundingClientRect();
         const x = box.left + box.width / 2;
         const y = box.top + box.height / 2;
-        if (!box.width || x < rect.left || x > rect.right || y < rect.top || y > rect.bottom) return false;
-        const sceneY = (y - rect.top) / rect.height;
-        const sceneX = (x - rect.left) / rect.width;
-        return document.documentElement.dataset.theme === 'dark' ||
-          sceneY < .27 || sceneY > .52 || sceneX < .29 || sceneX > .84;
+        if (!box.width || x < rect.left || box.left >= rect.right || y < rect.top || y > rect.bottom) return false;
+        const sceneY = (y - frameTop) / frameH;
+        const sceneX = (x - rect.left - rect.width / 2) / frameH;
+        const ridge = Math.min(.51, .57 - .58 * Math.abs(sceneX - .06));
+        const dim = night || sceneY < .245 || sceneY > ridge || sceneX < -.36;
+        if (dim && !night && box.right > rect.right && label.parentElement.matches('.nav-links')) {
+          // 镜心放大后边界也会向外偏移。与 glass-maps 的水平采样倍率保持一致。
+          const nav = label.parentElement;
+          const lens = nav.getBoundingClientRect();
+          const offset = rect.right - lens.left - lens.width / 2;
+          const refracts = getComputedStyle(nav).backdropFilter?.includes('url(');
+          cut = rect.right - box.left + (refracts ? offset * 8 / (lens.width - 8) : 0);
+          split = label;
+        }
+        return x <= rect.right && dim;
       }) : [];
       top.toggleAttribute('data-scenic', crossing);
-      labels.forEach((label, i) => label.toggleAttribute('data-over-valley', !!over[i]));
+      labels.forEach((label, i) => {
+        label.toggleAttribute('data-over-valley', !!over[i]);
+        if (label.toggleAttribute('data-split', label === split)) label.style.setProperty('--cut', cut + 'px');
+        else label.style.removeProperty('--cut');
+      });
       overlays.forEach((item, i) => item.toggleAttribute('data-swept', crossing && swept[i]));
     };
     addEventListener('scroll', () => {
@@ -199,6 +223,9 @@
     if (valley) {
       addEventListener('resize', mark);
       addEventListener('themechange', mark);
+      still?.addEventListener('load', mark);
+      still?.addEventListener('transitionend', mark);
+      if (typeof ResizeObserver === 'function') new ResizeObserver(mark).observe(valley);
     }
     mark();
   }
