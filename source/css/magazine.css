@@ -248,8 +248,9 @@ h1, h2, h3, p, ol, ul, dl, dd, figure { margin: 0; }
 .site-top[data-scrolled]::before {
   content: ""; position: absolute; inset: 0 0 -10px var(--reading-edge, 0px); z-index: -1; pointer-events: none;
   -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
-  background: color-mix(in srgb, var(--bg) 42%, transparent);
-  mask-image: linear-gradient(#000 55%, transparent);
+  /* 即使设备不合成背景模糊，滚过来的正文和队徽也不会与控件重叠。 */
+  background: color-mix(in srgb, var(--bg) 88%, transparent);
+  mask-image: linear-gradient(#000 60%, transparent);
 }
 .site-top[data-scrolled] .wordmark { text-shadow: 0 0 4px var(--bg), 0 0 10px var(--bg); }
 .site-nav {
