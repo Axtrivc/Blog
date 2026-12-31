@@ -1,7 +1,7 @@
 {
  "v": 1,
  "slug": "arsenal",
- "updated": "2026-12-31T04:26:35+08:00",
+ "updated": "2026-12-31T10:51:26+08:00",
  "current": "2026-27",
  "seasons": {
   "2026-27": {
@@ -458,6 +458,24 @@
      "ga": 1,
      "result": "D",
      "link": "https://www.espn.com/soccer/match/_/gameId/401878735/arsenal-crystal-palace"
+    },
+    {
+     "id": "401879191",
+     "date": "2026-12-30T19:30Z",
+     "comp": "eng.1",
+     "comp_zh": "英超",
+     "round": "",
+     "home": false,
+     "opp": {
+      "id": "370",
+      "name": "富勒姆",
+      "name_en": "Fulham",
+      "abbr": "FUL"
+     },
+     "gf": 2,
+     "ga": 1,
+     "result": "W",
+     "link": "https://www.espn.com/soccer/match/_/gameId/401879191/arsenal-fulham"
     }
    ]
   }

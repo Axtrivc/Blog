@@ -1,7 +1,7 @@
 {
  "v": 1,
  "slug": "manutd",
- "updated": "2026-12-31T04:26:35+08:00",
+ "updated": "2026-12-31T10:51:26+08:00",
  "current": "2026-27",
  "seasons": {
   "2026-27": {
@@ -332,6 +332,24 @@
      "ga": 0,
      "result": "W",
      "link": "https://www.espn.com/soccer/match/_/gameId/401879195/nottingham-forest-manchester-united"
+    },
+    {
+     "id": "401879188",
+     "date": "2026-12-30T19:30Z",
+     "comp": "eng.1",
+     "comp_zh": "英超",
+     "round": "",
+     "home": true,
+     "opp": {
+      "id": "366",
+      "name": "桑德兰",
+      "name_en": "Sunderland",
+      "abbr": "SUN"
+     },
+     "gf": 2,
+     "ga": 0,
+     "result": "W",
+     "link": "https://www.espn.com/soccer/match/_/gameId/401879188/sunderland-manchester-united"
     }
    ]
   }
