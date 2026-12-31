@@ -10,9 +10,15 @@ categories:
 
 > 🆓 免费薅羊毛日报 · 记录当天新发现的免费 VPS / GPU / AI 额度 / 域名 / 工具试用。部分条目尚未实际验证，领取前请自行核对是否需要绑卡或手机验证；免费规则随时可能变化，以官网为准。
 
-今日新增 **40** 条。
+今日新增 **68** 条。
 
 ## 云主机
+
+### Ghostdock Cloud 免费试用3天 2核4G/40GiB（免绑卡）
+
+Cloud 试用3 天免绑卡；Free 仅自有服务器+5 静态站 最新：口径纠正（2026-12-30 官网/官方文档核实）：Ghostdock Cloud 不是长期免费云主机。Free 档长期免费但只含连接1 台自有服务器+5 个静态站+2 名成员，不含 Cloud VM；
+
+🔍 跟进中 · 来源：@NkaNkOMG · [官网](https://ghostdock.ai/vms)
 
 ### Docker sbx flex 免费档 $50 云沙箱计算额度（须绑卡）
 
@@ -43,6 +49,12 @@ categories:
 @gaoyy9 15:19 帖称 777 云免费 4 核8G 美国服务器、独立 IP、300G 流量，2027-01-10 会被收回，需实名认证。官网入口在帖子短链里未走，网页搜索未找到该服务的官方页面独立核实（规格/期限/绑卡要求均未核实）。实名门，按规矩未注册、未实名。花费 $0。
 
 🔍 跟进中 · 到期：2027-01-10 · 来源：@gaoyy9
+
+### 逊梦云公益免费云电脑 8核8G/50G（注册邮箱验证码故障）
+
+8 核8G/50G SSD，帖称仅剩40 台；时长、绑卡、实名门未核实 最新：19:33 同账号称注册环节卡住、剩余量与显示不一致。Linux.do 同日话题有多人称领到，也有多人称邮箱验证码发送失败（QQ/Gmail/126/Hotmail 均有失败报告），另有回复称管理员权限需付费、时长不明。未找到可独立核实的官网定价/条款页，未走帖子短链，未注册、未领取，花费$0。
+
+🔍 跟进中 · 来源：@gaoyy9
 
 ## 免费主机
 
@@ -88,6 +100,36 @@ categories:
 
 🔍 跟进中 · 来源：@MengRobin146940（免费域名组）
 
+### Hashnode Free 免费开发者博客（hashnode.dev 子域名）
+
+发现（@JMkernt）。多家引官网定价核实：Free $0 无时限，1 个 publication、hashnode.dev 子域名、文章不限、Markdown 编辑器/评论/基础分析；自定义域名与 GraphQL API 须 Pro $5/月/席位，帖中「自己域名下运行」免费说法不成立。免费档免绑卡。未注册。
+
+🔍 跟进中 · 来源：@JMkernt（X）
+
+### OpenPush 每应用10万MAU永久免费推送（早期访问邀请制）
+
+发现（@naiwarun 汇总）。官网核实：免费至每应用100,000 MAU、免绑卡、含全部推送功能+每月10,000 OpenTokens；早期访问分批邀请，须自备 APNs/FCM 凭据。未申请，花费$0。
+
+🔍 跟进中 · 来源：@naiwarun · [官网](https://www.openpush.ai/)
+
+### AxisNow Edge Starter 免费边缘控制台（10域名）
+
+发现（@naiwarun 汇总）。官网定价核实：Starter 免费、最多10 个域名、1 天活动日志；数据面跑在自有节点，底层服务器/CDN 费用自理，Beta 条款限内部测试评估。未注册，花费$0。
+
+🔍 跟进中 · 来源：@naiwarun · [官网](https://www.axisnow.io/pricing)
+
+### Qoddi 前3个静态站免费（绑卡验证门）
+
+发现（@JMkernt）。官网定价页核实：前3 个静态站免费、Git 部署、无限带宽/成员，更多静态站$3/月/个，动态应用$6/月起；但账号验证须信用卡/借记卡（含仅用免费站）、预付卡不收。绑卡门，未注册。
+
+🔍 跟进中 · 来源：@JMkernt · [官网](https://qoddi.com/pricing/)
+
+### Share HTML 匿名免费单文件 HTML 托管 365 天
+
+@zhenjiazhou 帖。GitHub README 核实：sharehtml.dev 匿名上传单文件 HTML 得沙箱预览链接，匿名保留 365 天，免登录 POST /api/shares；管理/删除需 Supabase magic-link 登录。未上传，花费$0。
+
+🔍 跟进中 · 来源：@zhenjiazhou · [官网](https://github.com/lifeodyssey/share-html)
+
 ## 免费域名
 
 ### SiteDetour Free 单域名 HTTPS 重定向免绑卡
@@ -101,6 +143,12 @@ categories:
 多家引官网定价核实：Free $0 覆盖 5 域名、每域名 1000 条记录、最低 TTL 15 分钟；官网记录/查询上限说法自相矛盾（表格有上限、功能文案称无限），免费档是否绑卡未公布，付费档试用须绑卡。未注册。
 
 🔍 跟进中 · 来源：@JMkernt
+
+### ClouDNS Free DNS 永久免费解析（1 zone/50 记录/每月 50 万次查询）
+
+发现（@JMkernt 帖）。多家引官网定价核实：Free DNS 永久免费，1 个 DNS zone、50 条记录、每月 500K 查询、1 个动态 DNS 主机名、1 个邮件转发、4 台单播服务器；无 Anycast/DNSSEC/API/故障转移，绑卡要求未核实。未注册，花费 $0。帖子短链未走。
+
+🔍 跟进中 · 来源：@JMkernt（X 免费域名组）
 
 ## 试用额度
 
@@ -182,6 +230,84 @@ X 发现（@JMkernt 帖称 14 天免费试用）。多家引官网定价核实�
 
 🔍 跟进中 · 来源：@lizi4512 · [官网](https://x.com/lizi4512/status/2138188815688962171)
 
+### Zotero Assistant 基础免费+14天全功能试用
+
+@heyyunqi 帖；第三方收录核实：hesperos-lab/zotero-assistant，基础功能（期刊分区/PDF 划词翻译）永久免费免登录，高级功能 14 天全功能试用无需绑卡，试用后 Pro ¥35/月起；需 Zotero 7+ 与本地桌面协同引擎（Win x64/Apple 芯片 Mac）。未下载未安装。
+
+🔍 跟进中 · 来源：@heyyunqi · [官网](https://x.com/heyyunqi/status/2138185715175350694)
+
+### Sophnet 手机号注册得 130 元额度
+
+@fanfankp 汇总帖第11 条：手机号注册得130 元站内额度，模型名单与有效期未公布。手机号验证门，未注册；官网未独立核实该130 元口径（搜索只核到平台存在与免费体验说法）。
+
+🔍 跟进中 · 来源：@fanfankp · [官网](https://x.com/fanfankp/status/2138184622328402047)
+
+### Mossdive 内测（MosMos macOS，邀请码门）
+
+发现（@yyyole）。模思智能全双工桌面智能体，看屏+语音+操控 Mac，已上线 MosMos macOS 桌面端内测，内测需邀请码（帖称可私信拿、数量有限）；多家报道引官方发布核实。未私信、未领取邀请码、未下载。花费 $0。
+
+🔍 跟进中 · 来源：@yyyole
+
+### 昇腾算子挑战赛 S10 华为云代金券 300 元×5（实名门）
+
+发现（@LanzhiAI）。Linux.do 实测帖核实：每队每次 300 元华为云代金券、最多 5 次、仅队长申请，报名截止 2027-02-01 12:00；须手机号登录昇腾社区+实名认证+建队+传团队截图审核，约 2 个工作日下发。实名门，未报名、未申请。花费 $0。
+
+🔍 跟进中 · 到期：2027-02-01 · 来源：@LanzhiAI
+
+### GPTZZZ 跨年新人 6 刀站内额度（回帖领）
+
+发现（@feizoouu6 汇总）。Linux.do 活动帖核实：第三方 API 中转站，注册后回帖留站内用户名领 6 刀站内额度（￥1 充 1 刀口径）、不用充值不用进群，活动至 2027-01-06 18:00；另有盖楼抽奖。第三方中转稳定性/模型真实性未实测。未注册、未回帖。花费 $0。
+
+🔍 跟进中 · 到期：2027-01-06 · 来源：@feizoouu6
+
+### 飓星API 进群 5 刀+顶帖 3 刀站内额度
+
+发现（@feizoouu6 汇总）。Linux.do 活动帖核实：第三方 API 中转站，进 QQ 群领 5 刀、顶帖送 3 刀站内赠金（仅站内使用不可提现），元旦另有消费返赠金专场（须消耗实付本金）。未注册、未进群、未顶帖。花费 $0。
+
+🔍 跟进中 · 来源：@feizoouu6
+
+### 优刻得 AstraFlow 星图新客 ¥25 算力金（实名门）
+
+新客实名领¥25 算力金；200+模型 API，实名门 最新：帖称新客实名领¥25 星力卡/算力金，可抵 DeepSeek/Qwen/Kimi/GLM/MiniMax 等模型 API。多家2026 年12 月引 UCloud 官网活动页核实：AstraFlow 星图为优刻得大模型聚合平台，注册并实名认证可领25 元算力金，限新客、名额/适用模型以活动页为准。
+
+🔍 跟进中 · 来源：@q970270495 · [官网](https://www.ucloud.cn/site/active/astraflow)
+
+### BigDataCloud API 永久免费档（IP地理每月1万次免绑卡）
+
+发现（@naiwarun 汇总）。官网定价页核实：Base 免费、免绑卡，IP Geolocation 每月10k 次、Reverse Geocoding 每月50k 次，各 API 包均有免费档；超额 pay-as-you-go 须主动开启，勿开。未注册，花费$0。
+
+🔍 跟进中 · 来源：@naiwarun · [官网](https://www.bigdatacloud.com/pricing)
+
+### Datalab 文档解析新号一次性额度（工作邮箱$10/个人$5免绑卡）
+
+发现（@PixelFoxDaily）。官方计费文档核实：新号一次性额度，工作邮箱注册$10、个人邮箱$5，免绑卡、不过期；再加卡各多$10/$5（绑卡门不走）。旧口径每月$20/$10 已变更，以官方文档为准。未注册，花费$0。
+
+🔍 跟进中 · 来源：@PixelFoxDaily · [官网](https://docs.datalab.to/platform/billing)
+
+### Meta One Max 免费试用（帖称1个月、核实为7天定向）
+
+发现（@routeking_帖称52,000 日元/月档送1 个月）。多家核实：Max 约$499/月，Advanced/Expert/Max 公开试用为7 天、到期自动转付费、资格按账号灰度，1 个月说法未独立核实。须本人 Meta 账号查看资格，未开通，花费$0。
+
+🔍 跟进中 · 来源：@routeking_
+
+### Inkbox Free 3个Agent身份+邮箱+50小时云电脑（一次性）
+
+发现（@LiamZain43 汇总帖）。官网定价页核实：Free $0 无时限，3 个 agent 身份各带邮箱收件箱、共享 iMessage、30 分钟一次性通话、1 台 Small 云电脑50 小时一次性+2GB 流量；专属电话号码须 Developer $25/月起。免费档是否绑卡官网定价页未明说，未注册未领取。
+
+🔍 跟进中 · 来源：@LiamZain43 · [官网](https://inkbox.ai/pricing)
+
+### Antseed P2P 推理网络 100+ 免费模型免账号
+
+@k620062 帖称免注册免绑卡一行配置调 DeepSeek/GLM/Qwen/Gemma。官网博客核实：100+ 免费模型/服务（含 DeepSeek V4.1 Flash、Qwen 3 235B、GLM 5.3 Flash）、无账号注册；其余模型按次付费（卡/Apple Pay/USDC）。P2P 公共路由只适合公开数据，私有代码勿喂。未下载未接入，花费$0。
+
+🔍 跟进中 · 来源：@k620062 · [官网](https://antseed.com/blog/funding-the-open-intelligence-network/)
+
+### Tabbit AI 浏览器老用户 14 天 Pro（帖称 12-31 前注册账户自动到账）
+
+发现（@jinglian 帖称：2026-12-31 前注册账户免费送 14 天 Pro、免绑卡自动到账，新增 Plus $15/月、Max $100/月）。网页核实到 Tabbit 官方有 Free/Standard/Pro 三档，但 14 天 Pro 老用户活动未在官方页独立核实到，以帖子说法为准、未实测。国内版走美团账号（手机号门）。未注册未下载，花费 $0。帖子短链未走。
+
+🔍 跟进中 · 到期：2026-12-31 · 来源：@jinglian（X 白嫖/免费 AI 额度组）
+
 ## 其他
 
 ### Epic 限免《The Survivalists》原价 $24.99
@@ -261,6 +387,48 @@ X 发现（@cc6pazpo 汇总帖）。官方文档核实：每 Cloudflare 账号�
 X 发现（@cc6pazpo 汇总帖）。官方文档核实：Observability Free 含每天 0.5GB 摄入、7 天保留，超限停摄入不收费；Monitors（Beta）在 Observability>Alerts>Monitors，按 SQL 查询阈值/异常/SLO 告警，邮件通知全档可用。须本人 Cloudflare 账号配置，未开通，花费 $0。
 
 🔍 跟进中 · 来源：@cc6pazpo
+
+### Raea 0.3 免费免账号本地渲染引擎
+
+@TeaMirror 帖；官方 README/文档核实：免费、无需账号/API key，本地 GPU 渲染视频/动效/3D/游戏，Claude Code/Codex 可调，FSL-1.1-ALv2（禁做竞品，两年后转 Apache 2.0），0.3 不兼容 0.2 项目。未下载未安装（curl 安装脚本未执行）。
+
+🔍 跟进中 · 来源：@TeaMirror · [官网](https://x.com/TeaMirror/status/2138192539589173315)
+
+### Roque 免费桌面应用（27 Agent 共享记忆）
+
+发现。Product Hunt 官方页核实：免费桌面应用，27 个编码 Agent 同一工作台共享仓库 Markdown 记忆（仅 5 个实测、其余按文档接入），自带 CLI 与登录、无 Roque 账号，macOS/Windows/Linux 有下载（Windows 未签名）。免费的是工作台，原订阅额度照算。未下载。花费 $0。
+
+🔍 跟进中 · 来源：@404latitude
+
+### Samsung Remote Test Lab 每天 20 credits 远程真机
+
+发现（@EnoTZ2009）。三星开发者官网核实：Samsung Developer 会员免费，每天 20 credits、1 credit=15 分钟（约 5 小时），单次预约最少 30 分钟、无 SIM 卡（电话/短信不可用），机型空位看当天。须注册 Samsung Developer 账号。未注册、未预约。
+
+🔍 跟进中 · 来源：@EnoTZ2009（X） · [官网](https://developer.samsung.com/remotetestlab/document/about-remote-test-lab.html)
+
+### ATAS Start 永久免费版（期货数据延迟15分钟）
+
+Start €0 免绑卡；期货数据延迟15 分钟，14 天付费试用须绑卡/PayPal 最新：多家2026 年12 月引 ATAS 官网定价页核实：Start 为€0、免绑卡、无时限，含 Footprint/Volume Profile 等核心订单流视图、单图最多3 指标、2 个品种、实时加密数据；期货/股票实时数据须 Pro/Ultra，Start 期货延迟15 分钟，不能用于实盘。
+
+🔍 跟进中 · 来源：@Brownpopcool
+
+### Quixel Megascans 全库免费（Fab，含Megaplants）
+
+Fab 上全库免费，须 Epic 账号领取；Fab Standard License 最新：Quixel 官方2026-11-05 公告：完整 Megascans 库在 Fab 免费，条款更新后可用于 AI 模型训练；多家12 月核实约23,000 个3D 模型/材质/贴花/植被资产、Megaplants 亦免费、无公布截止日。
+
+🔍 跟进中 · 来源：@cyberde05 · [官网](https://quixel.com/news/update-megascans-are-going-free-again)
+
+### Gemini Certified Educator 免费考试证书（有效期3年）
+
+发现（@halfxai）。Google 官方 FAQ 核实：注册免费、选择题、报名后14 天内开考、开考后2 小时、证书有效期3 年，面向 K-12 教育者、无正式先决条件。须本人 Google 账号报名，未报名（不替考），花费$0。板上另有大学学生版 id1778。
+
+🔍 跟进中 · 来源：@halfxai · [官网](https://support.google.com/googleforeducation/answer/16561655)
+
+### iZotope Trash 完整版限免（日本活动至2027-01-03）
+
+发现（@naiwarun 汇总）。多家核实：原价$99 完整版（非 Lite），iZotope 日本代理活动至2027-01-03 23:59 JST、授权发完可提前结束，官方限日本、海外有人领到但不保证；填邮箱表单发序列号，iCloud/Hotmail/Outlook 可能被拦。未领取，花费$0。
+
+🔍 跟进中 · 到期：2027-01-03 · 来源：@naiwarun
 
 ---
 
