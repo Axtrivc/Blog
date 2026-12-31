@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-31T11:03:21+08:00",
+ "updated": "2026-12-31T20:42:59+08:00",
  "slug": "arsenal",
  "id": "359",
  "name": "阿森纳",
@@ -890,7 +890,7 @@
    "short": "D. Raya",
    "jersey": "1",
    "pos": "G",
-   "apps": 17,
+   "apps": 18,
    "goals": 0,
    "assists": 0,
    "yellow": 1,
@@ -942,7 +942,7 @@
    "short": "G. Magalhães",
    "jersey": "6",
    "pos": "D",
-   "apps": 17,
+   "apps": 18,
    "goals": 2,
    "assists": 1,
    "yellow": 3,
@@ -968,7 +968,7 @@
    "short": "E. Konsa",
    "jersey": "15",
    "pos": "D",
-   "apps": 13,
+   "apps": 14,
    "goals": 1,
    "assists": 0,
    "yellow": 1,
@@ -981,10 +981,10 @@
    "short": "J. Timber",
    "jersey": "12",
    "pos": "D",
-   "apps": 12,
+   "apps": 13,
    "goals": 1,
    "assists": 0,
-   "yellow": 2,
+   "yellow": 3,
    "red": 0,
    "injured": false
   },
@@ -1002,6 +1002,19 @@
    "injured": false
   },
   {
+   "id": "292062",
+   "name": "Piero Hincapié",
+   "short": "P. Hincapié",
+   "jersey": "5",
+   "pos": "D",
+   "apps": 12,
+   "goals": 2,
+   "assists": 0,
+   "yellow": 0,
+   "red": 0,
+   "injured": false
+  },
+  {
    "id": "241077",
    "name": "Ben White",
    "short": "B. White",
@@ -1015,25 +1028,12 @@
    "injured": false
   },
   {
-   "id": "292062",
-   "name": "Piero Hincapié",
-   "short": "P. Hincapié",
-   "jersey": "5",
-   "pos": "D",
-   "apps": 11,
-   "goals": 1,
-   "assists": 0,
-   "yellow": 0,
-   "red": 0,
-   "injured": false
-  },
-  {
    "id": "277385",
    "name": "William Saliba",
    "short": "W. Saliba",
    "jersey": "2",
    "pos": "D",
-   "apps": 3,
+   "apps": 4,
    "goals": 0,
    "assists": 0,
    "yellow": 1,
@@ -1098,7 +1098,7 @@
    "short": "M. Ødegaard",
    "jersey": "8",
    "pos": "M",
-   "apps": 17,
+   "apps": 18,
    "goals": 5,
    "assists": 2,
    "yellow": 1,
@@ -1111,7 +1111,7 @@
    "short": "D. Rice",
    "jersey": "41",
    "pos": "M",
-   "apps": 16,
+   "apps": 17,
    "goals": 0,
    "assists": 6,
    "yellow": 2,
@@ -1137,7 +1137,7 @@
    "short": "B. Guimarães",
    "jersey": "39",
    "pos": "M",
-   "apps": 14,
+   "apps": 15,
    "goals": 3,
    "assists": 0,
    "yellow": 2,
@@ -1150,7 +1150,7 @@
    "short": "E. Eze",
    "jersey": "10",
    "pos": "M",
-   "apps": 14,
+   "apps": 15,
    "goals": 2,
    "assists": 0,
    "yellow": 0,
@@ -1163,7 +1163,7 @@
    "short": "M. Zubimendi",
    "jersey": "36",
    "pos": "M",
-   "apps": 8,
+   "apps": 9,
    "goals": 0,
    "assists": 0,
    "yellow": 0,
@@ -1215,9 +1215,9 @@
    "short": "K. Havertz",
    "jersey": "29",
    "pos": "F",
-   "apps": 17,
+   "apps": 18,
    "goals": 7,
-   "assists": 1,
+   "assists": 2,
    "yellow": 1,
    "red": 0,
    "injured": false
@@ -1228,9 +1228,9 @@
    "short": "N. Madueke",
    "jersey": "20",
    "pos": "F",
-   "apps": 14,
+   "apps": 15,
    "goals": 2,
-   "assists": 0,
+   "assists": 1,
    "yellow": 3,
    "red": 0,
    "injured": false
@@ -1241,8 +1241,8 @@
    "short": "C. Tzolis",
    "jersey": "17",
    "pos": "F",
-   "apps": 13,
-   "goals": 1,
+   "apps": 14,
+   "goals": 2,
    "assists": 2,
    "yellow": 3,
    "red": 0,
@@ -1254,7 +1254,7 @@
    "short": "V. Gyökeres",
    "jersey": "14",
    "pos": "F",
-   "apps": 13,
+   "apps": 14,
    "goals": 0,
    "assists": 1,
    "yellow": 1,
@@ -1280,7 +1280,7 @@
    "short": "M. Dowman",
    "jersey": "56",
    "pos": "F",
-   "apps": 6,
+   "apps": 7,
    "goals": 0,
    "assists": 0,
    "yellow": 1,
@@ -1318,14 +1318,14 @@
   {
    "name": "Kai Havertz",
    "goals": 7,
-   "assists": 1,
-   "apps": 17
+   "assists": 2,
+   "apps": 18
   },
   {
    "name": "Martin Ødegaard",
    "goals": 5,
    "assists": 2,
-   "apps": 17
+   "apps": 18
   },
   {
    "name": "Bukayo Saka",
@@ -1337,16 +1337,46 @@
    "name": "Bruno Guimarães",
    "goals": 3,
    "assists": 0,
-   "apps": 14
+   "apps": 15
   },
   {
-   "name": "Gabriel Magalhães",
+   "name": "Christos Tzolis",
    "goals": 2,
-   "assists": 1,
-   "apps": 17
+   "assists": 2,
+   "apps": 14
   }
  ],
  "news": [
+  {
+   "title": "Arsenal wonderkid Max Dowman celebrates 17th birthday with first pro deal",
+   "title_en": "Arsenal wonderkid Max Dowman celebrates 17th birthday with first pro deal",
+   "summary": "Max Dowman celebrated his 17th birthday on Thursday by signing his first professional contract with Arsenal, the club have confirmed.",
+   "link": "https://www.espn.com/soccer/story/_/id/50928361/arsenal-max-dowman-contract",
+   "image": "https://a.espncdn.com/photo/2026/0818/r1703351_1296x729_16-9.jpg",
+   "published": "2026-12-31T12:02:59Z",
+   "source": "ESPN",
+   "english": true
+  },
+  {
+   "title": "Man United, Harry Maguire wrongly awarded penalty against Arsenal - PL panel",
+   "title_en": "Man United, Harry Maguire wrongly awarded penalty against Arsenal - PL panel",
+   "summary": "Manchester United should not have been awarded a penalty in their defeat at Arsenal, the Premier League Key Match Incidents (KMI) Panel has unanimously ruled.",
+   "link": "https://www.espn.com/soccer/story/_/id/50928275/man-united-harry-maguire-arsenal-penalty",
+   "image": "https://a.espncdn.com/photo/2026/1220/r1762412_1296x729_16-9.jpg",
+   "published": "2026-12-31T11:15:46Z",
+   "source": "ESPN",
+   "english": true
+  },
+  {
+   "title": "Mikel Arteta after Arsenal fan chants: Myles Lewis-Skelly absence related to 'form'",
+   "title_en": "Mikel Arteta after Arsenal fan chants: Myles Lewis-Skelly absence related to 'form'",
+   "summary": "Mikel Arteta has said that Myles Lewis-Skelly's continued absence from the Arsenal squad is related to \"form\" after Gunners fans sang the player's name during the 2-1 win at Fulham.",
+   "link": "https://www.espn.com/soccer/story/_/id/50924034/mikel-arteta-myles-lewis-skelly-arsenal",
+   "image": "https://a.espncdn.com/photo/2026/1230/r1765877_1296x729_16-9.jpg",
+   "published": "2026-12-31T07:17:52Z",
+   "source": "ESPN",
+   "english": true
+  },
   {
    "title": "转会传闻、新闻：多家英超俱乐部关注扎伊尔-埃梅里",
    "title_en": "Transfer rumors, news: Several Premier League clubs eye move for Zaïre-Emery",
@@ -1364,36 +1394,6 @@
    "link": "https://www.espn.com/video/clip/_/id/50923819/walcott-explains-how-arteta-correcting-arsenal-mistake-wenger-era",
    "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1230/dm_261230_Walcott_explains_how_Arteta_is_correcting_an_Arsenal_mistake_from_the_Wenger_era/dm_261230_Walcott_explains_how_Arteta_is_correcting_an_Arsenal_mistake_from_the_Wenger_era.jpg",
    "published": "2026-12-30T23:03:26Z",
-   "source": "ESPN",
-   "english": false
-  },
-  {
-   "title": "大卫·拉亚 (David Raya) 解释了克里斯托·佐利斯 (Christos Tzolis) 在阿森纳获胜中的精彩传球",
-   "title_en": "David Raya explains sensational throw for Christos Tzolis goal in Arsenal win",
-   "summary": "大卫·拉亚（David Raya）详细介绍了他在为阿森纳对阵富勒姆的制胜进球将球传向前场之前的思考过程。",
-   "link": "https://www.espn.com/soccer/story/_/id/50923437/arsenal-fulham-david-raya-tzolis-premier-league",
-   "image": "https://a.espncdn.com/photo/2026/1230/r1765847_1296x729_16-9.jpg",
-   "published": "2026-12-30T22:17:16Z",
-   "source": "ESPN",
-   "english": false
-  },
-  {
-   "title": "大卫·拉亚精彩传球后，阿森纳扩大英超领先优势，击败富勒姆",
-   "title_en": "Arsenal extend Premier League lead, edge Fulham after brilliant David Raya throw",
-   "summary": "周三晚上，阿森纳在克雷文小屋以2-1击败富勒姆，将他们在英超积分榜上的领先优势扩大到6分。",
-   "link": "https://www.espn.com/soccer/story/_/id/50922932/arsenal-fulham-david-raya-premier-league",
-   "image": "https://a.espncdn.com/photo/2026/1230/r1765822_1296x729_16-9.jpg",
-   "published": "2026-12-30T22:50:43Z",
-   "source": "ESPN",
-   "english": false
-  },
-  {
-   "title": "一月转会窗口预览：欧洲大俱乐部需要什么？",
-   "title_en": "January transfer window preview: What do Europe's big clubs need?",
-   "summary": "欧洲冬季转会窗口将于一月开启，那么顶级俱乐部有什么计划呢？谁进来？谁会去？",
-   "link": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona",
-   "image": "https://a.espncdn.com/photo/2026/1130/r1753492_1296x729_16-9.jpg",
-   "published": "2026-12-30T10:57:55Z",
    "source": "ESPN",
    "english": false
   }

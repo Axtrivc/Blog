@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-31T11:03:21+08:00",
+ "updated": "2026-12-31T20:42:59+08:00",
  "slug": "manutd",
  "id": "360",
  "name": "曼联",
@@ -890,7 +890,7 @@
    "short": "S. Lammens",
    "jersey": "1",
    "pos": "G",
-   "apps": 17,
+   "apps": 18,
    "goals": 0,
    "assists": 0,
    "yellow": 0,
@@ -942,7 +942,7 @@
    "short": "D. Dalot",
    "jersey": "2",
    "pos": "D",
-   "apps": 17,
+   "apps": 18,
    "goals": 0,
    "assists": 1,
    "yellow": 2,
@@ -955,7 +955,7 @@
    "short": "H. Maguire",
    "jersey": "5",
    "pos": "D",
-   "apps": 16,
+   "apps": 17,
    "goals": 0,
    "assists": 0,
    "yellow": 6,
@@ -968,10 +968,23 @@
    "short": "P. Dorgu",
    "jersey": "13",
    "pos": "D",
-   "apps": 13,
+   "apps": 14,
    "goals": 1,
    "assists": 2,
-   "yellow": 2,
+   "yellow": 3,
+   "red": 0,
+   "injured": false
+  },
+  {
+   "id": "167127",
+   "name": "Luke Shaw",
+   "short": "L. Shaw",
+   "jersey": "23",
+   "pos": "D",
+   "apps": 12,
+   "goals": 1,
+   "assists": 1,
+   "yellow": 3,
    "red": 0,
    "injured": false
   },
@@ -1002,15 +1015,15 @@
    "injured": false
   },
   {
-   "id": "167127",
-   "name": "Luke Shaw",
-   "short": "L. Shaw",
-   "jersey": "23",
+   "id": "239350",
+   "name": "Noussair Mazraoui",
+   "short": "N. Mazraoui",
+   "jersey": "3",
    "pos": "D",
-   "apps": 11,
-   "goals": 1,
+   "apps": 10,
+   "goals": 0,
    "assists": 1,
-   "yellow": 2,
+   "yellow": 1,
    "red": 0,
    "injured": false
   },
@@ -1024,19 +1037,6 @@
    "goals": 0,
    "assists": 0,
    "yellow": 2,
-   "red": 0,
-   "injured": false
-  },
-  {
-   "id": "239350",
-   "name": "Noussair Mazraoui",
-   "short": "N. Mazraoui",
-   "jersey": "3",
-   "pos": "D",
-   "apps": 9,
-   "goals": 0,
-   "assists": 1,
-   "yellow": 1,
    "red": 0,
    "injured": false
   },
@@ -1111,8 +1111,8 @@
    "short": "B. Fernandes",
    "jersey": "8",
    "pos": "M",
-   "apps": 16,
-   "goals": 7,
+   "apps": 17,
+   "goals": 8,
    "assists": 5,
    "yellow": 4,
    "red": 0,
@@ -1124,7 +1124,7 @@
    "short": "Y. Tielemans",
    "jersey": "18",
    "pos": "M",
-   "apps": 16,
+   "apps": 17,
    "goals": 2,
    "assists": 1,
    "yellow": 1,
@@ -1137,7 +1137,7 @@
    "short": "K. Mainoo",
    "jersey": "37",
    "pos": "M",
-   "apps": 14,
+   "apps": 15,
    "goals": 0,
    "assists": 1,
    "yellow": 1,
@@ -1150,10 +1150,10 @@
    "short": "A. Santos",
    "jersey": "17",
    "pos": "M",
-   "apps": 12,
+   "apps": 13,
    "goals": 0,
    "assists": 0,
-   "yellow": 4,
+   "yellow": 5,
    "red": 0,
    "injured": false
   },
@@ -1177,6 +1177,19 @@
    "jersey": "20",
    "pos": "M",
    "apps": 4,
+   "goals": 0,
+   "assists": 0,
+   "yellow": 0,
+   "red": 0,
+   "injured": false
+  },
+  {
+   "id": "393138",
+   "name": "Tyler Fletcher",
+   "short": "T. Fletcher",
+   "jersey": "39",
+   "pos": "M",
+   "apps": 1,
    "goals": 0,
    "assists": 0,
    "yellow": 0,
@@ -1223,28 +1236,15 @@
    "injured": false
   },
   {
-   "id": "393138",
-   "name": "Tyler Fletcher",
-   "short": "T. Fletcher",
-   "jersey": "39",
-   "pos": "M",
-   "apps": 0,
-   "goals": 0,
-   "assists": 0,
-   "yellow": 0,
-   "red": 0,
-   "injured": false
-  },
-  {
    "id": "271170",
    "name": "Bryan Mbeumo",
    "short": "B. Mbeumo",
    "jersey": "19",
    "pos": "F",
-   "apps": 17,
+   "apps": 18,
    "goals": 5,
-   "assists": 1,
-   "yellow": 3,
+   "assists": 2,
+   "yellow": 4,
    "red": 0,
    "injured": false
   },
@@ -1267,7 +1267,7 @@
    "short": "J. Zirkzee",
    "jersey": "11",
    "pos": "F",
-   "apps": 13,
+   "apps": 14,
    "goals": 1,
    "assists": 0,
    "yellow": 1,
@@ -1280,9 +1280,9 @@
    "short": "M. Rashford",
    "jersey": "9",
    "pos": "F",
-   "apps": 9,
-   "goals": 1,
-   "assists": 2,
+   "apps": 10,
+   "goals": 2,
+   "assists": 3,
    "yellow": 1,
    "red": 0,
    "injured": false
@@ -1293,10 +1293,10 @@
    "short": "A. Diallo",
    "jersey": "16",
    "pos": "F",
-   "apps": 8,
+   "apps": 9,
    "goals": 0,
    "assists": 0,
-   "yellow": 0,
+   "yellow": 1,
    "red": 0,
    "injured": false
   },
@@ -1343,15 +1343,15 @@
  "scorers": [
   {
    "name": "Bruno Fernandes",
-   "goals": 7,
+   "goals": 8,
    "assists": 5,
-   "apps": 16
+   "apps": 17
   },
   {
    "name": "Bryan Mbeumo",
    "goals": 5,
-   "assists": 1,
-   "apps": 17
+   "assists": 2,
+   "apps": 18
   },
   {
    "name": "Matheus Cunha",
@@ -1360,19 +1360,59 @@
    "apps": 15
   },
   {
+   "name": "Marcus Rashford",
+   "goals": 2,
+   "assists": 3,
+   "apps": 10
+  },
+  {
    "name": "Youri Tielemans",
    "goals": 2,
    "assists": 1,
-   "apps": 16
-  },
-  {
-   "name": "Marcus Rashford",
-   "goals": 1,
-   "assists": 2,
-   "apps": 9
+   "apps": 17
   }
  ],
  "news": [
+  {
+   "title": "Manchester United's January transfer window: Budget, needs and potential exits",
+   "title_en": "Manchester United's January transfer window: Budget, needs and potential exits",
+   "summary": "Kobbie Mainoo to go? Sign Robert Lewandowski? With relegation still a real risk, Mark Ogden and Gab Marcotti debate the bold January moves that could rescue Manchester United's season.",
+   "link": "https://www.espn.com/soccer/story/_/id/50911361/manchester-united-january-transfers-signings-exits",
+   "image": "https://a.espncdn.com/photo/2026/1231/r1765900_1295x729_16-9.png",
+   "published": "2026-12-31T12:11:10Z",
+   "source": "ESPN",
+   "english": true
+  },
+  {
+   "title": "Transfer rumors, news: Manchester United want Besiktas striker Dusan Vlahovic",
+   "title_en": "Transfer rumors, news: Manchester United want Besiktas striker Dusan Vlahovic",
+   "summary": "Manchester United have ask about the availability of Besiktas striker Dusan Vlahovic. Transfer Talk has the latest.",
+   "link": "https://www.espn.com/soccer/story/_/id/50927856/transfer-rumors-news-manchester-united-vlahovic-besiktas",
+   "image": "https://a.espncdn.com/photo/2026/1218/r1761753_1296x729_16-9.jpg",
+   "published": "2026-12-31T12:10:05Z",
+   "source": "ESPN",
+   "english": true
+  },
+  {
+   "title": "Man United, Harry Maguire wrongly awarded penalty against Arsenal - PL panel",
+   "title_en": "Man United, Harry Maguire wrongly awarded penalty against Arsenal - PL panel",
+   "summary": "Manchester United should not have been awarded a penalty in their defeat at Arsenal, the Premier League Key Match Incidents (KMI) Panel has unanimously ruled.",
+   "link": "https://www.espn.com/soccer/story/_/id/50928275/man-united-harry-maguire-arsenal-penalty",
+   "image": "https://a.espncdn.com/photo/2026/1220/r1762412_1296x729_16-9.jpg",
+   "published": "2026-12-31T11:15:46Z",
+   "source": "ESPN",
+   "english": true
+  },
+  {
+   "title": "Man United achieve Premier League first with rapid climb out of relegation zone",
+   "title_en": "Man United achieve Premier League first with rapid climb out of relegation zone",
+   "summary": "Manchester United's resurgence over the festive period has seen them achieve something no English top-flight team has managed since 1910.",
+   "link": "https://www.espn.com/soccer/story/_/id/50927816/man-united-premier-league-relegation-zone",
+   "image": "https://a.espncdn.com/photo/2026/1230/r1765759_1296x729_16-9.jpg",
+   "published": "2026-12-31T08:01:03Z",
+   "source": "ESPN",
+   "english": true
+  },
   {
    "title": "奥诺哈对曼联对阵桑德兰的判罚感到震惊",
    "title_en": "Onuoha shocked by the penalty Man United were awarded vs. Sunderland",
@@ -1380,46 +1420,6 @@
    "link": "https://www.espn.com/video/clip/_/id/50924013/onuoha-shocked-penalty-man-united-were-awarded-vs-sunderland",
    "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1230/dm_261230_Onuoha_shocked_by_the_penalty_Man_United_were_awarded_vs_Sunderland/dm_261230_Onuoha_shocked_by_the_penalty_Man_United_were_awarded_vs_Sunderland.jpg",
    "published": "2026-12-30T23:33:01Z",
-   "source": "ESPN",
-   "english": false
-  },
-  {
-   "title": "曼联2-0战胜桑德兰，继续复兴",
-   "title_en": "Man United's resurgence continues with 2-0 win over Sunderland",
-   "summary": "马库斯·拉什福德的进球和助攻帮助毛里西奥·波切蒂诺取得了本赛季英超联赛的首个背靠背胜利，并使曼联领先降级区四分。",
-   "link": "https://www.espn.com/video/clip/_/id/50924004/man-united-resurgence-continues-2-0-win-sunderland",
-   "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1230/dm_261230_Soccer_HIGHLIGHT_Man_Uniteds_resurgence_continues_with_2_0_win_over_Sunderland_20261231_AUS/dm_261230_Soccer_HIGHLIGHT_Man_Uniteds_resurgence_continues_with_2_0_win_over_Sunderland_20261231_AUS.jpg",
-   "published": "2026-12-30T23:30:50Z",
-   "source": "ESPN",
-   "english": false
-  },
-  {
-   "title": "经过令人沮丧的一年，曼联终于在 2027 年充满希望",
-   "title_en": "After a frustrating year, Man United finally have reason for hope in 2027",
-   "summary": "曼联的 2026 年充满了坎坷，但他们在英超联赛中的连续第二场胜利表明，前进道路上的坎坷可能会变得平坦。",
-   "link": "https://www.espn.com/soccer/story/_/id/50922822/manchester-united-hope-sunderland-premier-league",
-   "image": "https://a.espncdn.com/photo/2026/1230/r1765867_1296x729_16-9.jpg",
-   "published": "2026-12-31T00:16:41Z",
-   "source": "ESPN",
-   "english": false
-  },
-  {
-   "title": "波切蒂诺：尽管降级担忧有所缓解，曼联仍需要引援",
-   "title_en": "Pochettino: Man United still need signings despite easing relegation fears",
-   "summary": "毛里西奥·波切蒂诺表示，尽管曼联在今年取得了背靠背的胜利，但仍然需要在一月转会窗口中引援。",
-   "link": "https://www.espn.com/soccer/story/_/id/50923864/man-united-mauricio-pochettino-transfers-sunderland",
-   "image": "https://a.espncdn.com/photo/2026/1230/r1765874_1296x729_16-9.jpg",
-   "published": "2026-12-31T01:30:16Z",
-   "source": "ESPN",
-   "english": false
-  },
-  {
-   "title": "英超联赛回顾：利物浦对阵维拉，曼联取得两连胜",
-   "title_en": "Premier League recap: Liverpool rally at Villa, Man United win two straight",
-   "summary": "利物浦在两球落后的情况下以5-2击败阿斯顿维拉，而曼联则在2026年英超联赛最后一天取得连胜。",
-   "link": "https://www.espn.com/soccer/story/_/id/50902353/premier-league-live-updates-manchester-united-arsenal",
-   "image": "https://a.espncdn.com/photo/2026/1230/r1765844_1296x729_16-9.jpg",
-   "published": "2026-12-30T22:28:29Z",
    "source": "ESPN",
    "english": false
   }
