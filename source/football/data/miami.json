@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2027-01-01T01:57:25+08:00",
+ "updated": "2027-01-01T04:41:01+08:00",
  "slug": "miami",
  "id": "20232",
  "name": "迈阿密国际",
@@ -1269,14 +1269,14 @@
  ],
  "news": [
   {
-   "title": "Erling Haaland: I gave David Beckham a Man City shirt, 'he wasn't too happy'",
+   "title": "埃尔林·哈兰德：我给了大卫·贝克汉姆一件曼城球衣，“他不太高兴”",
    "title_en": "Erling Haaland: I gave David Beckham a Man City shirt, 'he wasn't too happy'",
-   "summary": "Erling Haaland has revealed that he met David Beckham and presented him with a Manchester City shirt -- but that it wasn't welcomed by the Manchester United legend.",
+   "summary": "埃尔林·哈兰德透露，他会见了大卫·贝克汉姆，并向他赠送了一件曼城球衣，但这位曼联传奇人物并不欢迎。",
    "link": "https://www.espn.com/soccer/story/_/id/50929948/erling-haaland-david-beckham-man-city",
    "image": "https://a.espncdn.com/photo/2026/1231/r1766022_1296x729_16-9.jpg",
    "published": "2026-12-31T16:22:17Z",
    "source": "ESPN",
-   "english": true
+   "english": false
   },
   {
    "title": "迈阿密国际签下埃利亚斯·贝兹；雅尼克·布莱特转会至亚特兰大联队",

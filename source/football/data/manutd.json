@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2027-01-01T01:57:25+08:00",
+ "updated": "2027-01-01T04:41:01+08:00",
  "slug": "manutd",
  "id": "360",
  "name": "曼联",
@@ -1374,54 +1374,54 @@
  ],
  "news": [
   {
-   "title": "JJ Gabriel deal agreed by Real Madrid and Man United - sources",
-   "title_en": "JJ Gabriel deal agreed by Real Madrid and Man United - sources",
-   "summary": "Real Madrid and Manchester United have agreed a deal for JJ Gabriel, sources have told ESPN.",
-   "link": "https://www.espn.com/soccer/story/_/id/50929590/jj-gabriel-deal-man-united-real-madrid",
-   "image": "https://a.espncdn.com/photo/2026/0512/r1657348_1296x729_16-9.jpg",
-   "published": "2026-12-31T15:31:56Z",
+   "title": "为什么奥格登不能排除拉什福德在一月份离开曼联的可能性",
+   "title_en": "Why Ogden can't rule out Rashford leaving Man Utd in January",
+   "summary": "马克·奥格登解释了为什么马库斯·拉什福德的恢复状态并不能保证这位前锋在一月转会窗口之后仍留在曼联。",
+   "link": "https://www.espn.com/video/clip/_/id/50930577/why-ogden-rule-rashford-leaving-man-utd-january",
+   "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1231/dm_261231_Why_Ogden_cant_rule_out_Rashford_leaving_Man_Utd_in_January/dm_261231_Why_Ogden_cant_rule_out_Rashford_leaving_Man_Utd_in_January.jpg",
+   "published": "2026-12-31T17:32:44Z",
    "source": "ESPN",
-   "english": true
+   "english": false
   },
   {
-   "title": "Kobbie Mainoo 'one of the best midfielders' in the world - Mauricio Pochettino",
+   "title": "皇家马德里和曼联同意JJ加布里埃尔的交易",
+   "title_en": "JJ Gabriel deal agreed by Real Madrid and Man United",
+   "summary": "皇家马德里和曼联已经就 JJ 加布里埃尔的交易达成一致，两家具乐部均已证实。",
+   "link": "https://www.espn.com/soccer/story/_/id/50929590/jj-gabriel-deal-man-united-real-madrid",
+   "image": "https://a.espncdn.com/photo/2026/0512/r1657348_1296x729_16-9.jpg",
+   "published": "2026-12-31T18:01:41Z",
+   "source": "ESPN",
+   "english": false
+  },
+  {
+   "title": "毛里西奥·波切蒂诺：科比·迈努是“世界上最好的中场球员之一”",
    "title_en": "Kobbie Mainoo 'one of the best midfielders' in the world - Mauricio Pochettino",
-   "summary": "Kobbie Mainoo has been praised as \"one of the best\" midfielders in the world by Manchester United head coach Mauricio Pochettino.",
+   "summary": "科比·迈努被曼联主教练毛里西奥·波切蒂诺称赞为世界上“最好的”中场球员之一。",
    "link": "https://www.espn.com/soccer/story/_/id/50929013/kobbie-mainoo-man-united-mauricio-pochettino",
    "image": "https://a.espncdn.com/photo/2026/1231/r1766006_1296x729_16-9.jpg",
    "published": "2026-12-31T14:06:39Z",
    "source": "ESPN",
-   "english": true
+   "english": false
   },
   {
-   "title": "ESPN's Premier League midseason awards: Best players, worst signings, more",
+   "title": "ESPN 的英超赛季中期奖项：最佳球员、最差签约等等",
    "title_en": "ESPN's Premier League midseason awards: Best players, worst signings, more",
-   "summary": "With Man United in a relegation scrap, it really has been a Premier League season like no other. So who's thriving, who's flopping and who's rewriting expectations? Bill Connelly hands out ESPN's midseason awards.",
+   "summary": "随着曼联陷入保级困境，这确实是一个与众不同的英超赛季。那么谁在蓬勃发展，谁在失败，谁在重写期望？比尔·康纳利颁发 ESPN 季中奖。",
    "link": "https://www.espn.com/soccer/story/_/id/50926349/premier-league-midseason-awards-2026-27-best-team-players",
    "image": "https://a.espncdn.com/photo/2026/1231/r1765962_1296x729_16-9.jpg",
    "published": "2026-12-31T16:34:03Z",
    "source": "ESPN",
-   "english": true
+   "english": false
   },
   {
-   "title": "Manchester United's January transfer window: Budget, needs and potential exits",
+   "title": "曼联一月转会窗口：预算、需求和潜在退出",
    "title_en": "Manchester United's January transfer window: Budget, needs and potential exits",
-   "summary": "Kobbie Mainoo to go? Sign Robert Lewandowski? With relegation still a real risk, Mark Ogden and Gab Marcotti debate the bold January moves that could rescue Manchester United's season.",
+   "summary": "科比·迈努要去吗？签下罗伯特·莱万多夫斯基？由于降级仍然是一个真正的风险，马克·奥格登和加布·马科蒂讨论了一月份可能挽救曼联赛季的大胆举措。",
    "link": "https://www.espn.com/soccer/story/_/id/50911361/manchester-united-january-transfers-signings-exits",
    "image": "https://a.espncdn.com/photo/2026/1231/r1765900_1295x729_16-9.png",
    "published": "2026-12-31T12:11:10Z",
    "source": "ESPN",
-   "english": true
-  },
-  {
-   "title": "Transfer rumors, news: Manchester United want Besiktas striker Dusan Vlahovic",
-   "title_en": "Transfer rumors, news: Manchester United want Besiktas striker Dusan Vlahovic",
-   "summary": "Manchester United have ask about the availability of Besiktas striker Dusan Vlahovic. Transfer Talk has the latest.",
-   "link": "https://www.espn.com/soccer/story/_/id/50927856/transfer-rumors-news-manchester-united-vlahovic-besiktas",
-   "image": "https://a.espncdn.com/photo/2026/1218/r1761753_1296x729_16-9.jpg",
-   "published": "2026-12-31T12:10:05Z",
-   "source": "ESPN",
-   "english": true
+   "english": false
   }
  ],
  "sources": {
