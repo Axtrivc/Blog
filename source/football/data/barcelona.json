@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2027-01-01T11:13:08+08:00",
+ "updated": "2027-01-01T21:10:42+08:00",
  "slug": "barcelona",
  "id": "83",
  "name": "巴塞罗那",
@@ -1374,6 +1374,16 @@
  ],
  "news": [
   {
+   "title": "Transfer rumors, news: Barcelona, Man United eye Benfica's Vangelis Pavlidis",
+   "title_en": "Transfer rumors, news: Barcelona, Man United eye Benfica's Vangelis Pavlidis",
+   "summary": "Benfica striker Vangelis Pavlidis is being monitored by Barcelona, Manchester United and Tottenham Hotspur. Transfer Talk has the latest.",
+   "link": "https://www.espn.com/soccer/story/_/id/50936180/transfer-rumors-news-barcelona-manchester-united-pavlidis",
+   "image": "https://a.espncdn.com/photo/2027/0101/r1766181_1296x729_16-9.jpg",
+   "published": "2027-01-01T08:38:01Z",
+   "source": "ESPN",
+   "english": true
+  },
+  {
    "title": "LaLiga 2026-27：赛程、结果、开球时间、如何在 Disney+ 上观看",
    "title_en": "LaLiga 2026-27: Fixtures, results, kick-off times, how to watch on Disney+",
    "summary": "您在英国和爱尔兰通过 Disney+ 观看西甲联赛直播的指南，包括最新赛程、赛果、积分榜和关键日期。",
@@ -1410,16 +1420,6 @@
    "link": "https://www.espn.com/soccer/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde",
    "image": "https://a.espncdn.com/photo/2026/1106/r1741947_1296x729_16-9.jpg",
    "published": "2026-12-26T20:28:52Z",
-   "source": "ESPN",
-   "english": false
-  },
-  {
-   "title": "2026 年底足球最热门球队：谁能阻止皇家马德里或巴塞罗那？",
-   "title_en": "Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?",
-   "summary": "现在世界足坛还有比皇马更热门的球队吗？比尔·康纳利通过数据分析告诉我们圣诞节期间状态最好的欧洲球队。",
-   "link": "https://www.espn.com/soccer/story/_/id/50872830/europe-top-soccer-teams-real-madrid-barcelona",
-   "image": "https://a.espncdn.com/photo/2026/1224/r1763928_1296x729_16-9.jpg",
-   "published": "2026-12-24T18:06:09Z",
    "source": "ESPN",
    "english": false
   }

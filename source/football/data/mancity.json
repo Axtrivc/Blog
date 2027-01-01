@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2027-01-01T11:13:08+08:00",
+ "updated": "2027-01-01T21:10:42+08:00",
  "slug": "mancity",
  "id": "382",
  "name": "曼城",
@@ -1283,6 +1283,36 @@
  ],
  "news": [
   {
+   "title": "Maresca on Foden's lack of minutes at Man City: 'It's a matter of time'",
+   "title_en": "Maresca on Foden's lack of minutes at Man City: 'It's a matter of time'",
+   "summary": "Manchester City head coach Enzo Maresca has said he understands if Phil Foden is unhappy because of a lack of game time this season.",
+   "link": "https://www.espn.com/soccer/story/_/id/50937519/enzo-maresca-phil-foden-minutes-manchester-city",
+   "image": "https://a.espncdn.com/photo/2026/1206/r1756230_1296x729_16-9.jpg",
+   "published": "2027-01-01T12:43:48Z",
+   "source": "ESPN",
+   "english": true
+  },
+  {
+   "title": "Transfer needs for the Premier League's Big Six, ranked by urgency",
+   "title_en": "Transfer needs for the Premier League's Big Six, ranked by urgency",
+   "summary": "Some of the Big Six richest Premier League clubs need to make a January transfer more than the others. We rank who needs a move the most.",
+   "link": "https://www.espn.com/soccer/story/_/id/50925180/january-transfer-window-arsenal-liverpool-chelsea-man-united-city",
+   "image": "https://a.espncdn.com/photo/2027/0101/r1766164_1296x729_16-9.jpg",
+   "published": "2027-01-01T08:40:38Z",
+   "source": "ESPN",
+   "english": true
+  },
+  {
+   "title": "Man City financial breaches timeline: When were club accused, charged, guilty?",
+   "title_en": "Man City financial breaches timeline: When were club accused, charged, guilty?",
+   "summary": "ESPN breaks down the full timeline -- and how it got to this  of how Manchester City came to be found guilty.",
+   "link": "https://www.espn.com/soccer/story/_/id/50713707/man-city-premier-league-line",
+   "image": "https://a.espncdn.com/photo/2026/0930/r1723813_1296x729_16-9.jpg",
+   "published": "2027-01-01T07:03:27Z",
+   "source": "ESPN",
+   "english": true
+  },
+  {
    "title": "埃尔林·哈兰德：我给了大卫·贝克汉姆一件曼城球衣，“他不太高兴”",
    "title_en": "Erling Haaland: I gave David Beckham a Man City shirt, 'he wasn't too happy'",
    "summary": "埃尔林·哈兰德透露，他会见了大卫·贝克汉姆，并向他赠送了一件曼城球衣，但这位曼联传奇人物并不欢迎。",
@@ -1298,37 +1328,7 @@
    "summary": "随着曼联陷入保级困境，这确实是一个与众不同的英超赛季。那么谁在蓬勃发展，谁在失败，谁在重写期望？比尔·康纳利颁发 ESPN 季中奖。",
    "link": "https://www.espn.com/soccer/story/_/id/50926349/premier-league-midseason-awards-2026-27-best-team-players",
    "image": "https://a.espncdn.com/photo/2026/1231/r1765962_1296x729_16-9.jpg",
-   "published": "2026-12-31T16:34:03Z",
-   "source": "ESPN",
-   "english": false
-  },
-  {
-   "title": "一月转会窗口预览：欧洲大俱乐部需要什么？",
-   "title_en": "January transfer window preview: What do Europe's big clubs need?",
-   "summary": "欧洲冬季转会窗口将于一月开启，那么顶级俱乐部有什么计划呢？谁进来？谁会去？",
-   "link": "https://www.espn.com/soccer/story/_/id/50643074/transfer-window-january-man-united-arsenal-barcelona",
-   "image": "https://a.espncdn.com/photo/2026/1130/r1753492_1296x729_16-9.jpg",
-   "published": "2026-12-30T10:57:55Z",
-   "source": "ESPN",
-   "english": false
-  },
-  {
-   "title": "曼城的财务不确定性给恩佐·马雷斯卡带来了交付的压力",
-   "title_en": "Man City's financial uncertainty puts pressure on Enzo Maresca to deliver",
-   "summary": "由于曼城的未来不确定，恩佐·马雷斯卡可能需要从他的球队中得到更多，才能在没有一月份签约的情况下维持冠军挑战。",
-   "link": "https://www.espn.com/soccer/story/_/id/50913390/manchester-city-enzo-maresca-transfers",
-   "image": "https://a.espncdn.com/photo/2026/1229/r1765420_1296x729_16-9.jpg",
-   "published": "2026-12-30T01:12:12Z",
-   "source": "ESPN",
-   "english": false
-  },
-  {
-   "title": "多纳鲁马替补鲁利在曼城战平埃弗顿的比赛中大放异彩",
-   "title_en": "Donnarumma benched as replacement Rulli shines in Man City draw at Everton",
-   "summary": "曼城主帅恩佐·马雷斯卡表示，杰罗尼莫·鲁利在周二与埃弗顿的平局中代替吉安路易吉·多纳鲁马给人留下了深刻的印象，这让他陷入了选择困境。",
-   "link": "https://www.espn.com/soccer/story/_/id/50911824/gianluigi-donnarumma-dropped-man-city-everton",
-   "image": "https://a.espncdn.com/photo/2026/1229/r1765397_1296x729_16-9.jpg",
-   "published": "2026-12-29T23:17:40Z",
+   "published": "2027-01-01T08:01:35Z",
    "source": "ESPN",
    "english": false
   }
