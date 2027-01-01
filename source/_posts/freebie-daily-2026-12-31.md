@@ -10,7 +10,15 @@ categories:
 
 > 🆓 免费薅羊毛日报 · 记录当天新发现的免费 VPS / GPU / AI 额度 / 域名 / 工具试用。部分条目尚未实际验证，领取前请自行核对是否需要绑卡或手机验证；免费规则随时可能变化，以官网为准。
 
-今日新增 **38** 条。
+今日新增 **56** 条。
+
+## 免费GPU
+
+### FLOPMesh FLOP 测试网免费 Qwen API（免注册领 Key）
+
+初步核实，未领 Key、未调用，花费 $0。帖称 5 个 Qwen 模型 $0、免注册/免绑卡/免邮箱领 key；第三方收录（free-llm.com，12-31 核）与官方 broker 页核实：OpenAI 兼容、30 req/min、4 并发/key，模型随测试网 GPU 容量变化（Qwen3-14B 40K、32B-FP8 16K、Qwen2.5-14B 32K 等）。坑：实验性测试网，会话留公开痕迹（提示词/回复指纹），敏感内容别发；可用性无保证。 最新：入口 flopmesh.com/broker，未走帖子短链。
+
+🔍 跟进中 · 来源：@Zxxy1a（X 免费 GPU 组） · [官网](https://flopmesh.com/broker)
 
 ## 云主机
 
@@ -51,6 +59,18 @@ categories:
 扫到（@frankfeynm）。官网文档/定价核实：Free €0、免绑卡、无超额扣费（到限停服）；2 个项目、1 个自有域名、每月 300 万 Worker 请求（每天上限 10 万）、50 分钟 Worker CPU、250 小时容器时间（256MB 口径，512MB 为 100 小时）、150 分钟构建、1GiB 存储，可商用，欧洲服务器。未注册，花费 $0。入口 eurobase.dev/docs/plans（官网，非帖子短链）。
 
 🔍 跟进中 · 来源：@frankfeynm · [官网](https://eurobase.dev/docs/plans)
+
+### Appwrite Cloud Free 后端托管 2 项目 75K 月活
+
+新帖（@GeraTanay 汇总）初步核实：Free $0/月，2 个共享资源项目、75,000 月活、2GB 存储、5GB 带宽、750K 函数执行/月；免费项目闲置 1 周暂停、超限冻结不扣费。多家引官网定价页核实（2026-12 核查口径一致），绑卡要求官网未明说，注册时看清。板上 id 1436 为 Education 学生 Pro，本条为独立免费档。未注册，花费 $0。
+
+🔍 跟进中 · 来源：@GeraTanay（X 免费 GPU 组）
+
+### Zinn Deploy 免费应用托管 512MB + 不过期 Postgres
+
+@xianqing06 帖；官网 FAQ 核实：每账号1 个免费应用，512MB/0.25vCPU、10GB 流量/月、150 万请求、150 次部署/月、1GB 文件卷+最高1GB Postgres（每日备份留7 天、称不过期）、商用允许、免绑卡（第三方核查口径）；免费应用只跑德国节点、30 分钟无访客休眠、不能绑自有域名（只能 zinndeploy.app 二级地址）、90%流量降速100%暂停至下月不收费。这次未注册。
+
+🔍 跟进中 · 来源：@xianqing06 · [官网](https://zinndeploy.com/faq)
 
 ## 免费域名
 
@@ -152,6 +172,72 @@ categories:
 
 🔍 跟进中 · 来源：@xianqing06 · [官网](https://www.pinecone.io/lp/standard-credits/)
 
+### Frankfurter 汇率 API 免注册免 Key 无配额
+
+@HoneyBiu 帖。开源汇率 API，219 种货币、央行参考价（每日更新、非实时），免注册免 Key、无月配额（仅防滥用限速），可商用；多家引官网核实。未调用未接入。
+
+🔍 跟进中 · 来源：@HoneyBiu
+
+### Open Exchange Rates Free 每月 1000 次汇率 API
+
+@HoneyBiu 帖。免费档每月 1000 次、小时级更新、200+ 币种、仅 USD 基准，注册拿 API Key；多家引官网定价核实，绑卡要求未明说。未注册。
+
+🔍 跟进中 · 来源：@HoneyBiu
+
+### Rainproxy 住宅代理免费试用 250MB 免绑卡
+
+发现（@naiwarun Northwest 教程帖）。官网免费试用页核实：新号 250MB（Premium 125MB+Exclusive 125MB）、免绑卡免充值，须注册验证邮箱后在站内 Live Chat 找客服人工开通，非自动到账；帖称有效期 7 天，官网试用页未明说期限。帖内代操作提示词未执行。这次未注册未领，花费 $0。
+
+🔍 跟进中 · 来源：@naiwarun（X 免费试用/免费域名组） · [官网](https://rainproxy.io/residential-proxy-free-trial)
+
+### Tripo OpenAPI 首次建 Key 送 2000 credits（约 $20）
+
+发现（@lizi4512 羊毛速报汇总帖）。多家引官方核实：首次生成 API Key 一次性送 2000 credits（$0.01/credit 约 $20）、免绑卡，邮箱/Google 注册；免费档模型公开 CC BY 4.0 不可商用。板上 id 802 为 Studio 每月 200 积分免费档，本条为独立的 API 一次性赠额。这次未注册未建 Key，花费 $0。
+
+🔍 跟进中 · 来源：@lizi4512（X 免费 VPS 组汇总帖）
+
+### Weir X 数据 API/MCP Free 每月 2000 credits 免绑卡
+
+发现（@kayaking5837241 帖称每月 1880 条）。官网定价页核实：每月 2000 免费 credits、免绑卡，约 1900 条 X 帖（1 credit/帖+1/次调用），每月 1 日重置不滚存，部分新邮箱注册起步 1000；含 REST API+MCP+1 个每日 monitor。未注册。
+
+🔍 跟进中 · 来源：@kayaking5837241
+
+### 腾讯混元生图 API 一次性免费资源包 各接口 50 次
+
+发现（@Th0mf7）。腾讯云官方文档核实：首次开通生图大模型后发一次性免费资源包，有效期 1 年，生图 3.0/2.0/极速版及风格化等主要接口各 50 次（部分 30/3 次）；额度耗尽/到期默认不自动转后付费。需腾讯云账号（实名门），混元功能正迁移 TokenHub，开通前确认入口。未开通。
+
+🔍 跟进中 · 来源：@Th0mf7
+
+### EasySpeak 元旦 8 期 7 天口语营免费领（仅 1 月 1 日）
+
+初步核实，未注册、未领取，花费 $0。帖称 2027-01-01 全天 8 期 7 天口语打卡营一键免费领、领完占位不倒计时；另至 1-07 登录拆礼盒领 30 分钟 AI 实时语音时长（永久有效）。作者掘金帖核实为个人小项目：无付费入口/无广告、语音 API 作者自费兜底、需登录防刷、新号默认 15 分钟体验时长。坑：个人项目长期可用性无保证；领取只在元旦一天，需我自己决定是否注册领取。未走帖子链接（链接在评论区）。
+
+🔍 跟进中 · 到期：2027-01-01 · 来源：@MUMUAI66（X 免费 AI 额度组）
+
+### Hyper3D Rodin Chroma Awards 免费 1 个月 Creator
+
+发现（@fangshuju1 汇总帖称 Business，官网核实为 Creator Plan 1 个月、值 $30）。官网活动页核实：须经 Chroma Awards 活动领取，每 Hyper3D 账号一次、无在订套餐才能领，兑换截止 2026-12-31 23:59 PST（北京时间 2027-01-01 15:59）。绑卡要求官网未明说。未注册、未领取，花费 $0。
+
+🔍 跟进中 · 到期：2027-01-01 · 来源：@fangshuju1 · [官网](https://hyper3d.ai/event/chroma-awards)
+
+### Gyaansetu 搜索 API 每月免费 1000 credits 免绑卡
+
+发现（@gaoyy9 汇总帖）。多家引官网/创始人帖核实：网页搜索 API 带 MCP，每月 1000 free credits、免绑卡，帖称 Google 账号登录可领、每月 1 日重置。Google 登录门：未登录 Google、未注册、未领 Key，花费 $0。
+
+🔍 跟进中 · 来源：@gaoyy9
+
+### Videoo Free 每月 500 AI credits 手动剪辑免费
+
+发现（@adeansjjjjjj）。多家引官方定价页核实：Mac/Windows AI 视频编辑器，12-31 起分批公开开放，手动剪辑免费，Free 每月 500 AI credits（转录/生成/Agent 会话耗额度，不滚存）+2GB 存储、无水印导出。分批开放，注册不等于马上能用。未注册、未下载，花费 $0。
+
+🔍 跟进中 · 来源：@adeansjjjjjj
+
+### ClawsGO Free 注册送 1500 credits 不过期
+
+发现（@fangshuju1 汇总帖，帖内码未用）。多家引官网定价核实：Free 注册一次性 1500 credits 不过期（约 $0.5）、免绑卡，仅入门模型、2 并行任务；全球版仅 Google 登录，国内版手机号。Google 登录门：未登录 Google、未注册，花费 $0。
+
+🔍 跟进中 · 来源：@fangshuju1
+
 ## 其他
 
 ### Airtable Free 免费版（每库 1000 条记录/1GB 附件/每月 500 AI credits）
@@ -249,6 +335,30 @@ categories:
 初步核实，未领取。Godzilla Content Pack 免费窗口至 2026-12-31 15:00 UTC（北京时间 23:00），之后因授权到期全平台下架；Steam 本体拥有者自动获得，其他平台须手动领。须先有本体（本体付费）。多家报道交叉核实。花费 $0。来源帖 https://x.com/GeraTanay/status/2138487373847552346
 
 🔍 跟进中 · 到期：2026-12-31 · 来源：@GeraTanay（X 免费 VPS/免费域名组）
+
+### Verba iOS 锁屏背单词终身 Pro 限量 1000 份 0 元（帖称，未核实）
+
+@seeseefzs 帖称原价约 60 澳元、全球限量 1000 次。官网/App Store 只核实到免费版 A1-A2 + Pro 订阅/终身付费、订阅 7 天试用，0 元终身活动未独立核实，入口在帖子短链未走。需用户 iPhone 自行确认，未下载。
+
+🔍 跟进中 · 来源：@seeseefzs
+
+### RedirHub Free 10 域名+100 链接重定向免绑卡
+
+发现（@JMkernt）。官网 product-facts/free-redirect-service 核实：免费档 $0、无需绑卡、无时限，10 个域名（自动 HTTPS）+100 条链接、每月 10,000 次访问，含 API/MCP；路径转发与点击分析在 Core（$49/月）起，通配域名在 Pro。超访问量 3 天后链接暂停至下月或升级。这次未注册未试，花费 $0。
+
+🔍 跟进中 · 来源：@JMkernt（X 免费域名组） · [官网](https://www.redirhub.com/free-redirect-service)
+
+### UptimeRobot Free 50 个监控 5 分钟间隔免绑卡
+
+发现（@Elyvsaya）。官网定价页核实：Free $0/月、无需信用卡，50 个监控、5 分钟间隔，HTTP/端口/Ping/关键词/API/UDP，5 个集成、1 个状态页，数据保留 3 个月；SSL/域名到期、DNS、定时任务监控在付费档，短信/电话告警另买额度。这次未注册未试，花费 $0。
+
+🔍 跟进中 · 来源：@Elyvsaya（X 白嫖组） · [官网](https://uptimerobot.com/pricing/)
+
+### EdgeEver 官方云免费档 150MiB+每天 30 次 MCP
+
+发现（作者 @tianma_if 连发）。官网核实：Official Hosted Cloud 永久免费档 150 MiB 存储，帖称每天 30 次 MCP 调用、关公开分享；也可 Cloudflare/Docker 自托管免费（自托管 Cloudflare 路线需开通 R2 绑支付方式）。开源 AGPL-3.0。这次未注册未部署，花费 $0。
+
+🔍 跟进中 · 来源：@tianma_if（X 免费试用组） · [官网](https://edgeever.org/en/)
 
 ---
 
