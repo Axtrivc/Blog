@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2027-01-01T21:10:42+08:00",
+ "updated": "2027-01-02T02:18:31+08:00",
  "slug": "manutd",
  "id": "360",
  "name": "曼联",
@@ -1374,52 +1374,52 @@
  ],
  "news": [
   {
-   "title": "Transfer needs for the Premier League's Big Six, ranked by urgency",
+   "title": "波切蒂诺：曼联必须接受俱乐部前球星的批评",
+   "title_en": "Man United must accept criticism from club's former stars - Pochettino",
+   "summary": "毛里西奥·波切蒂诺表示，曼联队必须接受俱乐部前球星的批评。",
+   "link": "https://www.espn.com/soccer/story/_/id/50937693/manchester-united-criticism-club-ex-stars-pochettino",
+   "image": "https://a.espncdn.com/photo/2027/0101/r1766207_1296x729_16-9.jpg",
+   "published": "2027-01-01T14:00:08Z",
+   "source": "ESPN",
+   "english": false
+  },
+  {
+   "title": "英超六巨头的转会需求，按紧急程度排名",
    "title_en": "Transfer needs for the Premier League's Big Six, ranked by urgency",
-   "summary": "Some of the Big Six richest Premier League clubs need to make a January transfer more than the others. We rank who needs a move the most.",
+   "summary": "一些六大最富有的英超俱乐部在一月份的转会需要比其他俱乐部更多。我们对最需要采取行动的人进行排名。",
    "link": "https://www.espn.com/soccer/story/_/id/50925180/january-transfer-window-arsenal-liverpool-chelsea-man-united-city",
    "image": "https://a.espncdn.com/photo/2027/0101/r1766164_1296x729_16-9.jpg",
    "published": "2027-01-01T08:40:38Z",
    "source": "ESPN",
-   "english": true
+   "english": false
   },
   {
-   "title": "Why Real Madrid wanted Man United's 16-year-old wonderkid JJ Gabriel",
+   "title": "为什么皇马想要曼联 16 岁的神童 JJ 加布里埃尔",
    "title_en": "Why Real Madrid wanted Man United's 16-year-old wonderkid JJ Gabriel",
-   "summary": "JJ Gabriel caused a storm earlier this season when he requested to leave Manchester United. Now he is at Real Madrid. What makes him so highly rated?",
+   "summary": "JJ加布里埃尔本赛季早些时候要求离开曼联，引起了一场风暴。现在他在皇家马德里。是什么让他的评价如此之高？",
    "link": "https://www.espn.com/soccer/story/_/id/49970964/real-madrid-manchester-united-jj-gabriel",
    "image": "https://a.espncdn.com/photo/2026/0918/r1718455_1296x729_16-9.jpg",
    "published": "2027-01-01T10:26:11Z",
    "source": "ESPN",
-   "english": true
+   "english": false
   },
   {
-   "title": "Transfer rumors, news: Barcelona, Man United eye Benfica's Vangelis Pavlidis",
+   "title": "转会传闻、新闻：巴塞罗那、曼联关注本菲卡的范吉利斯·帕夫利迪斯",
    "title_en": "Transfer rumors, news: Barcelona, Man United eye Benfica's Vangelis Pavlidis",
-   "summary": "Benfica striker Vangelis Pavlidis is being monitored by Barcelona, Manchester United and Tottenham Hotspur. Transfer Talk has the latest.",
+   "summary": "本菲卡前锋范吉利斯·帕夫利迪斯正在受到巴塞罗那、曼联和托特纳姆热刺的关注。 Transfer Talk 有最新的。",
    "link": "https://www.espn.com/soccer/story/_/id/50936180/transfer-rumors-news-barcelona-manchester-united-pavlidis",
    "image": "https://a.espncdn.com/photo/2027/0101/r1766181_1296x729_16-9.jpg",
    "published": "2027-01-01T08:38:01Z",
    "source": "ESPN",
-   "english": true
+   "english": false
   },
   {
-   "title": "Man United 'don't deserve' lowly league position - Brighton boss",
+   "title": "布莱顿主帅：曼联“不值得”在联赛中排名低下",
    "title_en": "Man United 'don't deserve' lowly league position - Brighton boss",
-   "summary": "Brighton boss Fabian Hurzeler insists Manchester United's position in the Premier League is deceptive as the fallen giants battle for survival.",
+   "summary": "布莱顿主帅法比安·胡尔泽勒坚称，曼联在英超联赛中的地位具有欺骗性，因为这支倒下的豪门正在为生存而战。",
    "link": "https://www.espn.com/soccer/story/_/id/50929132/hurzeler-man-united-brighton",
    "image": "https://a.espncdn.com/photo/2026/1227/r1764639_1296x729_16-9.jpg",
    "published": "2027-01-01T11:24:52Z",
-   "source": "ESPN",
-   "english": true
-  },
-  {
-   "title": "为什么奥格登不能排除拉什福德在一月份离开曼联的可能性",
-   "title_en": "Why Ogden can't rule out Rashford leaving Man Utd in January",
-   "summary": "马克·奥格登解释了为什么马库斯·拉什福德的恢复状态并不能保证这位前锋在一月转会窗口之后仍留在曼联。",
-   "link": "https://www.espn.com/video/clip/_/id/50930577/why-ogden-rule-rashford-leaving-man-utd-january",
-   "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1231/dm_261231_Why_Ogden_cant_rule_out_Rashford_leaving_Man_Utd_in_January/dm_261231_Why_Ogden_cant_rule_out_Rashford_leaving_Man_Utd_in_January.jpg",
-   "published": "2026-12-31T17:32:44Z",
    "source": "ESPN",
    "english": false
   }
