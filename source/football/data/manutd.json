@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2027-01-02T05:00:04+08:00",
+ "updated": "2027-01-02T10:45:55+08:00",
  "slug": "manutd",
  "id": "360",
  "name": "曼联",
@@ -625,6 +625,21 @@
    },
    {
     "rank": 4,
+    "id": "357",
+    "name": "利兹联",
+    "name_en": "Leeds",
+    "played": 19,
+    "won": 9,
+    "drawn": 6,
+    "lost": 4,
+    "gf": 30,
+    "ga": 15,
+    "gd": 15,
+    "points": 33,
+    "me": false
+   },
+   {
+    "rank": 5,
     "id": "364",
     "name": "利物浦",
     "name_en": "Liverpool",
@@ -636,21 +651,6 @@
     "ga": 19,
     "gd": 10,
     "points": 33,
-    "me": false
-   },
-   {
-    "rank": 5,
-    "id": "357",
-    "name": "利兹联",
-    "name_en": "Leeds",
-    "played": 18,
-    "won": 8,
-    "drawn": 6,
-    "lost": 4,
-    "gf": 27,
-    "ga": 14,
-    "gd": 13,
-    "points": 30,
     "me": false
    },
    {
@@ -778,13 +778,13 @@
     "id": "368",
     "name": "埃弗顿",
     "name_en": "Everton",
-    "played": 18,
+    "played": 19,
     "won": 4,
     "drawn": 7,
-    "lost": 7,
-    "gf": 18,
-    "ga": 25,
-    "gd": -7,
+    "lost": 8,
+    "gf": 19,
+    "ga": 28,
+    "gd": -9,
     "points": 19,
     "me": false
    },
@@ -1374,6 +1374,26 @@
  ],
  "news": [
   {
+   "title": "转会传闻和新闻：曼联等俱乐部都在关注迈尔斯·刘易斯·斯凯利",
+   "title_en": "Transfer rumors, news: Man United among clubs eyeing Myles Lewis-Skelly",
+   "summary": "据报道，曼联正在关注迈尔斯·刘易斯·斯凯利在阿森纳的情况。 Transfer Talk 有最新的。",
+   "link": "https://www.espn.com/soccer/story/_/id/50936180/transfer-rumors-news-barcelona-manchester-united-pavlidis",
+   "image": "https://a.espncdn.com/photo/2027/0101/r1766334_1296x729_16-9.jpg",
+   "published": "2027-01-01T22:27:35Z",
+   "source": "ESPN",
+   "english": false
+  },
+  {
+   "title": "曼联在7场比赛后从威廉二世租借中召回奇多·奥比，老板批评",
+   "title_en": "Man United recall Chido Obi from Willem II loan after 7 games, boss criticism",
+   "summary": "曼联召回了租借到威廉二世的少年前锋奥比奇多。",
+   "link": "https://www.espn.com/soccer/story/_/id/50940766/man-united-chido-obi-willem-loan",
+   "image": "https://a.espncdn.com/photo/2026/1202/r1754401_1296x729_16-9.jpg",
+   "published": "2027-01-01T22:39:04Z",
+   "source": "ESPN",
+   "english": false
+  },
+  {
    "title": "波切蒂诺：曼联必须接受俱乐部前球星的批评",
    "title_en": "Man United must accept criticism from club's former stars - Pochettino",
    "summary": "毛里西奥·波切蒂诺表示，曼联队必须接受俱乐部前球星的批评。",
@@ -1400,26 +1420,6 @@
    "link": "https://www.espn.com/soccer/story/_/id/49970964/real-madrid-manchester-united-jj-gabriel",
    "image": "https://a.espncdn.com/photo/2026/0918/r1718455_1296x729_16-9.jpg",
    "published": "2027-01-01T10:26:11Z",
-   "source": "ESPN",
-   "english": false
-  },
-  {
-   "title": "转会传闻、新闻：巴塞罗那、曼联关注本菲卡的范吉利斯·帕夫利迪斯",
-   "title_en": "Transfer rumors, news: Barcelona, Man United eye Benfica's Vangelis Pavlidis",
-   "summary": "本菲卡前锋范吉利斯·帕夫利迪斯正在受到巴塞罗那、曼联和托特纳姆热刺的关注。 Transfer Talk 有最新的。",
-   "link": "https://www.espn.com/soccer/story/_/id/50936180/transfer-rumors-news-barcelona-manchester-united-pavlidis",
-   "image": "https://a.espncdn.com/photo/2027/0101/r1766181_1296x729_16-9.jpg",
-   "published": "2027-01-01T08:38:01Z",
-   "source": "ESPN",
-   "english": false
-  },
-  {
-   "title": "布莱顿主帅：曼联“不值得”在联赛中排名低下",
-   "title_en": "Man United 'don't deserve' lowly league position - Brighton boss",
-   "summary": "布莱顿主帅法比安·胡尔泽勒坚称，曼联在英超联赛中的地位具有欺骗性，因为这支倒下的豪门正在为生存而战。",
-   "link": "https://www.espn.com/soccer/story/_/id/50929132/hurzeler-man-united-brighton",
-   "image": "https://a.espncdn.com/photo/2026/1227/r1764639_1296x729_16-9.jpg",
-   "published": "2027-01-01T11:24:52Z",
    "source": "ESPN",
    "english": false
   }
