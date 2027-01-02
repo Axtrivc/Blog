@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2027-01-02T19:45:44+08:00",
+ "updated": "2027-01-03T00:57:25+08:00",
  "slug": "manutd",
  "id": "360",
  "name": "曼联",
@@ -14,52 +14,35 @@
  "summary": {
   "rank": 15,
   "points": 17,
-  "played": 18,
+  "played": 19,
   "won": 4,
   "drawn": 5,
-  "lost": 9,
-  "gf": 25,
-  "ga": 35,
-  "gd": -10,
+  "lost": 10,
+  "gf": 27,
+  "ga": 39,
+  "gd": -12,
   "of": 20
  },
- "form": "WLLWW",
+ "form": "LLWWL",
  "live": null,
  "next": {
-  "id": "401878728",
-  "date": "2027-01-02T12:30Z",
+  "id": "401879170",
+  "date": "2027-01-07T20:00Z",
   "comp": "eng.1",
   "comp_zh": "英超",
   "round": "",
   "state": "pre",
-  "home": false,
+  "home": true,
   "opp": {
-   "id": "331",
-   "name": "布莱顿",
-   "name_en": "Brighton",
-   "abbr": "BHA"
+   "id": "361",
+   "name": "纽卡斯尔",
+   "name_en": "Newcastle",
+   "abbr": "NEW"
   },
-  "venue": "American Express Stadium",
-  "link": "https://www.espn.com/soccer/match/_/gameId/401878728/manchester-united-brighton-hove-albion"
+  "venue": "Old Trafford",
+  "link": "https://www.espn.com/soccer/match/_/gameId/401879170/newcastle-united-manchester-united"
  },
  "upcoming": [
-  {
-   "id": "401878728",
-   "date": "2027-01-02T12:30Z",
-   "comp": "eng.1",
-   "comp_zh": "英超",
-   "round": "",
-   "state": "pre",
-   "home": false,
-   "opp": {
-    "id": "331",
-    "name": "布莱顿",
-    "name_en": "Brighton",
-    "abbr": "BHA"
-   },
-   "venue": "American Express Stadium",
-   "link": "https://www.espn.com/soccer/match/_/gameId/401878728/manchester-united-brighton-hove-albion"
-  },
   {
    "id": "401879170",
    "date": "2027-01-07T20:00Z",
@@ -127,26 +110,26 @@
    },
    "venue": "Old Trafford",
    "link": "https://www.espn.com/soccer/match/_/gameId/401878718/liverpool-manchester-united"
-  }
- ],
- "calendar": [
+  },
   {
-   "id": "401878728",
-   "date": "2027-01-02T12:30Z",
+   "id": "401878715",
+   "date": "2027-02-01T20:00Z",
    "comp": "eng.1",
    "comp_zh": "英超",
    "round": "",
    "state": "pre",
    "home": false,
    "opp": {
-    "id": "331",
-    "name": "布莱顿",
-    "name_en": "Brighton",
-    "abbr": "BHA"
+    "id": "337",
+    "name": "布伦特福德",
+    "name_en": "Brentford",
+    "abbr": "BRE"
    },
-   "venue": "American Express Stadium",
-   "link": "https://www.espn.com/soccer/match/_/gameId/401878728/manchester-united-brighton-hove-albion"
-  },
+   "venue": "Gtech Community Stadium",
+   "link": "https://www.espn.com/soccer/match/_/gameId/401878715/manchester-united-brentford"
+  }
+ ],
+ "calendar": [
   {
    "id": "401879170",
    "date": "2027-01-07T20:00Z",
@@ -469,9 +452,46 @@
    },
    "venue": "Tottenham Hotspur Stadium",
    "link": "https://www.espn.com/soccer/match/_/gameId/401879065/manchester-united-tottenham-hotspur"
+  },
+  {
+   "id": "401879058",
+   "date": "2027-05-30T15:00Z",
+   "comp": "eng.1",
+   "comp_zh": "英超",
+   "round": "",
+   "state": "pre",
+   "home": true,
+   "opp": {
+    "id": "370",
+    "name": "富勒姆",
+    "name_en": "Fulham",
+    "abbr": "FUL"
+   },
+   "venue": "Old Trafford",
+   "link": "https://www.espn.com/soccer/match/_/gameId/401879058/fulham-manchester-united"
   }
  ],
  "recent": [
+  {
+   "id": "401878728",
+   "date": "2027-01-02T12:30Z",
+   "comp": "eng.1",
+   "comp_zh": "英超",
+   "round": "",
+   "state": "post",
+   "home": false,
+   "opp": {
+    "id": "331",
+    "name": "布莱顿",
+    "name_en": "Brighton",
+    "abbr": "BHA"
+   },
+   "venue": "American Express Stadium",
+   "link": "https://www.espn.com/soccer/match/_/gameId/401878728/manchester-united-brighton-hove-albion",
+   "gf": 2,
+   "ga": 4,
+   "result": "L"
+  },
   {
    "id": "401879188",
    "date": "2026-12-30T19:30Z",
@@ -551,26 +571,6 @@
    "gf": 1,
    "ga": 2,
    "result": "L"
-  },
-  {
-   "id": "401879210",
-   "date": "2026-12-05T16:35Z",
-   "comp": "eng.1",
-   "comp_zh": "英超",
-   "round": "",
-   "state": "post",
-   "home": true,
-   "opp": {
-    "id": "388",
-    "name": "考文垂",
-    "name_en": "Coventry",
-    "abbr": "COV"
-   },
-   "venue": "Old Trafford",
-   "link": "https://www.espn.com/soccer/match/_/gameId/401879210/coventry-city-manchester-united",
-   "gf": 3,
-   "ga": 1,
-   "result": "W"
   }
  ],
  "table": {
@@ -583,18 +583,48 @@
     "id": "359",
     "name": "阿森纳",
     "name_en": "Arsenal",
-    "played": 18,
-    "won": 12,
+    "played": 19,
+    "won": 13,
     "drawn": 5,
     "lost": 1,
-    "gf": 31,
+    "gf": 33,
     "ga": 16,
-    "gd": 15,
-    "points": 41,
+    "gd": 17,
+    "points": 44,
     "me": false
    },
    {
     "rank": 2,
+    "id": "331",
+    "name": "布莱顿",
+    "name_en": "Brighton",
+    "played": 19,
+    "won": 11,
+    "drawn": 4,
+    "lost": 4,
+    "gf": 41,
+    "ga": 14,
+    "gd": 27,
+    "points": 37,
+    "me": false
+   },
+   {
+    "rank": 3,
+    "id": "364",
+    "name": "利物浦",
+    "name_en": "Liverpool",
+    "played": 19,
+    "won": 10,
+    "drawn": 6,
+    "lost": 3,
+    "gf": 31,
+    "ga": 20,
+    "gd": 11,
+    "points": 36,
+    "me": false
+   },
+   {
+    "rank": 4,
     "id": "382",
     "name": "曼城",
     "name_en": "Man City",
@@ -609,22 +639,7 @@
     "me": false
    },
    {
-    "rank": 3,
-    "id": "331",
-    "name": "布莱顿",
-    "name_en": "Brighton",
-    "played": 18,
-    "won": 10,
-    "drawn": 4,
-    "lost": 4,
-    "gf": 37,
-    "ga": 12,
-    "gd": 25,
-    "points": 34,
-    "me": false
-   },
-   {
-    "rank": 4,
+    "rank": 5,
     "id": "357",
     "name": "利兹联",
     "name_en": "Leeds",
@@ -635,21 +650,6 @@
     "gf": 30,
     "ga": 15,
     "gd": 15,
-    "points": 33,
-    "me": false
-   },
-   {
-    "rank": 5,
-    "id": "364",
-    "name": "利物浦",
-    "name_en": "Liverpool",
-    "played": 18,
-    "won": 9,
-    "drawn": 6,
-    "lost": 3,
-    "gf": 29,
-    "ga": 19,
-    "gd": 10,
     "points": 33,
     "me": false
    },
@@ -700,6 +700,21 @@
    },
    {
     "rank": 9,
+    "id": "306",
+    "name": "赫尔城",
+    "name_en": "Hull",
+    "played": 19,
+    "won": 7,
+    "drawn": 7,
+    "lost": 5,
+    "gf": 24,
+    "ga": 22,
+    "gd": 2,
+    "points": 28,
+    "me": false
+   },
+   {
+    "rank": 10,
     "id": "361",
     "name": "纽卡斯尔",
     "name_en": "Newcastle",
@@ -714,7 +729,7 @@
     "me": false
    },
    {
-    "rank": 10,
+    "rank": 11,
     "id": "349",
     "name": "伯恩茅斯",
     "name_en": "Bournemouth",
@@ -726,21 +741,6 @@
     "ga": 23,
     "gd": 1,
     "points": 26,
-    "me": false
-   },
-   {
-    "rank": 11,
-    "id": "306",
-    "name": "赫尔城",
-    "name_en": "Hull",
-    "played": 18,
-    "won": 6,
-    "drawn": 7,
-    "lost": 5,
-    "gf": 23,
-    "ga": 22,
-    "gd": 1,
-    "points": 25,
     "me": false
    },
    {
@@ -793,13 +793,13 @@
     "id": "360",
     "name": "曼联",
     "name_en": "Man Utd",
-    "played": 18,
+    "played": 19,
     "won": 4,
     "drawn": 5,
-    "lost": 9,
-    "gf": 25,
-    "ga": 35,
-    "gd": -10,
+    "lost": 10,
+    "gf": 27,
+    "ga": 39,
+    "gd": -12,
     "points": 17,
     "me": true
    },
@@ -808,13 +808,13 @@
     "id": "366",
     "name": "桑德兰",
     "name_en": "Sunderland",
-    "played": 18,
+    "played": 19,
     "won": 4,
     "drawn": 5,
-    "lost": 9,
+    "lost": 10,
     "gf": 16,
-    "ga": 27,
-    "gd": -11,
+    "ga": 28,
+    "gd": -12,
     "points": 17,
     "me": false
    },
@@ -823,13 +823,13 @@
     "id": "388",
     "name": "考文垂",
     "name_en": "Coventry",
-    "played": 18,
+    "played": 19,
     "won": 5,
     "drawn": 1,
-    "lost": 12,
-    "gf": 19,
-    "ga": 40,
-    "gd": -21,
+    "lost": 13,
+    "gf": 20,
+    "ga": 42,
+    "gd": -22,
     "points": 16,
     "me": false
    },
@@ -868,13 +868,13 @@
     "id": "373",
     "name": "伊普斯维奇",
     "name_en": "Ipswich",
-    "played": 18,
+    "played": 19,
     "won": 3,
     "drawn": 4,
-    "lost": 11,
+    "lost": 12,
     "gf": 18,
-    "ga": 39,
-    "gd": -21,
+    "ga": 41,
+    "gd": -23,
     "points": 13,
     "me": false
    }
@@ -971,19 +971,6 @@
    "apps": 14,
    "goals": 1,
    "assists": 2,
-   "yellow": 3,
-   "red": 0,
-   "injured": false
-  },
-  {
-   "id": "167127",
-   "name": "Luke Shaw",
-   "short": "L. Shaw",
-   "jersey": "23",
-   "pos": "D",
-   "apps": 12,
-   "goals": 1,
-   "assists": 1,
    "yellow": 3,
    "red": 0,
    "injured": false
@@ -1154,6 +1141,19 @@
    "goals": 0,
    "assists": 0,
    "yellow": 5,
+   "red": 0,
+   "injured": false
+  },
+  {
+   "id": "167127",
+   "name": "Luke Shaw",
+   "short": "L. Shaw",
+   "jersey": "23",
+   "pos": "M",
+   "apps": 12,
+   "goals": 1,
+   "assists": 1,
+   "yellow": 3,
    "red": 0,
    "injured": false
   },
@@ -1374,54 +1374,54 @@
  ],
  "news": [
   {
-   "title": "Brighton vs Man United LIVE: Premier League score, updates and commentary",
-   "title_en": "Brighton vs Man United LIVE: Premier League score, updates and commentary",
-   "summary": "Follow all the live action from Manchester United's trip to Brighton",
-   "link": "https://www.espn.com/soccer/story/_/id/50943851/brighton-hove-albion-manchester-united-live-premier-league-updates",
-   "image": "https://a.espncdn.com/photo/2026/1230/r1765653_608x342_16-9.jpg",
-   "published": "2027-01-02T11:03:23Z",
+   "title": "Premier League live updates: Arsenal face Ipswich; Liverpool play Coventry",
+   "title_en": "Premier League live updates: Arsenal face Ipswich; Liverpool play Coventry",
+   "summary": "Arsenal and Liverpool take on newly promoted sides in their first Premier League games of 2027. Follow live with ESPN.",
+   "link": "https://www.espn.com/soccer/story/_/id/50931841/premier-league-live-updates-manchester-united-arsenal",
+   "image": "https://a.espncdn.com/photo/2027/0102/r1766473_1296x729_16-9.jpg",
+   "published": "2027-01-02T16:24:55Z",
    "source": "ESPN",
    "english": true
   },
   {
-   "title": "转会传闻和新闻：曼联等俱乐部都在关注迈尔斯·刘易斯·斯凯利",
-   "title_en": "Transfer rumors, news: Man United among clubs eyeing Myles Lewis-Skelly",
-   "summary": "据报道，曼联正在关注迈尔斯·刘易斯·斯凯利在阿森纳的情况。 Transfer Talk 有最新的。",
-   "link": "https://www.espn.com/soccer/story/_/id/50936180/transfer-rumors-news-barcelona-manchester-united-pavlidis",
-   "image": "https://a.espncdn.com/photo/2027/0101/r1766334_1296x729_16-9.jpg",
-   "published": "2027-01-01T22:27:35Z",
+   "title": "Man United need signings who won't 'feel the pressure' - Mauricio Pochettino",
+   "title_en": "Man United need signings who won't 'feel the pressure' - Mauricio Pochettino",
+   "summary": "Mauricio Pochettino said Manchester United need to sign players who can add fitness and also not \"feel the pressure\" of playing for the club after a 4-2 defeat at Brighton.",
+   "link": "https://www.espn.com/soccer/story/_/id/50945356/mauricio-pochettino-man-united-transfers",
+   "image": "https://a.espncdn.com/photo/2027/0102/r1766485_1296x729_16-9.jpg",
+   "published": "2027-01-02T16:11:54Z",
    "source": "ESPN",
-   "english": false
+   "english": true
   },
   {
-   "title": "曼联在7场比赛后从威廉二世租借中召回奇多·奥比，老板批评",
-   "title_en": "Man United recall Chido Obi from Willem II loan after 7 games, boss criticism",
-   "summary": "曼联召回了租借到威廉二世的少年前锋奥比奇多。",
-   "link": "https://www.espn.com/soccer/story/_/id/50940766/man-united-chido-obi-willem-loan",
-   "image": "https://a.espncdn.com/photo/2026/1202/r1754401_1296x729_16-9.jpg",
-   "published": "2027-01-01T22:39:04Z",
+   "title": "Nicol: Rashford was Man United's standout player vs. Brighton",
+   "title_en": "Nicol: Rashford was Man United's standout player vs. Brighton",
+   "summary": "Steve Nicol praises Marcus Rashford's \"edge of your chair\" performance vs. Brighton.",
+   "link": "https://www.espn.com/video/clip/_/id/50945128/rashford-was-man-united-standout-player-vs-brighton",
+   "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2027/0102/dm_270102_Nicol_Rashford_was_Man_Uniteds_standout_player_vs_Brighton/dm_270102_Nicol_Rashford_was_Man_Uniteds_standout_player_vs_Brighton.jpg",
+   "published": "2027-01-02T15:05:07Z",
    "source": "ESPN",
-   "english": false
+   "english": true
   },
   {
-   "title": "波切蒂诺：曼联必须接受俱乐部前球星的批评",
-   "title_en": "Man United must accept criticism from club's former stars - Pochettino",
-   "summary": "毛里西奥·波切蒂诺表示，曼联队必须接受俱乐部前球星的批评。",
-   "link": "https://www.espn.com/soccer/story/_/id/50937693/manchester-united-criticism-club-ex-stars-pochettino",
-   "image": "https://a.espncdn.com/photo/2027/0101/r1766207_1296x729_16-9.jpg",
-   "published": "2027-01-01T14:00:08Z",
+   "title": "Man United's winning run comes to chaotic end as title-chasing Brighton hit 4",
+   "title_en": "Man United's winning run comes to chaotic end as title-chasing Brighton hit 4",
+   "summary": "Manchester United's two-game winning run came to a chaotic end on Saturday as Premier League title-chasing Brighton beat Mauricio Pochettino's side 4-2 at the Amex Stadium.",
+   "link": "https://www.espn.com/soccer/story/_/id/50944972/man-united-brighton-premier-league",
+   "image": "https://a.espncdn.com/photo/2027/0102/r1766457_1296x729_16-9.jpg",
+   "published": "2027-01-02T16:00:24Z",
    "source": "ESPN",
-   "english": false
+   "english": true
   },
   {
-   "title": "英超六巨头的转会需求，按紧急程度排名",
-   "title_en": "Transfer needs for the Premier League's Big Six, ranked by urgency",
-   "summary": "一些六大最富有的英超俱乐部在一月份的转会需要比其他俱乐部更多。我们对最需要采取行动的人进行排名。",
-   "link": "https://www.espn.com/soccer/story/_/id/50925180/january-transfer-window-arsenal-liverpool-chelsea-man-united-city",
-   "image": "https://a.espncdn.com/photo/2027/0101/r1766164_1296x729_16-9.jpg",
-   "published": "2027-01-01T08:40:38Z",
+   "title": "Brighton 4-2 Man United: Seagulls go second with big win - as it happened",
+   "title_en": "Brighton 4-2 Man United: Seagulls go second with big win - as it happened",
+   "summary": "The result ended Manchester United's two-game winning run.",
+   "link": "https://www.espn.com/soccer/story/_/id/50943851/brighton-hove-albion-manchester-united-live-premier-league-updates",
+   "image": "https://a.espncdn.com/photo/2027/0102/r1766459_1296x729_16-9.jpg",
+   "published": "2027-01-02T14:57:37Z",
    "source": "ESPN",
-   "english": false
+   "english": true
   }
  ],
  "sources": {

@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2027-01-02T19:45:44+08:00",
+ "updated": "2027-01-03T00:57:25+08:00",
  "teams": [
   {
    "slug": "arsenal",
@@ -8,14 +8,14 @@
    "name": "阿森纳",
    "league": "英超",
    "rank": 1,
-   "points": 41,
-   "played": 18,
-   "form": "LWWDW",
+   "points": 44,
+   "played": 19,
+   "form": "WWDWW",
    "next": {
-    "opponent": "伊普斯维奇",
-    "opponent_id": "373",
+    "opponent": "布伦特福德",
+    "opponent_id": "337",
     "home": true,
-    "kickoff": "2027-01-02T23:00:00+08:00",
+    "kickoff": "2027-01-06T03:30:00+08:00",
     "competition": "英超",
     "live": false
    }
@@ -79,7 +79,7 @@
    "id": "382",
    "name": "曼城",
    "league": "英超",
-   "rank": 2,
+   "rank": 4,
    "points": 35,
    "played": 18,
    "form": "DWWWD",
@@ -99,13 +99,13 @@
    "league": "英超",
    "rank": 15,
    "points": 17,
-   "played": 18,
-   "form": "WLLWW",
+   "played": 19,
+   "form": "LLWWL",
    "next": {
-    "opponent": "布莱顿",
-    "opponent_id": "331",
-    "home": false,
-    "kickoff": "2027-01-02T20:30:00+08:00",
+    "opponent": "纽卡斯尔",
+    "opponent_id": "361",
+    "home": true,
+    "kickoff": "2027-01-08T04:00:00+08:00",
     "competition": "英超",
     "live": false
    }

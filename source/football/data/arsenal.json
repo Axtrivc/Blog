@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2027-01-02T19:45:44+08:00",
+ "updated": "2027-01-03T00:57:25+08:00",
  "slug": "arsenal",
  "id": "359",
  "name": "阿森纳",
@@ -13,53 +13,36 @@
  },
  "summary": {
   "rank": 1,
-  "points": 41,
-  "played": 18,
-  "won": 12,
+  "points": 44,
+  "played": 19,
+  "won": 13,
   "drawn": 5,
   "lost": 1,
-  "gf": 31,
+  "gf": 33,
   "ga": 16,
-  "gd": 15,
+  "gd": 17,
   "of": 20
  },
- "form": "LWWDW",
+ "form": "WWDWW",
  "live": null,
  "next": {
-  "id": "401879185",
-  "date": "2027-01-02T15:00Z",
+  "id": "401879177",
+  "date": "2027-01-05T19:30Z",
   "comp": "eng.1",
   "comp_zh": "英超",
   "round": "",
   "state": "pre",
   "home": true,
   "opp": {
-   "id": "373",
-   "name": "伊普斯维奇",
-   "name_en": "Ipswich",
-   "abbr": "IPS"
+   "id": "337",
+   "name": "布伦特福德",
+   "name_en": "Brentford",
+   "abbr": "BRE"
   },
   "venue": "Emirates Stadium",
-  "link": "https://www.espn.com/soccer/match/_/gameId/401879185/ipswich-town-arsenal"
+  "link": "https://www.espn.com/soccer/match/_/gameId/401879177/brentford-arsenal"
  },
  "upcoming": [
-  {
-   "id": "401879185",
-   "date": "2027-01-02T15:00Z",
-   "comp": "eng.1",
-   "comp_zh": "英超",
-   "round": "",
-   "state": "pre",
-   "home": true,
-   "opp": {
-    "id": "373",
-    "name": "伊普斯维奇",
-    "name_en": "Ipswich",
-    "abbr": "IPS"
-   },
-   "venue": "Emirates Stadium",
-   "link": "https://www.espn.com/soccer/match/_/gameId/401879185/ipswich-town-arsenal"
-  },
   {
    "id": "401879177",
    "date": "2027-01-05T19:30Z",
@@ -127,26 +110,26 @@
    },
    "venue": "Estadio La Cartuja",
    "link": "https://www.espn.com/soccer/match/_/gameId/401915275/arsenal-real-betis"
-  }
- ],
- "calendar": [
+  },
   {
-   "id": "401879185",
-   "date": "2027-01-02T15:00Z",
+   "id": "401878720",
+   "date": "2027-01-23T17:30Z",
    "comp": "eng.1",
    "comp_zh": "英超",
    "round": "",
    "state": "pre",
    "home": true,
    "opp": {
-    "id": "373",
-    "name": "伊普斯维奇",
-    "name_en": "Ipswich",
-    "abbr": "IPS"
+    "id": "361",
+    "name": "纽卡斯尔",
+    "name_en": "Newcastle",
+    "abbr": "NEW"
    },
    "venue": "Emirates Stadium",
-   "link": "https://www.espn.com/soccer/match/_/gameId/401879185/ipswich-town-arsenal"
-  },
+   "link": "https://www.espn.com/soccer/match/_/gameId/401878720/newcastle-united-arsenal"
+  }
+ ],
+ "calendar": [
   {
    "id": "401879177",
    "date": "2027-01-05T19:30Z",
@@ -469,9 +452,46 @@
    },
    "venue": "Elland Road",
    "link": "https://www.espn.com/soccer/match/_/gameId/401879081/arsenal-leeds-united"
+  },
+  {
+   "id": "401879079",
+   "date": "2027-05-15T14:00Z",
+   "comp": "eng.1",
+   "comp_zh": "英超",
+   "round": "",
+   "state": "pre",
+   "home": true,
+   "opp": {
+    "id": "393",
+    "name": "诺丁汉森林",
+    "name_en": "Nottm Forest",
+    "abbr": "NFO"
+   },
+   "venue": "Emirates Stadium",
+   "link": "https://www.espn.com/soccer/match/_/gameId/401879079/nottingham-forest-arsenal"
   }
  ],
  "recent": [
+  {
+   "id": "401879185",
+   "date": "2027-01-02T15:00Z",
+   "comp": "eng.1",
+   "comp_zh": "英超",
+   "round": "",
+   "state": "post",
+   "home": true,
+   "opp": {
+    "id": "373",
+    "name": "伊普斯维奇",
+    "name_en": "Ipswich",
+    "abbr": "IPS"
+   },
+   "venue": "Emirates Stadium",
+   "link": "https://www.espn.com/soccer/match/_/gameId/401879185/ipswich-town-arsenal",
+   "gf": 2,
+   "ga": 0,
+   "result": "W"
+  },
   {
    "id": "401879191",
    "date": "2026-12-30T19:30Z",
@@ -551,26 +571,6 @@
    "gf": 4,
    "ga": 1,
    "result": "W"
-  },
-  {
-   "id": "401915367",
-   "date": "2026-12-09T20:00Z",
-   "comp": "uefa.champions",
-   "comp_zh": "欧冠",
-   "round": "联赛阶段",
-   "state": "post",
-   "home": true,
-   "opp": {
-    "id": "86",
-    "name": "皇家马德里",
-    "name_en": "Real Madrid",
-    "abbr": "RMA"
-   },
-   "venue": "Emirates Stadium",
-   "link": "https://www.espn.com/soccer/match/_/gameId/401915367/real-madrid-arsenal",
-   "gf": 2,
-   "ga": 4,
-   "result": "L"
   }
  ],
  "table": {
@@ -583,18 +583,48 @@
     "id": "359",
     "name": "阿森纳",
     "name_en": "Arsenal",
-    "played": 18,
-    "won": 12,
+    "played": 19,
+    "won": 13,
     "drawn": 5,
     "lost": 1,
-    "gf": 31,
+    "gf": 33,
     "ga": 16,
-    "gd": 15,
-    "points": 41,
+    "gd": 17,
+    "points": 44,
     "me": true
    },
    {
     "rank": 2,
+    "id": "331",
+    "name": "布莱顿",
+    "name_en": "Brighton",
+    "played": 19,
+    "won": 11,
+    "drawn": 4,
+    "lost": 4,
+    "gf": 41,
+    "ga": 14,
+    "gd": 27,
+    "points": 37,
+    "me": false
+   },
+   {
+    "rank": 3,
+    "id": "364",
+    "name": "利物浦",
+    "name_en": "Liverpool",
+    "played": 19,
+    "won": 10,
+    "drawn": 6,
+    "lost": 3,
+    "gf": 31,
+    "ga": 20,
+    "gd": 11,
+    "points": 36,
+    "me": false
+   },
+   {
+    "rank": 4,
     "id": "382",
     "name": "曼城",
     "name_en": "Man City",
@@ -609,22 +639,7 @@
     "me": false
    },
    {
-    "rank": 3,
-    "id": "331",
-    "name": "布莱顿",
-    "name_en": "Brighton",
-    "played": 18,
-    "won": 10,
-    "drawn": 4,
-    "lost": 4,
-    "gf": 37,
-    "ga": 12,
-    "gd": 25,
-    "points": 34,
-    "me": false
-   },
-   {
-    "rank": 4,
+    "rank": 5,
     "id": "357",
     "name": "利兹联",
     "name_en": "Leeds",
@@ -635,21 +650,6 @@
     "gf": 30,
     "ga": 15,
     "gd": 15,
-    "points": 33,
-    "me": false
-   },
-   {
-    "rank": 5,
-    "id": "364",
-    "name": "利物浦",
-    "name_en": "Liverpool",
-    "played": 18,
-    "won": 9,
-    "drawn": 6,
-    "lost": 3,
-    "gf": 29,
-    "ga": 19,
-    "gd": 10,
     "points": 33,
     "me": false
    },
@@ -700,6 +700,21 @@
    },
    {
     "rank": 9,
+    "id": "306",
+    "name": "赫尔城",
+    "name_en": "Hull",
+    "played": 19,
+    "won": 7,
+    "drawn": 7,
+    "lost": 5,
+    "gf": 24,
+    "ga": 22,
+    "gd": 2,
+    "points": 28,
+    "me": false
+   },
+   {
+    "rank": 10,
     "id": "361",
     "name": "纽卡斯尔",
     "name_en": "Newcastle",
@@ -714,7 +729,7 @@
     "me": false
    },
    {
-    "rank": 10,
+    "rank": 11,
     "id": "349",
     "name": "伯恩茅斯",
     "name_en": "Bournemouth",
@@ -726,21 +741,6 @@
     "ga": 23,
     "gd": 1,
     "points": 26,
-    "me": false
-   },
-   {
-    "rank": 11,
-    "id": "306",
-    "name": "赫尔城",
-    "name_en": "Hull",
-    "played": 18,
-    "won": 6,
-    "drawn": 7,
-    "lost": 5,
-    "gf": 23,
-    "ga": 22,
-    "gd": 1,
-    "points": 25,
     "me": false
    },
    {
@@ -793,13 +793,13 @@
     "id": "360",
     "name": "曼联",
     "name_en": "Man Utd",
-    "played": 18,
+    "played": 19,
     "won": 4,
     "drawn": 5,
-    "lost": 9,
-    "gf": 25,
-    "ga": 35,
-    "gd": -10,
+    "lost": 10,
+    "gf": 27,
+    "ga": 39,
+    "gd": -12,
     "points": 17,
     "me": false
    },
@@ -808,13 +808,13 @@
     "id": "366",
     "name": "桑德兰",
     "name_en": "Sunderland",
-    "played": 18,
+    "played": 19,
     "won": 4,
     "drawn": 5,
-    "lost": 9,
+    "lost": 10,
     "gf": 16,
-    "ga": 27,
-    "gd": -11,
+    "ga": 28,
+    "gd": -12,
     "points": 17,
     "me": false
    },
@@ -823,13 +823,13 @@
     "id": "388",
     "name": "考文垂",
     "name_en": "Coventry",
-    "played": 18,
+    "played": 19,
     "won": 5,
     "drawn": 1,
-    "lost": 12,
-    "gf": 19,
-    "ga": 40,
-    "gd": -21,
+    "lost": 13,
+    "gf": 20,
+    "ga": 42,
+    "gd": -22,
     "points": 16,
     "me": false
    },
@@ -868,13 +868,13 @@
     "id": "373",
     "name": "伊普斯维奇",
     "name_en": "Ipswich",
-    "played": 18,
+    "played": 19,
     "won": 3,
     "drawn": 4,
-    "lost": 11,
+    "lost": 12,
     "gf": 18,
-    "ga": 39,
-    "gd": -21,
+    "ga": 41,
+    "gd": -23,
     "points": 13,
     "me": false
    }
@@ -1348,12 +1348,22 @@
  ],
  "news": [
   {
+   "title": "Arsenal vs Ipswich LIVE: Premier League score, updates and commentary",
+   "title_en": "Arsenal vs Ipswich LIVE: Premier League score, updates and commentary",
+   "summary": "Follow all the live action as Arsenal host Ipswich in the Premier League.",
+   "link": "https://www.espn.com/soccer/story/_/id/50944224/arsenal-ipswich-live-premier-league-updates",
+   "image": "https://a.espncdn.com/photo/2027/0102/r1766492_1296x729_16-9.jpg",
+   "published": "2027-01-02T16:44:01Z",
+   "source": "ESPN",
+   "english": true
+  },
+  {
    "title": "Transfer rumors, news: Yildiz ready to snub Arsenal for PSG",
    "title_en": "Transfer rumors, news: Yildiz ready to snub Arsenal for PSG",
    "summary": "Arsenal's hunt for a left winger has taken a blow as Juventus' Kenan Yildiz prefers to join PSG. Transfer Talk has the latest.",
    "link": "https://www.espn.com/soccer/story/_/id/50943979/transfer-rumors-news-kenan-yildiz-arsenal-psg",
    "image": "https://a.espncdn.com/photo/2027/0102/r1766416_1296x729_16-9.jpg",
-   "published": "2027-01-02T11:35:08Z",
+   "published": "2027-01-02T16:26:28Z",
    "source": "ESPN",
    "english": true
   },
@@ -1384,16 +1394,6 @@
    "link": "https://www.espn.com/soccer/story/_/id/50925180/january-transfer-window-arsenal-liverpool-chelsea-man-united-city",
    "image": "https://a.espncdn.com/photo/2027/0101/r1766164_1296x729_16-9.jpg",
    "published": "2027-01-01T08:40:38Z",
-   "source": "ESPN",
-   "english": false
-  },
-  {
-   "title": "米克尔·阿尔特塔信任阿森纳的年轻球员吗？刘易斯-斯凯利案提供了线索",
-   "title_en": "Does Mikel Arteta trust young Arsenal players? Lewis-Skelly case offers clues",
-   "summary": "在担任阿森纳主帅的七年里，米克尔·阿尔特塔只让五名21岁或以下的球员首次亮相英超。是不是应该对青春更有信心呢？",
-   "link": "https://www.espn.com/soccer/story/_/id/50809611/arsenal-mikel-arteta-myles-lewis-skelly",
-   "image": "https://a.espncdn.com/photo/2026/1217/r1761196_1296x729_16-9.jpg",
-   "published": "2027-01-01T09:23:37Z",
    "source": "ESPN",
    "english": false
   }

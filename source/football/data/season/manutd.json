@@ -1,7 +1,7 @@
 {
  "v": 1,
  "slug": "manutd",
- "updated": "2027-01-02T19:45:44+08:00",
+ "updated": "2027-01-03T00:57:25+08:00",
  "current": "2026-27",
  "seasons": {
   "2026-27": {
@@ -350,6 +350,24 @@
      "ga": 0,
      "result": "W",
      "link": "https://www.espn.com/soccer/match/_/gameId/401879188/sunderland-manchester-united"
+    },
+    {
+     "id": "401878728",
+     "date": "2027-01-02T12:30Z",
+     "comp": "eng.1",
+     "comp_zh": "英超",
+     "round": "",
+     "home": false,
+     "opp": {
+      "id": "331",
+      "name": "布莱顿",
+      "name_en": "Brighton",
+      "abbr": "BHA"
+     },
+     "gf": 2,
+     "ga": 4,
+     "result": "L",
+     "link": "https://www.espn.com/soccer/match/_/gameId/401878728/manchester-united-brighton-hove-albion"
     }
    ]
   }
