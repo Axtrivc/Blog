@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2027-01-02T10:54:52+08:00",
+ "updated": "2027-01-02T19:45:44+08:00",
  "slug": "manutd",
  "id": "360",
  "name": "曼联",
@@ -1374,6 +1374,16 @@
  ],
  "news": [
   {
+   "title": "Brighton vs Man United LIVE: Premier League score, updates and commentary",
+   "title_en": "Brighton vs Man United LIVE: Premier League score, updates and commentary",
+   "summary": "Follow all the live action from Manchester United's trip to Brighton",
+   "link": "https://www.espn.com/soccer/story/_/id/50943851/brighton-hove-albion-manchester-united-live-premier-league-updates",
+   "image": "https://a.espncdn.com/photo/2026/1230/r1765653_608x342_16-9.jpg",
+   "published": "2027-01-02T11:03:23Z",
+   "source": "ESPN",
+   "english": true
+  },
+  {
    "title": "转会传闻和新闻：曼联等俱乐部都在关注迈尔斯·刘易斯·斯凯利",
    "title_en": "Transfer rumors, news: Man United among clubs eyeing Myles Lewis-Skelly",
    "summary": "据报道，曼联正在关注迈尔斯·刘易斯·斯凯利在阿森纳的情况。 Transfer Talk 有最新的。",
@@ -1410,16 +1420,6 @@
    "link": "https://www.espn.com/soccer/story/_/id/50925180/january-transfer-window-arsenal-liverpool-chelsea-man-united-city",
    "image": "https://a.espncdn.com/photo/2027/0101/r1766164_1296x729_16-9.jpg",
    "published": "2027-01-01T08:40:38Z",
-   "source": "ESPN",
-   "english": false
-  },
-  {
-   "title": "为什么皇马想要曼联 16 岁的神童 JJ 加布里埃尔",
-   "title_en": "Why Real Madrid wanted Man United's 16-year-old wonderkid JJ Gabriel",
-   "summary": "JJ加布里埃尔本赛季早些时候要求离开曼联，引起了一场风暴。现在他在皇家马德里。是什么让他的评价如此之高？",
-   "link": "https://www.espn.com/soccer/story/_/id/49970964/real-madrid-manchester-united-jj-gabriel",
-   "image": "https://a.espncdn.com/photo/2026/0918/r1718455_1296x729_16-9.jpg",
-   "published": "2027-01-01T10:26:11Z",
    "source": "ESPN",
    "english": false
   }
