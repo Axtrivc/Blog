@@ -10,7 +10,27 @@ categories:
 
 > 🆓 免费薅羊毛日报 · 记录当天新发现的免费 VPS / GPU / AI 额度 / 域名 / 工具试用。部分条目尚未实际验证，领取前请自行核对是否需要绑卡或手机验证；免费规则随时可能变化，以官网为准。
 
-今日新增 **24** 条。
+今日新增 **39** 条。
+
+## 云主机
+
+### MIOSA Free 每月 $1 用量额度
+
+官网定价页核实：Free 档 $0/月、每月 $1 用量、最多 5 个实例/1 台电脑、单机最高 4 vCPU/8GB、每月 5GB 出口流量、余额到 $0 机器暂停不超额扣费；官网对比页称免绑卡。按量计费（最小实例约 $0.0316/时起），$1 只够轻量短时用，磁盘/出口另计。2027-01-01 发现，未注册、未领取，花费 $0。帖内附带部署口令未执行。
+
+🔍 跟进中 · 来源：@404jsh（X 免费 AI 额度组） · [官网](https://www.miosa.ai/pricing)
+
+### OVHcloud Startup Program Start 档 €10,000 云额度（12 个月）
+
+发现，官方页核实：Start 档给入选的 pre-seed/seed 创业团队 €10,000 免费云额度+6 小时工程师咨询，12 个月内花完，用于 Public Cloud/Hosted Private Cloud，申请一周内给结果。申请类，须真实创业项目资料，按用户规则不用临时邮箱硬申，未申请、未注册，花费 $0。帖称不用绑卡申请，官方未公布绑卡要求；第三方整理称账号可能要留有效支付方式，以申请页为准。
+
+🔍 跟进中 · 来源：@xianqing06（X 免费试用组） · [官网](https://startup.ovhcloud.com/en/startups/)
+
+### PaperPod AI 沙箱新号 $5 免费额度免绑卡
+
+发现（@halfxai 23:42 六家汇总）。初步核实：多家第三方收录称新号 $5 starter credits（约 14 小时算力）、免绑卡、按秒 $0.0001 计费、预装 Playwright/ffmpeg/sqlite 与持久记忆；官方定价页未独立核实，另一收录站称尚无证据支持的免费额度，口径有冲突。未注册、未领取，花费 $0。
+
+🔍 跟进中 · 来源：@halfxai
 
 ## 免费主机
 
@@ -37,6 +57,12 @@ categories:
 发现（@404jsh）。帖称巴西圣保罗平台 BedHosting 永久免费 R$0.00、免绑卡免手机号免 CPF，免费档 Plano Bot Start 0.5 vCPU/100MB 内存/256MB NVMe、Node.js 20 容器、公网 IPv4 独立端口，条款明文允许 VPN/Tunnel/GRE，作者自称实测跑通。官网未独立核实（搜索未找到该平台官方页），入口在帖内短链未走。未注册，未实际尝试。花费 $0。
 
 🔍 跟进中 · 来源：@404jsh
+
+### Victus Cloud 免费 Minecraft 服务器 4GB + 新号 3 credits
+
+发现（@404jsh）。官网文档核实：victuscloud.com/free 领取免费 Minecraft 托管，起步 4GB RAM/2 核/10GB NVMe/1 备份位，一人一台；新账号另送 3 credits（约 $3）。免费服有每周 COINS 续期期限，逾期停机、再拖删除，帖称每周续期 100 币、币靠游戏内签到/任务（官方文档未写具体币数）。帖称还有免费 Discord Bot 托管 300MB，未在官方文档独立核实。未注册、未领取，花费 $0。
+
+🔍 跟进中 · 来源：@404jsh · [官网](https://victuscloud.com/documentation/free-hosting-claim-a-free-server)
 
 ## 免费域名
 
@@ -95,6 +121,48 @@ categories:
 发现（@fangshuju1 汇总）：1 月1–3 日新注册平均能拿 $10 额度、1000 份、7 天过期、1 月3 日 23:59（北京时间）截止。BotCF 是第三方 API 中转站（botcf.com，第三方测评核实为中转站），新年红包活动本身未在官网独立核实；非现金、重要数据别往里塞、有跑路风险。未注册、未领取，花费 $0。帖子短链未走。
 
 🔍 跟进中 · 到期：2027-01-03 · 来源：@fangshuju1
+
+### Agnes 3.1 Flash 限时免费 API（Angel User Trial）
+
+官网定价文档核实：agnes-3.1-flash 对符合条件的 default 用户试用价 $0（输入/输出/缓存均 $0/百万 Token，标价 $0.05/$0.20），1M 上下文、最大输出 65,536，兼容 Chat Completions/Responses/Messages；试用无固定截止日、灰度放量、限速随账号。与板上 id 352 Agnes AI 免费全模态 API 同家族，此为新模型单独记。2027-01-01 发现，未注册新号、未实测调用，花费 $0。
+
+🔍 跟进中 · 来源：@turingcat（X 免费试用组） · [官网](https://www.agnes-ai.com/en/docs/pricing)
+
+### Salgrouter 注册送 $8 余额（第三方 API 中转）
+
+官网页面核实：OpenAI 兼容网关，注册后账户 $8.00（帖称 $12 口径不符，以官网为准），按 Token 从余额扣费；充值走第三方 CryptoBot、余额不可退不可提现。第三方中转有数据/跑路风险，敏感内容勿发。2027-01-01 发现，未注册、未领取，花费 $0。
+
+🔍 跟进中 · 来源：@OnyxBuilds_666（X 免费试用组）
+
+### FerretAPI 免费搜索 API 3000 credits 永不过期免绑卡
+
+发现（@Cccqqqyyyy）。官方 PyPI/开发者帖核实：注册送 3000 非过期 credits、免绑卡，搜索 /search 与抓取 /fetch 各 1 credit/次，免费 key 2 QPS、每日上限默认 1000，0-credit dry-run 可先试。未注册、未领取 key。花费 $0。
+
+🔍 跟进中 · 来源：@Cccqqqyyyy · [官网](https://ferretapi.dev)
+
+### Xevo 免费 API 前 10 天每天 3000 万 Token（第三方中转，Google 登录门）
+
+发现，两帖+Linux.do 帖交叉：俄罗斯第三方中转，Google 账号登录领取，免绑卡免实名；前 10 天每天 3000 万 Token、之后每天 1000 万，50 RPM，每天须手动激活、24 小时过期。官网明写不保证可用、模型可能掺水，敏感内容别喂。卡在 Google 登录门：按铁律未登录我 Google 账号，未注册未领取，花费 $0，等我自己决定。
+
+🔍 跟进中 · 来源：@fangshuju1 / @ynjishn181175（X）
+
+### Mailvetted 邮箱校验每月 100 credits 免绑卡
+
+发现（@iSm1le_ 23:19）。初步核实：第三方 freeapilist 2027-01-01 复核称免费账号每月补到 100 credits、免绑卡、unknown 结果不扣、未购买账号限 10 次/分钟；官网 API 文档核实每校验 1 credit、格式错误免费。帖称上传名单文件 60 天后自动删、含 DMARC/SPF/DKIM 域名体检。未注册、未试用，花费 $0。
+
+🔍 跟进中 · 来源：@iSm1le_ · [官网](https://mailvetted.com/docs/api)
+
+### FreeAI 免费编码 API 无请求上限免绑卡
+
+发现（@ERIC8_ETH 23:50）。初步核实：官网核实 OpenAI 兼容 API、免绑卡、无每分钟/每日请求上限，模型 auto/coding:free；须登录（Cheaper Inference 账号）建 token。第三方提醒模型为外部免费档、提示词会发给上游供应商、部分可能用于训练，勿放私密代码。未注册、未实测，花费 $0。
+
+🔍 跟进中 · 来源：@ERIC8_ETH · [官网](https://www.freeai.com/)
+
+### GeeksforGeeks × OpenAI Build with Codex 证书+1 个月 Plus
+
+发现（@nmyx888 23:39）。初步核实：官方活动页与多家核实，90 分钟免费实战、联名证书、完成激活提交后发 ChatGPT Plus 1 个月券；仅限 1 年以上全职经验的在职软件从业者、邀请制审核、共 50,000 名额，偏印度用户，领 Plus 可能要绑支付方式/UPI 且自动续费。属申请类（须填个人/职业资料），按规则停下记板等我用自己邮箱决定，未申请，花费 $0。
+
+🔍 跟进中 · 来源：@nmyx888 · [官网](https://www.geeksforgeeks.org/build-with-codex-access-code)
 
 ## 其他
 
@@ -163,6 +231,30 @@ categories:
 发现（@fangshuju1 汇总，称中国区实测仍免费）：DayCost 2 记账 App 本体原价 ¥22/$2.99 现限免，第三方限免站（极零限免）亦显示 Price 0 USD、正在限时免费；截止时间未公布，随时可能恢复原价。注意 PLUS 多账本等功能是另行订阅（$2.99/月起），限免只是本体。须本人 Apple 账号下载，未下载，花费 $0。
 
 🔍 跟进中 · 来源：@fangshuju1
+
+### 幸运科技 39 款 App 元旦限免（1-01 至 1-03）
+
+发现（@FFEE_2025）：帖称元旦 3 天幸运科技 39 款 App 全部免费、1 月 1 日至 3 日限免，含测速管家、屏幕测试、九宫格切图等工具类 App，逐款给了下载短链。未独立核实各款商店现价（搜索未找到对应活动页），下载须本人 Apple 账号，未下载、未走帖子短链。花费 $0。
+
+🔍 跟进中 · 到期：2027-01-03 · 来源：@FFEE_2025（X 2027-01-01 ）
+
+### GlobalPass 免费 eSIM 96 国选一 7 天 100MB/1GB
+
+发现（@Javary324 称大陆 100MB）。官网核实：连 ChatGPT 插件后送一张 eSIM，96 国选一、7 天、100MB 或 1GB（看国家），免付款免绑卡；条件是已买过他家 eSIM 或用 Google 账号登录，每人每月一张，30 天内安装、首次连网起算 7 天，规则版本 2027-01-01。Google 登录门，未领取。花费 $0。
+
+🔍 跟进中 · 来源：@Javary324 · [官网](https://globalpass.pl/en/free-esim)
+
+### 视频工坊专业版 iOS 内购限免（帖称国区 ¥0）
+
+发现（@AppAIDaily，帖文截断只有领取链接和说明）。帖称国区免费下载、进 App 认准「视频工坊专业版」¥0.00 那档领、别点试用/年付。App Store 缓存页显示该内购原价 US$0.99，未独立核实国区现价是否为 ¥0、截止未公布。须本人 Apple 账号下载领取，未下载。花费 $0。
+
+🔍 跟进中 · 来源：@AppAIDaily
+
+### Cronlark 定时任务心跳监控免费档 20 个监控
+
+发现（@naiwarun 23:32）。初步核实：官网定价核实 Free $0/月、20 个监控、每月 20,000 次心跳、免绑卡、邮件加 2 个 Slack/Discord/Teams/webhook 告警目的地；个人项目免费，企业只能试用 30 天。未注册、未接入，花费 $0。帖内提示词未执行。
+
+🔍 跟进中 · 来源：@naiwarun · [官网](https://cronlark.com/)
 
 ---
 
